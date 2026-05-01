@@ -1,0 +1,11 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+19cfd4b47e2a9506,info@mail.levi.com,30% off spring bestsellers,2026-03-17,review-for-delete,rule,promotional subject,ok
+19cfced9d511c541,info@email.meetup.com,Just scheduled: Steel TIG Welding Safety and Basic Usage $30 Class Fee (Members Only),2026-03-17,review-for-delete,rule,meetup sender domain,ok
+19cfc9bf28b74a8e,info@yakimavalleyhops.com,So; we're trying a thing...,2026-03-17,review-for-delete,larry,Promotional product email with no transactional content,ok
+19cfc99bac668bfc,hello@jensonusa.com,Who's in control? Meet the newest FOX FLOAT X and DHX,2026-03-17,review-for-delete,larry,Promotional product email with no transactional content,ok
+19cfbdf38182f6c0,microcenter@email.microcenter.com,Dell 16" Laptop $799! Lenovo 15.6" Gaming Laptop $699,2026-03-17,review-for-delete,larry,Promotional product email with no transactional content,ok
+19cf89b52aafb355,info@mail.levi.com,Every wash you could imagine,2026-03-16,review-for-delete,larry,Generic promotional email with discount code but no transactional content,ok
+19cf6c1c0b3324d4,info@mail.levi.com,Ends today! 30% off + free shipping,2026-03-16,review-for-delete,rule,promotional subject,ok
+19cf63e300b117bb,no-reply@marketing.lyftmail.com,Get 10% off scheduled airport rides,2026-03-16,review-for-delete,larry,Lyft promotional email (not a ride receipt) with no transactional content,ok
+19cf3872b8edbe4f,info@mail.levi.com,Brand new fits,2026-03-15,review-for-delete,larry,Generic promotional email with discount code but no transactional content,ok
+19cf38aaa639e510,no-reply@lyftmail.com,Your ride with wilson ferley on March 15,2026-03-15,keep,rule,ride receipt,n/a

@@ -1,0 +1,78 @@
+[2026-03-12 11:59:48Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-12 11:59:48Z] Using last_processed_email: 2025/02/16
+[2026-03-12 11:59:48Z] Cutoff date (normalised): 2025/02/16
+[2026-03-12 11:59:48Z] Searching Gmail: before:2025/02/16 --max 20
+[2026-03-12 11:59:48Z] Parsed 20 new emails to evaluate
+[2026-03-12 11:59:48Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-12T11:59:48Z]   [1950b1927f0a609d] info@mail.levi.com | New washes just arrived
+[2026-03-12T11:59:49Z]     has_attachment: False
+[2026-03-12T11:59:49Z]     => pending, fetching full body...
+[2026-03-12T11:59:49Z]     => pending (Larry evaluates)
+[2026-03-12T11:59:49Z]   [1950accf1ca0f77c] info@email.meetup.com | Join 6 Inspired Makers at "Sew Awesome! (Textile Arts & Crafts) tomorr
+[2026-03-12T11:59:50Z]     has_attachment: False
+[2026-03-12T11:59:50Z]     => label (meetup sender domain)
+[2026-03-12T11:59:50Z]   [19509d3c09f76b8b] competitivecyclist@b.competitivecyclist.com | Top road & MTB footwear brands of our Semi-Annual Sale
+[2026-03-12T11:59:50Z]     has_attachment: False
+[2026-03-12T11:59:50Z]     => pending, fetching full body...
+[2026-03-12T11:59:50Z]     => pending (Larry evaluates)
+[2026-03-12T11:59:50Z]   [19509b2466b61904] edwardw@roadid.com | Get ready—big savings drop tomorrow!
+[2026-03-12T11:59:51Z]     has_attachment: False
+[2026-03-12T11:59:51Z]     => pending, fetching full body...
+[2026-03-12T11:59:51Z]     => pending (Larry evaluates)
+[2026-03-12T11:59:51Z]   [1950747336db48be] info@email.meetup.com | 📅 Thursday: Join 4 Inspired Makers at "3D Printer Orientation: Printin
+[2026-03-12T11:59:51Z]     has_attachment: False
+[2026-03-12T11:59:51Z]     => label (meetup sender domain)
+[2026-03-12T11:59:51Z]   [19505f3912272557] info@mail.levi.com | Styled with love
+[2026-03-12T11:59:52Z]     has_attachment: False
+[2026-03-12T11:59:52Z]     => pending, fetching full body...
+[2026-03-12T11:59:52Z]     => pending (Larry evaluates)
+[2026-03-12T11:59:52Z]   [19504feee12b0390] sales@myotcstore.com | Love is in the Air! Up to 50% Off Storewide!
+[2026-03-12T11:59:53Z]     has_attachment: False
+[2026-03-12T11:59:53Z]     => label (promotional subject)
+[2026-03-12T11:59:53Z]   [19504c3d1cc5bcbe] info@email.meetup.com | Tomorrow: A waitlist is available for "Laser Cutter Orientation (Membe
+[2026-03-12T11:59:53Z]     has_attachment: False
+[2026-03-12T11:59:53Z]     => label (meetup sender domain)
+[2026-03-12T11:59:53Z]   [1950495fc44f761d] competitivecyclist@b.competitivecyclist.com | Up to 50% off Giro, FOX, Specialized, Pearl Izumi & more
+[2026-03-12T11:59:53Z]     has_attachment: False
+[2026-03-12T11:59:53Z]     => label (promotional subject)
+[2026-03-12T11:59:53Z]   [1950229a74226635] info@email.meetup.com | 📅 Wednesday: Join 7 Inspired Makers at "3D Printing Orientation: Model
+[2026-03-12T11:59:54Z]     has_attachment: False
+[2026-03-12T11:59:54Z]     => label (meetup sender domain)
+[2026-03-12T11:59:54Z]   [195020ddc7d35beb] info@mail.levi.com | The best of the best
+[2026-03-12T11:59:54Z]     has_attachment: False
+[2026-03-12T11:59:54Z]     => pending, fetching full body...
+[2026-03-12T11:59:54Z]     => pending (Larry evaluates)
+[2026-03-12T11:59:54Z]   [19500cdc49ed2ec9] info@mail.levi.com | NOW: Get an extra 40% off sale
+[2026-03-12T11:59:55Z]     has_attachment: False
+[2026-03-12T11:59:55Z]     => label (promotional subject)
+[2026-03-12T11:59:55Z]   [195007b9c086bb81] info@brusso.com | 15% Off Brass Pulls
+[2026-03-12T11:59:55Z]     has_attachment: False
+[2026-03-12T11:59:55Z]     => label (promotional subject)
+[2026-03-12T11:59:55Z]   [194ff6c03f566351] competitivecyclist@b.competitivecyclist.com | $2,000 off MTBs inside 🤯
+[2026-03-12T11:59:56Z]     has_attachment: False
+[2026-03-12T11:59:56Z]     => pending, fetching full body...
+[2026-03-12T11:59:56Z]     => pending (Larry evaluates)
+[2026-03-12T11:59:56Z]   [194fcf799314d1e4] info@mail.levi.com | A fresh take on head-to-toe denim
+[2026-03-12T11:59:56Z]     has_attachment: False
+[2026-03-12T11:59:56Z]     => pending, fetching full body...
+[2026-03-12T11:59:57Z]     => pending (Larry evaluates)
+[2026-03-12T11:59:57Z]   [194fcba397a735bb] info@email.meetup.com | 📅 Tuesday: Join 5 Inspired Makers at "Weekly Open Make Night"
+[2026-03-12T11:59:57Z]     has_attachment: False
+[2026-03-12T11:59:57Z]     => label (meetup sender domain)
+[2026-03-12T11:59:57Z]   [194fbd106263b0f2] info@email.meetup.com | 📅 Just scheduled: Machine Shop Lathe 101 (Members Only)
+[2026-03-12T11:59:57Z]     has_attachment: False
+[2026-03-12T11:59:57Z]     => label (meetup sender domain)
+[2026-03-12T11:59:57Z]   [194fba7058127086] info@mail.levi.com | Jeans made for boots
+[2026-03-12T11:59:58Z]     has_attachment: False
+[2026-03-12T11:59:58Z]     => pending, fetching full body...
+[2026-03-12T11:59:58Z]     => pending (Larry evaluates)
+[2026-03-12T11:59:58Z]   [194fb69bf73d82aa] info@email.meetup.com | Tomorrow: A waitlist is available for "Woodshop Router (Members Only)"
+[2026-03-12T11:59:58Z]     has_attachment: False
+[2026-03-12T11:59:58Z]     => label (meetup sender domain)
+[2026-03-12T11:59:58Z]   [194fac0b94dffd49] festool-us@email.festool.com | Updates to Our Privacy Policy and Terms of Use
+[2026-03-12T11:59:59Z]     has_attachment: False
+[2026-03-12T11:59:59Z]     => pending, fetching full body...
+[2026-03-12T11:59:59Z]     => pending (Larry evaluates)
+[2026-03-12T11:59:59Z] Wrote 20 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-12 11:59:59Z] === fetch.sh complete ===
+[2026-03-12 11:59:59Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

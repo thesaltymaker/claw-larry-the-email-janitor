@@ -1,0 +1,103 @@
+[2026-03-10 15:33:14Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-10 15:33:14Z] Using last_processed_date: 2025/07/18
+[2026-03-10 15:33:14Z] Cutoff date (normalised): 2025/07/18
+[2026-03-10 15:33:14Z] Searching Gmail: before:2025/07/18 --max 25
+[2026-03-10 15:33:15Z] Parsed 25 new emails to evaluate
+[2026-03-10 15:33:15Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-10T15:33:15Z]   [19819e022c188a84] info@mail.levi.com | Built for baggy days
+[2026-03-10T15:33:15Z]     has_attachment: False
+[2026-03-10T15:33:15Z]     => pending, fetching full body...
+[2026-03-10T15:33:16Z]     => pending (Larry evaluates)
+[2026-03-10T15:33:16Z]   [1981947712351740] no-reply@email.alltrails.com | New! Trail Conditions 🌤️
+[2026-03-10T15:33:16Z]     has_attachment: False
+[2026-03-10T15:33:16Z]     => pending, fetching full body...
+[2026-03-10T15:33:17Z]     => pending (Larry evaluates)
+[2026-03-10T15:33:17Z]   [19818fee59677f90] hello@jensonusa.com | Drum Roll Please....the Summer Bike Buyers Guide Is Here
+[2026-03-10T15:33:17Z]     has_attachment: False
+[2026-03-10T15:33:17Z]     => pending, fetching full body...
+[2026-03-10T15:33:17Z]     => pending (Larry evaluates)
+[2026-03-10T15:33:17Z]   [19818f6a44d0cb83] sales@silca.cc | Learn how to turn Secret Chain Blend up to 11!
+[2026-03-10T15:33:18Z]     has_attachment: False
+[2026-03-10T15:33:18Z]     => pending, fetching full body...
+[2026-03-10T15:33:18Z]     => pending (Larry evaluates)
+[2026-03-10T15:33:18Z]   [1981865e0179c6b4] microcenter@email.microcenter.com | Anker PowerDrive Car Charger $19...64GB USB Flash Drive 5-Pack $19
+[2026-03-10T15:33:19Z]     has_attachment: False
+[2026-03-10T15:33:19Z]     => pending, fetching full body...
+[2026-03-10T15:33:19Z]     => pending (Larry evaluates)
+[2026-03-10T15:33:19Z]   [198184335c2c700d] edwardw@roadid.com | Performance Hats built to take the heat.
+[2026-03-10T15:33:19Z]     has_attachment: False
+[2026-03-10T15:33:19Z]     => pending, fetching full body...
+[2026-03-10T15:33:20Z]     => pending (Larry evaluates)
+[2026-03-10T15:33:20Z]   [19815ee9c999cc47] bikefoolery@gmail.com | 
+[2026-03-10T15:33:20Z]     WARNING: metadata fetch failed for 19815ee9c999cc47: Expecting value: line 1 column 1 (char 0)
+[2026-03-10T15:33:20Z]     => pending, fetching full body...
+[2026-03-10T15:33:20Z]     => WARNING: empty body response, leaving as pending
+[2026-03-10T15:33:20Z]   [19815ed53e6e641c] bikefoolery@gmail.com | 
+[2026-03-10T15:33:21Z]     has_attachment: False
+[2026-03-10T15:33:21Z]     => pending, fetching full body...
+[2026-03-10T15:33:21Z]     => pending (Larry evaluates)
+[2026-03-10T15:33:21Z]   [1981084b604a79ed] info@announcements.soundcloud.com | Weekly Download: Explore The Evolution of Latin House, Plus Support Tr
+[2026-03-10T15:33:22Z]     has_attachment: False
+[2026-03-10T15:33:22Z]     => label (soundcloud sender)
+[2026-03-10T15:33:22Z]   [198105bcb20920eb] no-reply@email.alltrails.com | 25 trails to spark your summer wanderlust
+[2026-03-10T15:33:22Z]     has_attachment: False
+[2026-03-10T15:33:22Z]     => pending, fetching full body...
+[2026-03-10T15:33:22Z]     => pending (Larry evaluates)
+[2026-03-10T15:33:22Z]   [19810264dd32c867] info@mail.levi.com | Welcome to points!
+[2026-03-10T15:33:23Z]     has_attachment: False
+[2026-03-10T15:33:23Z]     => pending, fetching full body...
+[2026-03-10T15:33:23Z]     => pending (Larry evaluates)
+[2026-03-10T15:33:23Z]   [1980f3f7fc04a0ae] info@brusso.com | Your Brass Hardware: Keeping That Fresh Shine
+[2026-03-10T15:33:24Z]     has_attachment: False
+[2026-03-10T15:33:24Z]     => pending, fetching full body...
+[2026-03-10T15:33:24Z]     => pending (Larry evaluates)
+[2026-03-10T15:33:24Z]   [1980eaa93732124e] sales@silca.cc | Why Are You Still Degreasing the Hard Way?
+[2026-03-10T15:33:24Z]     has_attachment: False
+[2026-03-10T15:33:24Z]     => pending, fetching full body...
+[2026-03-10T15:33:25Z]     => pending (Larry evaluates)
+[2026-03-10T15:33:25Z]   [1980e9e25afd3fa1] hello@jensonusa.com | Finetune Your Fit with the Right Handlebars
+[2026-03-10T15:33:25Z]     has_attachment: False
+[2026-03-10T15:33:25Z]     => pending, fetching full body...
+[2026-03-10T15:33:26Z]     => pending (Larry evaluates)
+[2026-03-10T15:33:26Z]   [1980e205ac6a8ab4] microcenter@email.microcenter.com | MSI Aegis RS2 AI Gaming PC $1999...PowerSpec 5070 Gaming PC $1699
+[2026-03-10T15:33:26Z]     has_attachment: False
+[2026-03-10T15:33:26Z]     => pending, fetching full body...
+[2026-03-10T15:33:26Z]     => pending (Larry evaluates)
+[2026-03-10T15:33:26Z]   [1980b65478964aa2] hello@jensonusa.com | FINAL HOURS! TRAIL DAYS ENDS TONIGHT
+[2026-03-10T15:33:27Z]     has_attachment: False
+[2026-03-10T15:33:27Z]     => pending, fetching full body...
+[2026-03-10T15:33:27Z]     => pending (Larry evaluates)
+[2026-03-10T15:33:27Z]   [1980a106a7bceb78] info@mail.levi.com | Still time to shop: 50-70% off sale
+[2026-03-10T15:33:28Z]     has_attachment: False
+[2026-03-10T15:33:28Z]     => label (promotional subject)
+[2026-03-10T15:33:28Z]   [198095881f2ab403] competitivecyclist@b.competitivecyclist.com | Don’t miss the finish line: 20% off 1 item ends today!
+[2026-03-10T15:33:28Z]     has_attachment: False
+[2026-03-10T15:33:28Z]     => label (promotional subject)
+[2026-03-10T15:33:28Z]   [19808f3d194b64cf] info@newharmonyinn.com | Thank you for your reservation - let us help you plan your stay
+[2026-03-10T15:33:28Z]     has_attachment: False
+[2026-03-10T15:33:28Z]     => keep (personal category label)
+[2026-03-10T15:33:28Z]   [19808cfb1e49da66] info@evocsports.us | HERE'S $10 OFF YOUR NEXT PURCHASE
+[2026-03-10T15:33:29Z]     has_attachment: False
+[2026-03-10T15:33:29Z]     => pending, fetching full body...
+[2026-03-10T15:33:29Z]     => pending (Larry evaluates)
+[2026-03-10T15:33:29Z]   [19806074739e8f68] no-reply@email.alltrails.com | Enjoy a free week of AllTrails+ on us
+[2026-03-10T15:33:29Z]     has_attachment: False
+[2026-03-10T15:33:29Z]     => pending, fetching full body...
+[2026-03-10T15:33:30Z]     => pending (Larry evaluates)
+[2026-03-10T15:33:30Z]   [1980605670b4e561] info@mail.levi.com | Nothing beats a straight fit
+[2026-03-10T15:33:30Z]     has_attachment: False
+[2026-03-10T15:33:30Z]     => pending, fetching full body...
+[2026-03-10T15:33:31Z]     => pending (Larry evaluates)
+[2026-03-10T15:33:31Z]   [198051fcdf70b38b] info@mail.levi.com | 50-70% off select jeans, shorts & more
+[2026-03-10T15:33:31Z]     has_attachment: False
+[2026-03-10T15:33:31Z]     => label (promotional subject)
+[2026-03-10T15:33:31Z]   [198045633c146dbf] sales@silca.cc | Sold Out 4x times In a row NOW BACK
+[2026-03-10T15:33:31Z]     has_attachment: False
+[2026-03-10T15:33:31Z]     => pending, fetching full body...
+[2026-03-10T15:33:32Z]     => pending (Larry evaluates)
+[2026-03-10T15:33:32Z]   [19804263a32a9087] competitivecyclist@b.competitivecyclist.com | Shop now if you want to beat the clock...
+[2026-03-10T15:33:32Z]     has_attachment: False
+[2026-03-10T15:33:32Z]     => label (promotional subject)
+[2026-03-10T15:33:32Z] Wrote 25 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-10 15:33:32Z] === fetch.sh complete ===
+[2026-03-10 15:33:32Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

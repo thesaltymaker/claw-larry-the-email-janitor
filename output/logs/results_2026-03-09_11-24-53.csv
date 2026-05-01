@@ -1,0 +1,24 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+19b15b93907f984d,info@email.meetup.com,📅 Just scheduled: Family Open Make Day,2025-12-12,review-for-delete,rule,meetup sender domain,ok
+19afeef6e77e8f3e,info@email.meetup.com,📅 Just scheduled: Make a Wooden Kumiko Christmas Ornament (Members Only),2025-12-08,review-for-delete,rule,meetup sender domain,ok
+19af48aa927c80cd,info@email.meetup.com,📅 Just scheduled: Machine Shop Lathe 101 (Members Only),2025-12-06,review-for-delete,rule,meetup sender domain,ok
+19ee2d6533a6cba,info@email.meetup.com,📅 Just scheduled: Feb 2026 Homebrew Hillsborough: Rapid7,2025-12-05,review-for-delete,rule,meetup sender domain,FAILED
+19ae9bdb04d9e080,info@email.meetup.com,📅 Just scheduled: Woodshop Tool Sign Off-Jointer; Planer; & Bandsaw (Members Only),2025-12-04,review-for-delete,rule,meetup sender domain,ok
+19a94b24ae3a2c67,no-reply@marketing.lyftmail.com,Life hack: Low-stress airport ride,2025-11-17,review-for-delete,larry,body contains promotional content without transactional data,ok
+19a93b16790aad3e,info@mail.levi.com,Something big is coming,2025-11-17,review-for-delete,larry,body contains promotional content without transactional data,ok
+19a91e980eea36a5,info@evocsports.us,Chill Out & Save: 20% Off All Winter Gear!,2025-11-17,review-for-delete,rule,promotional subject,ok
+19a8f559934002fc,edwardw@roadid.com,The Clock’s Ticking: 50% OFF Ends at 10PM!,2025-11-16,review-for-delete,rule,promotional subject,ok
+19a8f0307dd46876,hello@jensonusa.com,NEW BLACK FRIDAY BRAND SALES JUST DROPPED,2025-11-16,review-for-delete,rule,promotional subject,ok
+19a8e79182047b1f,edwardw@roadid.com,🚨 Our BIGGEST Offer of the Season is LIVE,2025-11-16,review-for-delete,rule,promotional subject,ok
+19a8da8069ca9241,no-reply@email.alltrails.com,Pssst 👀 Want 30% off?,2025-11-16,review-for-delete,rule,promotional subject,ok
+19a8d96b13955785,worldofhyatt@loyalty.hyatt.com,Turn Limited-Time Cyber Savings Into Worldwide Adventure,2025-11-16,review-for-delete,rule,promotional subject,ok
+19a88f114dd1706b,info@mail.levi.com,Make your move,2025-11-15,review-for-delete,rule,promotional subject,ok
+19a8877bea3bd7d3,hello@jensonusa.com,You're the best! 🚴,2025-11-15,review-for-delete,rule,promotional subject,ok
+19a84c45227e852e,worldofhyatt@loyalty.hyatt.com,Last Chance to Earn 2X Tier-Qualifying Night Credits + up to 60;000 Bonus Points,2025-11-14,review-for-delete,rule,promotional subject,ok
+19a82e7700023190,microcenter@email.microcenter.com,Early Black Friday Deals 11/14-11/16!,2025-11-14,review-for-delete,rule,promotional subject,ok
+19a82753affe4dc6,edwardw@roadid.com,Clear your schedule. Seriously.,2025-11-14,review-for-delete,rule,promotional subject,ok
+19af43f979f0717e,no-reply@twitch.tv,Your Twitch Account - Successful Log-in,2025-12-06,keep,rule,personal category label,n/a
+19ad1cc4d0476bfd,thesaltymaker@gmail.com,Cutting Board 101 Class 11-29-2025 Payment Request,2025-11-29,keep,rule,personal category label,n/a
+19ad1c76d0d0177a,thesaltymaker@gmail.com,Led sign class 11-22-2025 Payment Request,2025-11-29,keep,rule,personal category label,n/a
+19ad1bdc8032e04e,thesaltymaker@gmail.com,BJP class 11 13 2025,2025-11-29,keep,rule,personal category label,n/a
+19a8235a0749ef57,no-reply@cc.yahoo.com,Passkey created for your Yahoo account,2025-11-13,keep,rule,personal category label,n/a

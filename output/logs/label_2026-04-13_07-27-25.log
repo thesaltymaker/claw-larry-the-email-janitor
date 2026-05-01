@@ -1,0 +1,18 @@
+[2026-04-13 11:27:25Z] === label.sh started ===
+[2026-04-13 11:27:25Z] Auth OK
+[2026-04-13 11:27:25Z] Sanitize: 
+[2026-04-13 11:27:25Z] DEBUG: validation raw result: 'OK total=50 label=0 keep=39'
+[2026-04-13 11:27:25Z] approved.json validation: OK total=50 label=0 keep=39
+[2026-04-13 11:27:25Z] To label: 0  |  To keep: 39
+[2026-04-13 11:27:25Z] No threads to label this batch.
+[2026-04-13 11:27:26Z] CSV written: /home/thesa/.openclaw/workspace/larry-the-email-janitor/output/logs/results_2026-04-13_07-27-25.csv
+[2026-04-13 11:27:26Z] Updated evaluated_emails.log (+39 entries)
+[2026-04-13 11:27:26Z] Updated last_processed_email.txt: 2021/12/05 (earliest email in batch)
+[2026-04-13 11:27:26Z] Post-label recount — labeled: 0, kept: 39, label_failures: 0
+[2026-04-13 11:27:26Z] === label.sh complete ===
+[2026-04-13 11:27:26Z]   Total evaluated:      39
+[2026-04-13 11:27:26Z]   Labeled:              0
+[2026-04-13 11:27:26Z]   Kept:                 39
+[2026-04-13 11:27:26Z]   Label failures:       0
+[2026-04-13 11:27:26Z]   CSV:                  /home/thesa/.openclaw/workspace/larry-the-email-janitor/output/logs/results_2026-04-13_07-27-25.csv
+[2026-04-13 11:27:26Z]   Log:                  /home/thesa/.openclaw/workspace/larry-the-email-janitor/output/logs/label_2026-04-13_07-27-25.log

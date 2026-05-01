@@ -1,0 +1,18 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+198eb7b66bbe186e,larry,empty email with no content,,review-for-delete,,,ok
+198e912584c696a1,larry,promotional email with no personal data,,review-for-delete,,,ok
+198e8c5d17d67520,larry,promotional email with no personal data,,review-for-delete,,,ok
+198e833ec79437da,larry,promotional email with no personal data,,review-for-delete,,,ok
+198e7fecc56504e4,larry,geocaching event invitation with meaningful content,,keep,,,n/a
+198e7d9c0ae0e482,larry,promotional email with no personal data,,review-for-delete,,,ok
+198e76cbcd51a2cf,larry,promotional email with no personal data,,review-for-delete,,,ok
+198e76852218348f,larry,promotional email with no personal data,,review-for-delete,,,ok
+198e68ac63cfa5ad,larry,promotional email with no personal data,,review-for-delete,,,ok
+198e64488c691b55,larry,promotional email with no personal data,,review-for-delete,,,ok
+198d81734b9d0828,larry,promotional email with no personal data,,review-for-delete,,,ok
+198ccac3e7edfa49,larry,promotional email with no personal data,,review-for-delete,,,ok
+198a8cad7a3d2582,larry,promotional email with no personal data,,review-for-delete,,,ok
+19895fe4dd31ac99,larry,promotional email with no personal data,,review-for-delete,,,ok
+19895994869eb387,larry,promotional email with no personal data,,review-for-delete,,,ok
+1988911347c24a68,larry,transactional email with personal data,,keep,,,n/a
+198e7fecc56504e4,larry,geocaching event invitation with meaningful content,,keep,,,n/a

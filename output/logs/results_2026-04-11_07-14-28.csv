@@ -1,0 +1,11 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+19d49d8ba67c94ee,hello@jensonusa.com,We're cutting you off. For real though; you don't need that new bike.,2026-04-01,review-for-delete,larry,Generic promotional email with no transactional content,ok
+19d46670939f7630,info@mail.levi.com,You (we) love this look,2026-03-31,review-for-delete,larry,Generic promotional email with no transactional content,ok
+19d451ad3adb47fc,info@mail.levi.com,30% off sitewide,2026-03-31,review-for-delete,rule,promotional subject,ok
+19d450c10ff223ac,info@yakimavalleyhops.com,Plan Ahead: Office Closure This Friday,2026-03-31,review-for-delete,larry,Business update with no personal transactional content,ok
+19d44f5210aafbac,newsletter@news.geocaching.com,New tools in the Geocaching app!,2026-03-31,review-for-delete,larry,Promotional newsletter with discount code but no transactional data,ok
+19d44b4dc1cd09d9,hello@jensonusa.com,DEALS ON WHEELS. INDUSTRY NINE. RACE FACE. ZIPP.,2026-03-31,review-for-delete,larry,Promotional product email with no transactional content,ok
+19d44afa3a14d8c8,no-reply@email.alltrails.com,Join a trail cleanup near you,2026-03-31,review-for-delete,larry,Promotional/event email with no transactional content,ok
+19d43f4effb9966b,microcenter@email.microcenter.com,Lenovo Legion Pro 7 OLED 16" Gaming Laptop Computer $1999! PowerSpec G458 Gaming PC $1799!,2026-03-31,review-for-delete,larry,Promotional product email with no transactional content,ok
+19d439bca4648d1c,support@sweatgutr.com,Talk sweaty to me.,2026-03-31,review-for-delete,larry,Generic promotional email with no transactional content,ok
+19d3f67112edfa77,info@yakimavalleyhops.com,Mosaic Flash Sale Ends Tonight,2026-03-30,review-for-delete,larry,Promotional sale email with no transactional content,ok

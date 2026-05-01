@@ -1,0 +1,5 @@
+[2026-04-12 12:59:08Z] === label.sh started ===
+[2026-04-12 12:59:08Z] Auth OK
+[2026-04-12 12:59:08Z] Sanitize: 
+[2026-04-12 12:59:08Z] ERROR: approved.json not found at /home/thesa/.openclaw/workspace/larry-the-email-janitor/approved.json
+[2026-04-12 12:59:08Z] Larry must write approved.json before running label.sh

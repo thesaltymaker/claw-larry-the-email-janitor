@@ -1,0 +1,82 @@
+[2026-04-11 15:07:12Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-11 15:07:12Z] Using last_processed_email: 2025/11/06
+[2026-04-11 15:07:12Z] Cutoff date (normalised): 2025/11/06
+[2026-04-11 15:07:12Z] Searching Gmail: before:2025/11/06 --max 20
+[2026-04-11 15:07:13Z] Parsed 20 new emails to evaluate
+[2026-04-11 15:07:13Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-11T15:07:13Z]   [19a541b299880ab1] edwardw@roadid.com | Heads up, overachievers: 30% Off starts TOMORROW. 🐦
+[2026-04-11T15:07:13Z]     has_attachment: False
+[2026-04-11T15:07:13Z]     => label (promotional subject)
+[2026-04-11T15:07:13Z]   [19a50ff0ebd1d0ec] no-reply@marketing.lyftmail.com | We upgraded you to an Extra Comfort car.
+[2026-04-11T15:07:13Z]     has_attachment: False
+[2026-04-11T15:07:13Z]     => pending, fetching full body...
+[2026-04-11T15:07:14Z]     => pending (Larry evaluates)
+[2026-04-11T15:07:14Z]   [19a502514d7f585a] hello@jensonusa.com | Pssst! Early Black Friday Deals Just Landed
+[2026-04-11T15:07:14Z]     has_attachment: False
+[2026-04-11T15:07:14Z]     => pending, fetching full body...
+[2026-04-11T15:07:15Z]     => pending (Larry evaluates)
+[2026-04-11T15:07:15Z]   [19a4f2c2b0059f9d] microcenter@email.microcenter.com | ASUS ROG Strix 16" Gaming Laptop $1799...MSI Codex Z2 Gaming PC $1499
+[2026-04-11T15:07:15Z]     has_attachment: False
+[2026-04-11T15:07:15Z]     => pending, fetching full body...
+[2026-04-11T15:07:15Z]     => pending (Larry evaluates)
+[2026-04-11T15:07:15Z]   [19a4c60ce78c098f] sales@kaliprotectives.com | Back on Pinkbike and better than ever ⚡
+[2026-04-11T15:07:16Z]     has_attachment: False
+[2026-04-11T15:07:16Z]     => pending, fetching full body...
+[2026-04-11T15:07:16Z]     => pending (Larry evaluates)
+[2026-04-11T15:07:16Z]   [19a4bbad2b58faf6] no-reply@lyftmail.com | Your ride with Barekzai on November 3
+[2026-04-11T15:07:17Z]     has_attachment: False
+[2026-04-11T15:07:17Z]     => keep (ride receipt)
+[2026-04-11T15:07:17Z]   [19a44ff635900cf4] 18136932404.12345012686.T6rHKQrFrx@txt.voice.google.com | New text message from (234) 501-2686
+[2026-04-11T15:07:17Z]     has_attachment: False
+[2026-04-11T15:07:17Z]     => keep (SMS carrier gateway sender)
+[2026-04-11T15:07:17Z]   [19a3057392694e22] team@dndbeyond.com | Updates to our Terms of Service and Privacy Notice
+[2026-04-11T15:07:17Z]     has_attachment: False
+[2026-04-11T15:07:17Z]     => pending, fetching full body...
+[2026-04-11T15:07:18Z]     => pending (Larry evaluates)
+[2026-04-11T15:07:18Z]   [19a2c8ec2ee9ec20] no-reply@email.alltrails.com | AllTrails x Momofuku: Trail-ready noodles for your next hike
+[2026-04-11T15:07:18Z]     has_attachment: False
+[2026-04-11T15:07:18Z]     => pending, fetching full body...
+[2026-04-11T15:07:18Z]     => pending (Larry evaluates)
+[2026-04-11T15:07:18Z]   [19a2c6f8fe59fcfa] hello@jensonusa.com | 31 Years Strong + 20% OFF Just for You 🎉
+[2026-04-11T15:07:19Z]     has_attachment: False
+[2026-04-11T15:07:19Z]     => label (promotional subject)
+[2026-04-11T15:07:19Z]   [19a2bf577db9e231] info@mail.levi.com | Black on black, but make it denim
+[2026-04-11T15:07:19Z]     has_attachment: False
+[2026-04-11T15:07:19Z]     => pending, fetching full body...
+[2026-04-11T15:07:20Z]     => pending (Larry evaluates)
+[2026-04-11T15:07:20Z]   [19a1d0edc32f3e61] no-reply@lyftmail.com | Your ride with Mariam on October 24
+[2026-04-11T15:07:20Z]     has_attachment: False
+[2026-04-11T15:07:20Z]     => keep (ride receipt)
+[2026-04-11T15:07:20Z]   [19a11dc856c61cbb] info@yakimavalleyhops.com | 2025 Citra & Centennial Pellets!
+[2026-04-11T15:07:20Z]     has_attachment: False
+[2026-04-11T15:07:20Z]     => pending, fetching full body...
+[2026-04-11T15:07:21Z]     => pending (Larry evaluates)
+[2026-04-11T15:07:21Z]   [19a0182381595fa6] edwardw@roadid.com | Grit, Gratitude, and Total Commitment
+[2026-04-11T15:07:21Z]     has_attachment: False
+[2026-04-11T15:07:21Z]     => pending, fetching full body...
+[2026-04-11T15:07:21Z]     => pending (Larry evaluates)
+[2026-04-11T15:07:21Z]   [199ede751b504159] no-reply@email.alltrails.com | Trail Notes: October Edition
+[2026-04-11T15:07:22Z]     has_attachment: False
+[2026-04-11T15:07:22Z]     => pending, fetching full body...
+[2026-04-11T15:07:23Z]     => pending (Larry evaluates)
+[2026-04-11T15:07:23Z]   [199eddbe371fcc9b] info@elevatecycling.com | Thursday Gear Drop: build your dream setup ⚙️
+[2026-04-11T15:07:23Z]     has_attachment: False
+[2026-04-11T15:07:23Z]     => pending, fetching full body...
+[2026-04-11T15:07:24Z]     => pending (Larry evaluates)
+[2026-04-11T15:07:24Z]   [199ed09df00cbd25] microcenter@email.microcenter.com | Keychron V1 Max Wireless Custom Mechanical Keyboard $99
+[2026-04-11T15:07:24Z]     has_attachment: False
+[2026-04-11T15:07:24Z]     => pending, fetching full body...
+[2026-04-11T15:07:24Z]     => pending (Larry evaluates)
+[2026-04-11T15:07:24Z]   [199e8ad1c66300b4] hello@jensonusa.com | Chelsea Kimball Sends It @ Rampage
+[2026-04-11T15:07:25Z]     has_attachment: False
+[2026-04-11T15:07:25Z]     => pending, fetching full body...
+[2026-04-11T15:07:25Z]     => pending (Larry evaluates)
+[2026-04-11T15:07:25Z]   [199e818e19721f13] no-reply@marketing.lyftmail.com | Claim 20% off 5 rides before it's gone
+[2026-04-11T15:07:25Z]     has_attachment: False
+[2026-04-11T15:07:25Z]     => label (promotional subject)
+[2026-04-11T15:07:25Z]   [199e4ce300a61ca0] competitivecyclist@b.competitivecyclist.com | Up to 40% off Cervélo bikes & more
+[2026-04-11T15:07:26Z]     has_attachment: False
+[2026-04-11T15:07:26Z]     => label (promotional subject)
+[2026-04-11T15:07:26Z] Wrote 20 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-11 15:07:26Z] === fetch.sh complete ===
+[2026-04-11 15:07:26Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

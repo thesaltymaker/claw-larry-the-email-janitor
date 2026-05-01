@@ -1,0 +1,75 @@
+[2026-03-10 15:15:23Z] === label.sh started ===
+[2026-03-10 15:15:23Z] Auth OK
+[2026-03-10 15:15:23Z] Sanitize: OK: no sanitization needed
+[2026-03-10 15:15:23Z] DEBUG: validation raw result: 'OK total=20 label=19 keep=1'
+[2026-03-10 15:15:23Z] approved.json validation: OK total=20 label=19 keep=1
+[2026-03-10 15:15:23Z] To label: 19  |  To keep: 1
+[2026-03-10 15:15:23Z] Applying label Label_2751606050804256082 to 19 threads...
+[2026-03-10 15:15:24Z]   1985e2e55a2c819d: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 15:15:24Z] WARNING: possible failure for 1985e2e55a2c819d
+[2026-03-10 15:15:24Z]   1985e2c6364f952f: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 15:15:24Z] WARNING: possible failure for 1985e2c6364f952f
+[2026-03-10 15:15:25Z]   1985d7e6733d3c34: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 15:15:25Z] WARNING: possible failure for 1985d7e6733d3c34
+[2026-03-10 15:15:25Z]   1985d3c708150b36: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 15:15:25Z] WARNING: possible failure for 1985d3c708150b36
+[2026-03-10 15:15:26Z]   1985c9a13b237485: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 15:15:26Z] WARNING: possible failure for 1985c9a13b237485
+[2026-03-10 15:15:26Z]   1985c5a4e3f2b178: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 15:15:26Z] WARNING: possible failure for 1985c5a4e3f2b178
+[2026-03-10 15:15:27Z]   1985b9c666d8f9f3: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 15:15:27Z] WARNING: possible failure for 1985b9c666d8f9f3
+[2026-03-10 15:15:28Z]   1985b0d3445d54e8: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 15:15:28Z] WARNING: possible failure for 1985b0d3445d54e8
+[2026-03-10 15:15:28Z]   1985a6b90c0b80a4: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 15:15:28Z] WARNING: possible failure for 1985a6b90c0b80a4
+[2026-03-10 15:15:29Z]   1985a0e82d620c8d: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 15:15:29Z] WARNING: possible failure for 1985a0e82d620c8d
+[2026-03-10 15:15:29Z]   1985998d7746505c: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 15:15:29Z] WARNING: possible failure for 1985998d7746505c
+[2026-03-10 15:15:30Z]   1985915d7a32c3c5: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 15:15:30Z] WARNING: possible failure for 1985915d7a32c3c5
+[2026-03-10 15:15:30Z]   198589e55b353e04: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 15:15:30Z] WARNING: possible failure for 198589e55b353e04
+[2026-03-10 15:15:31Z]   198581c7104c80d3: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 15:15:31Z] WARNING: possible failure for 198581c7104c80d3
+[2026-03-10 15:15:31Z]   198579a383011426: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 15:15:31Z] WARNING: possible failure for 198579a383011426
+[2026-03-10 15:15:32Z]   1985718c34947c63: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 15:15:32Z] WARNING: possible failure for 1985718c34947c63
+[2026-03-10 15:15:32Z]   1985676d6a80b54b: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 15:15:32Z] WARNING: possible failure for 1985676d6a80b54b
+[2026-03-10 15:15:33Z]   19855f6421e0d8c2: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 15:15:33Z] WARNING: possible failure for 19855f6421e0d8c2
+[2026-03-10 15:15:33Z]   1985574a838254b9: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 15:15:33Z] WARNING: possible failure for 1985574a838254b9
+[2026-03-10 15:15:33Z] WARNING: 19 threads may have failed:
+[2026-03-10 15:15:33Z]   - 1985e2e55a2c819d
+[2026-03-10 15:15:33Z]   - 1985e2c6364f952f
+[2026-03-10 15:15:33Z]   - 1985d7e6733d3c34
+[2026-03-10 15:15:33Z]   - 1985d3c708150b36
+[2026-03-10 15:15:33Z]   - 1985c9a13b237485
+[2026-03-10 15:15:33Z]   - 1985c5a4e3f2b178
+[2026-03-10 15:15:33Z]   - 1985b9c666d8f9f3
+[2026-03-10 15:15:33Z]   - 1985b0d3445d54e8
+[2026-03-10 15:15:33Z]   - 1985a6b90c0b80a4
+[2026-03-10 15:15:33Z]   - 1985a0e82d620c8d
+[2026-03-10 15:15:33Z]   - 1985998d7746505c
+[2026-03-10 15:15:33Z]   - 1985915d7a32c3c5
+[2026-03-10 15:15:33Z]   - 198589e55b353e04
+[2026-03-10 15:15:33Z]   - 198581c7104c80d3
+[2026-03-10 15:15:33Z]   - 198579a383011426
+[2026-03-10 15:15:33Z]   - 1985718c34947c63
+[2026-03-10 15:15:33Z]   - 1985676d6a80b54b
+[2026-03-10 15:15:33Z]   - 19855f6421e0d8c2
+[2026-03-10 15:15:33Z]   - 1985574a838254b9
+[2026-03-10 15:15:34Z] CSV written: /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-10_11-15-23.csv
+[2026-03-10 15:15:34Z] Updated evaluated_emails.log (+20 entries)
+[2026-03-10 15:15:34Z] Updated last_processed_date.txt: 2025/07/24 (earliest email in batch)
+[2026-03-10 15:15:34Z] === label.sh complete ===
+[2026-03-10 15:15:34Z]   Total evaluated:      20
+[2026-03-10 15:15:34Z]   Labeled:              19
+[2026-03-10 15:15:34Z]   Kept:                 1
+[2026-03-10 15:15:34Z]   Label failures:       19
+[2026-03-10 15:15:34Z]   CSV:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-10_11-15-23.csv
+[2026-03-10 15:15:34Z]   Log:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/label_2026-03-10_11-15-23.log

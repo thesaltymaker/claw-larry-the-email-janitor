@@ -1,0 +1,197 @@
+[2026-04-11 17:26:38Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-11 17:26:38Z] Using last_processed_email: 2025/04/24
+[2026-04-11 17:26:38Z] Cutoff date (normalised): 2025/04/24
+[2026-04-11 17:26:38Z] Searching Gmail: before:2025/04/24 --max 50
+[2026-04-11 17:26:39Z] Parsed 50 new emails to evaluate
+[2026-04-11 17:26:39Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-11T17:26:39Z]   [196650d52d82833f] competitivecyclist@b.competitivecyclist.com | 🏅Gold-tier Shimano shoe + pedal pairs🏅
+[2026-04-11T17:26:39Z]     has_attachment: False
+[2026-04-11T17:26:39Z]     => pending, fetching full body...
+[2026-04-11T17:26:40Z]     => pending (Larry evaluates)
+[2026-04-11T17:26:40Z]   [19664c4991c20688] hello@jensonusa.com | Welcome. We're stoked to keep you exploring.
+[2026-04-11T17:26:40Z]     has_attachment: False
+[2026-04-11T17:26:40Z]     => pending, fetching full body...
+[2026-04-11T17:26:41Z]     => pending (Larry evaluates)
+[2026-04-11T17:26:41Z]   [196641fd3e6d6ae8] Hyatt@em.hyatt.com | Act Now to Take Advantage of Your Bonita Springs Vacation Package
+[2026-04-11T17:26:41Z]     has_attachment: False
+[2026-04-11T17:26:41Z]     => pending, fetching full body...
+[2026-04-11T17:26:41Z]     => pending (Larry evaluates)
+[2026-04-11T17:26:41Z]   [19663c5656ff1b53] competitivecyclist@b.competitivecyclist.com | 4 new brakes from SRAM!
+[2026-04-11T17:26:42Z]     has_attachment: False
+[2026-04-11T17:26:42Z]     => pending, fetching full body...
+[2026-04-11T17:26:42Z]     => pending (Larry evaluates)
+[2026-04-11T17:26:42Z]   [19662e7075e8e38f] info@mail.levi.com | 30% off sitewide is almost over
+[2026-04-11T17:26:42Z]     has_attachment: False
+[2026-04-11T17:26:42Z]     => label (promotional subject)
+[2026-04-11T17:26:42Z]   [1965f0f77cc69bce] competitivecyclist@b.competitivecyclist.com | Pedal your dream bike now, pay later
+[2026-04-11T17:26:43Z]     has_attachment: False
+[2026-04-11T17:26:43Z]     => pending, fetching full body...
+[2026-04-11T17:26:44Z]     => pending (Larry evaluates)
+[2026-04-11T17:26:44Z]   [1965ee4a8190ec7b] info@announcements.soundcloud.com | Weekly Download: Reggaeton’s Next Wave 2025, Plus Listen to Exclusive 
+[2026-04-11T17:26:44Z]     has_attachment: False
+[2026-04-11T17:26:44Z]     => label (soundcloud sender domain)
+[2026-04-11T17:26:44Z]   [1965ec0e50661afe] info@email.meetup.com | Tomorrow you’re hosting: Woodshop Tool Sign Off-Jointer, Planer, & Ban
+[2026-04-11T17:26:44Z]     has_attachment: False
+[2026-04-11T17:26:44Z]     => label (meetup sender domain)
+[2026-04-11T17:26:44Z]   [1965e775e3ee20ae] info@yakimavalleyhops.com | LUPOMAX Flash Sale On Now!
+[2026-04-11T17:26:45Z]     has_attachment: False
+[2026-04-11T17:26:45Z]     => pending, fetching full body...
+[2026-04-11T17:26:45Z]     => pending (Larry evaluates)
+[2026-04-11T17:26:45Z]   [1965e207333f8fbe] sales@silca.cc | When Nerdy Questions Meet Real-World Problems
+[2026-04-11T17:26:45Z]     has_attachment: False
+[2026-04-11T17:26:45Z]     => pending, fetching full body...
+[2026-04-11T17:26:46Z]     => pending (Larry evaluates)
+[2026-04-11T17:26:46Z]   [1965dce2001038ce] sales@myotcstore.com | Unlock Radiant Hair - 30% Off Jamaican Oil and Hair Care!
+[2026-04-11T17:26:46Z]     has_attachment: False
+[2026-04-11T17:26:46Z]     => label (promotional subject)
+[2026-04-11T17:26:46Z]   [1965d92ee9cf6de9] info@mail.levi.com | Ends tomorrow: 30% off your favorite jeans
+[2026-04-11T17:26:46Z]     has_attachment: False
+[2026-04-11T17:26:46Z]     => label (promotional subject)
+[2026-04-11T17:26:46Z]   [1965d62b95a77d69] edwardw@roadid.com | Don’t Let Spring’s Freshest Styles Slip Away…
+[2026-04-11T17:26:47Z]     has_attachment: False
+[2026-04-11T17:26:47Z]     => pending, fetching full body...
+[2026-04-11T17:26:47Z]     => pending (Larry evaluates)
+[2026-04-11T17:26:47Z]   [19658e62d91b78b0] competitivecyclist@b.competitivecyclist.com | NEW RockShox Electric Red signature colorway!
+[2026-04-11T17:26:47Z]     has_attachment: False
+[2026-04-11T17:26:47Z]     => pending, fetching full body...
+[2026-04-11T17:26:48Z]     => pending (Larry evaluates)
+[2026-04-11T17:26:48Z]   [1965558a1e7df72b] competitivecyclist@b.competitivecyclist.com | Rapha Pro Team Collection
+[2026-04-11T17:26:48Z]     has_attachment: False
+[2026-04-11T17:26:48Z]     => pending, fetching full body...
+[2026-04-11T17:26:49Z]     => pending (Larry evaluates)
+[2026-04-11T17:26:49Z]   [196543dba6bcdc64] info@mail.levi.com | It’s been a minute
+[2026-04-11T17:26:49Z]     has_attachment: False
+[2026-04-11T17:26:49Z]     => pending, fetching full body...
+[2026-04-11T17:26:49Z]     => pending (Larry evaluates)
+[2026-04-11T17:26:49Z]   [19653caead78731e] info@mail.levi.com | Extra 40% off sale starts now
+[2026-04-11T17:26:50Z]     has_attachment: False
+[2026-04-11T17:26:50Z]     => label (promotional subject)
+[2026-04-11T17:26:50Z]   [19653c2e06ad5207] sales@silca.cc | Wait...How many pros are on wax?
+[2026-04-11T17:26:50Z]     has_attachment: False
+[2026-04-11T17:26:50Z]     => pending, fetching full body...
+[2026-04-11T17:26:51Z]     => pending (Larry evaluates)
+[2026-04-11T17:26:51Z]   [19653772798a6285] competitivecyclist@b.competitivecyclist.com | New bike year?
+[2026-04-11T17:26:51Z]     has_attachment: False
+[2026-04-11T17:26:51Z]     => pending, fetching full body...
+[2026-04-11T17:26:51Z]     => pending (Larry evaluates)
+[2026-04-11T17:26:51Z]   [1964f36f211b15a0] info@mail.levi.com | Sun-ready shorts
+[2026-04-11T17:26:52Z]     has_attachment: False
+[2026-04-11T17:26:52Z]     => pending, fetching full body...
+[2026-04-11T17:26:52Z]     => pending (Larry evaluates)
+[2026-04-11T17:26:52Z]   [1964e416556f39ea] competitivecyclist@b.competitivecyclist.com | This almost never happens!
+[2026-04-11T17:26:53Z]     has_attachment: False
+[2026-04-11T17:26:53Z]     => pending, fetching full body...
+[2026-04-11T17:26:53Z]     => pending (Larry evaluates)
+[2026-04-11T17:26:53Z]   [1964a673f2b50e43] info@mail.levi.com | Rodeo-inspired styles for spring
+[2026-04-11T17:26:53Z]     has_attachment: False
+[2026-04-11T17:26:53Z]     => pending, fetching full body...
+[2026-04-11T17:26:54Z]     => pending (Larry evaluates)
+[2026-04-11T17:26:54Z]   [1964a6669d8e1473] info@mail.levi.com | Buy one get one free on tops
+[2026-04-11T17:26:54Z]     has_attachment: False
+[2026-04-11T17:26:54Z]     => pending, fetching full body...
+[2026-04-11T17:26:55Z]     => pending (Larry evaluates)
+[2026-04-11T17:26:55Z]   [19649a474d3b4410] sales@myotcstore.com | This Week Only: Neutrogena at 30% Off!
+[2026-04-11T17:26:56Z]     has_attachment: False
+[2026-04-11T17:26:56Z]     => label (promotional subject)
+[2026-04-11T17:26:56Z]   [19649489b20ddbd6] competitivecyclist@b.competitivecyclist.com | Deep discounts on all-road & gravel bikes and frames
+[2026-04-11T17:26:56Z]     has_attachment: False
+[2026-04-11T17:26:56Z]     => pending, fetching full body...
+[2026-04-11T17:26:57Z]     => pending (Larry evaluates)
+[2026-04-11T17:26:57Z]   [19648cbc24b9d9ea] edwardw@roadid.com | Don’t Wait—Spring Gear is in Full Bloom
+[2026-04-11T17:26:58Z]     has_attachment: False
+[2026-04-11T17:26:58Z]     => pending, fetching full body...
+[2026-04-11T17:26:58Z]     => pending (Larry evaluates)
+[2026-04-11T17:26:58Z]   [196483c2779a5fea] info@email.meetup.com | Saturday: Join 5 Inspired Makers at "3D Printer Orientation: Printing 
+[2026-04-11T17:26:59Z]     has_attachment: False
+[2026-04-11T17:26:59Z]     => label (meetup sender domain)
+[2026-04-11T17:26:59Z]   [19646a15748cbbd6] info@mail.levi.com | Tried, true, timeless
+[2026-04-11T17:26:59Z]     has_attachment: False
+[2026-04-11T17:26:59Z]     => pending, fetching full body...
+[2026-04-11T17:26:59Z]     => pending (Larry evaluates)
+[2026-04-11T17:26:59Z]   [19644795db14d8f9] info@mail.levi.com | 30% off your favorite styles
+[2026-04-11T17:27:00Z]     has_attachment: False
+[2026-04-11T17:27:00Z]     => label (promotional subject)
+[2026-04-11T17:27:00Z]   [196445187cf7ddc2] sales@silca.cc | Race, event, or big ride coming up? Here is what to do!
+[2026-04-11T17:27:00Z]     has_attachment: False
+[2026-04-11T17:27:00Z]     => pending, fetching full body...
+[2026-04-11T17:27:01Z]     => pending (Larry evaluates)
+[2026-04-11T17:27:01Z]   [196442e878f27173] competitivecyclist@b.competitivecyclist.com | Our 2025 Gravel Apparel Lookbook is here
+[2026-04-11T17:27:01Z]     has_attachment: False
+[2026-04-11T17:27:01Z]     => pending, fetching full body...
+[2026-04-11T17:27:02Z]     => pending (Larry evaluates)
+[2026-04-11T17:27:02Z]   [1963efda9d730a21] competitivecyclist@b.competitivecyclist.com | Best road jerseys of 2025
+[2026-04-11T17:27:02Z]     has_attachment: False
+[2026-04-11T17:27:02Z]     => pending, fetching full body...
+[2026-04-11T17:27:02Z]     => pending (Larry evaluates)
+[2026-04-11T17:27:02Z]   [1963e7d6cf54eb26] edwardw@roadid.com | When Hard Things Choose You
+[2026-04-11T17:27:03Z]     has_attachment: False
+[2026-04-11T17:27:03Z]     => pending, fetching full body...
+[2026-04-11T17:27:03Z]     => pending (Larry evaluates)
+[2026-04-11T17:27:03Z]   [1963b6f6f9068036] info@mail.levi.com | Get the look: Cinch Baggy jeans
+[2026-04-11T17:27:03Z]     has_attachment: False
+[2026-04-11T17:27:03Z]     => pending, fetching full body...
+[2026-04-11T17:27:04Z]     => pending (Larry evaluates)
+[2026-04-11T17:27:04Z]   [1963a87822df7ea1] competitivecyclist@b.competitivecyclist.com | NEW Santa Cruz Bullit
+[2026-04-11T17:27:04Z]     has_attachment: False
+[2026-04-11T17:27:04Z]     => pending, fetching full body...
+[2026-04-11T17:27:05Z]     => pending (Larry evaluates)
+[2026-04-11T17:27:05Z]   [1963a60946bc1638] info@yakimavalleyhops.com | INTRODUCING: 2025 MJF Hop Blend
+[2026-04-11T17:27:05Z]     has_attachment: False
+[2026-04-11T17:27:05Z]     => pending, fetching full body...
+[2026-04-11T17:27:05Z]     => pending (Larry evaluates)
+[2026-04-11T17:27:05Z]   [19639faa240867ae] sales@silca.cc | What Roubaix Taught Us About Everyday Bike Care
+[2026-04-11T17:27:06Z]     has_attachment: False
+[2026-04-11T17:27:06Z]     => pending, fetching full body...
+[2026-04-11T17:27:06Z]     => pending (Larry evaluates)
+[2026-04-11T17:27:06Z]   [19639c4415194eee] sales@myotcstore.com | Exclusive Beauty Deal: 30% Off Neutrogena Bestsellers - Just for You!
+[2026-04-11T17:27:07Z]     has_attachment: False
+[2026-04-11T17:27:07Z]     => label (promotional subject)
+[2026-04-11T17:27:07Z]   [19639877336f3139] microcenter@email.microcenter.com | Dell Inspiron 15.6" Laptop $649...HP Pavilion 16" Laptop $799
+[2026-04-11T17:27:07Z]     has_attachment: False
+[2026-04-11T17:27:07Z]     => pending, fetching full body...
+[2026-04-11T17:27:07Z]     => pending (Larry evaluates)
+[2026-04-11T17:27:07Z]   [19636bf68a249694] arbortech@arbortech.com.au | 🐰 Easter just around the corner! 🎁
+[2026-04-11T17:27:08Z]     has_attachment: False
+[2026-04-11T17:27:08Z]     => pending, fetching full body...
+[2026-04-11T17:27:08Z]     => pending (Larry evaluates)
+[2026-04-11T17:27:08Z]   [19635cbdc57f3b8b] info@mail.levi.com | A lighter approach
+[2026-04-11T17:27:08Z]     has_attachment: False
+[2026-04-11T17:27:08Z]     => pending, fetching full body...
+[2026-04-11T17:27:09Z]     => pending (Larry evaluates)
+[2026-04-11T17:27:09Z]   [1963577666273003] info@brusso.com | Discover the Origin of Brusso
+[2026-04-11T17:27:09Z]     has_attachment: False
+[2026-04-11T17:27:09Z]     => pending, fetching full body...
+[2026-04-11T17:27:10Z]     => pending (Larry evaluates)
+[2026-04-11T17:27:10Z]   [19634d82bda45e51] competitivecyclist@b.competitivecyclist.com | Race ahead of tariffs🚵 order now
+[2026-04-11T17:27:10Z]     has_attachment: False
+[2026-04-11T17:27:10Z]     => keep (order in subject)
+[2026-04-11T17:27:10Z]   [1962fce641d92d51] sales@silca.cc | What Do Pro Wins, Cut Tires, and Chain Waxing Have in Common?
+[2026-04-11T17:27:10Z]     has_attachment: False
+[2026-04-11T17:27:10Z]     => pending, fetching full body...
+[2026-04-11T17:27:11Z]     => pending (Larry evaluates)
+[2026-04-11T17:27:11Z]   [1962fa2346324088] competitivecyclist@b.competitivecyclist.com | Santini Paris Roubaix 2025 Collection is here
+[2026-04-11T17:27:11Z]     has_attachment: False
+[2026-04-11T17:27:11Z]     => pending, fetching full body...
+[2026-04-11T17:27:12Z]     => pending (Larry evaluates)
+[2026-04-11T17:27:12Z]   [1962bf906a1e7b06] Hyatt@em.hyatt.com | You’re So Close to Reaching Discoverist Status
+[2026-04-11T17:27:12Z]     has_attachment: False
+[2026-04-11T17:27:12Z]     => pending, fetching full body...
+[2026-04-11T17:27:12Z]     => pending (Larry evaluates)
+[2026-04-11T17:27:12Z]   [1962b7cb4e8b9381] info@mail.levi.com | Denim really does look better with denim
+[2026-04-11T17:27:13Z]     has_attachment: False
+[2026-04-11T17:27:13Z]     => pending, fetching full body...
+[2026-04-11T17:27:13Z]     => pending (Larry evaluates)
+[2026-04-11T17:27:13Z]   [1962b2933eed419c] info@brusso.com | Where does Brusso come from?
+[2026-04-11T17:27:14Z]     has_attachment: False
+[2026-04-11T17:27:14Z]     => pending, fetching full body...
+[2026-04-11T17:27:14Z]     => pending (Larry evaluates)
+[2026-04-11T17:27:14Z]   [1962a8451e184bfa] sales@myotcstore.com | 🦷 Sparkling Smiles Start Here – Limited-Time Offer Inside!
+[2026-04-11T17:27:14Z]     has_attachment: False
+[2026-04-11T17:27:14Z]     => pending, fetching full body...
+[2026-04-11T17:27:15Z]     => pending (Larry evaluates)
+[2026-04-11T17:27:15Z]   [1962a6f7d8c81d74] competitivecyclist@b.competitivecyclist.com | Pearl izumi SALE: Up to 50% off
+[2026-04-11T17:27:15Z]     has_attachment: False
+[2026-04-11T17:27:15Z]     => label (promotional subject)
+[2026-04-11T17:27:15Z] Wrote 50 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-11 17:27:15Z] === fetch.sh complete ===
+[2026-04-11 17:27:15Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

@@ -1,0 +1,6 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+17d4e5e2486c1d39,thesaltymaker@gmail.com,Cutting boards,2021-11-23,keep,rule,pre_filter keep,n/a
+17d4e5d47ee11743,thesaltymaker@gmail.com,Flight of E. T.s,2021-11-23,keep,rule,pre_filter keep,n/a
+17d3b3170d422f40,thesaltymaker@gmail.com,E. t kit,2021-11-19,keep,rule,pre_filter keep,n/a
+17d25aee73d3ee8b,noreply@github.com,[GitHub] Please reset your password,2021-11-15,keep,larry,body contains login/security info,n/a
+17d203836146bb1e,thesaltymaker@gmail.com,3D printer enclosure,2021-11-14,keep,rule,pre_filter keep,n/a

@@ -1,0 +1,84 @@
+[2026-03-10 22:00:33Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-10 22:00:33Z] Using last_processed_email: 2025/09/03
+[2026-03-10 22:00:33Z] Cutoff date (normalised): 2025/09/03
+[2026-03-10 22:00:33Z] Searching Gmail: before:2025/09/03 --max 20
+[2026-03-10 22:00:34Z] Parsed 20 new emails to evaluate
+[2026-03-10 22:00:34Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-10T22:00:34Z]   [19909cb73f2cc253] news@specialized.com | Your Monthly Ride Activity Is Here
+[2026-03-10T22:00:35Z]     has_attachment: False
+[2026-03-10T22:00:35Z]     => pending, fetching full body...
+[2026-03-10T22:00:35Z]     => pending (Larry evaluates)
+[2026-03-10T22:00:35Z]   [198eb7b66bbe186e] bikefoolery@gmail.com | 
+[2026-03-10T22:00:35Z]     WARNING: metadata fetch failed for 198eb7b66bbe186e: Expecting value: line 1 column 1 (char 0)
+[2026-03-10T22:00:35Z]     => pending, fetching full body...
+[2026-03-10T22:00:36Z]     => WARNING: empty body response, leaving as pending
+[2026-03-10T22:00:36Z]   [198e912584c696a1] sales@kaliprotectives.com | Discover the “Recipe” Behind Our High-Performance Helmets
+[2026-03-10T22:00:36Z]     has_attachment: False
+[2026-03-10T22:00:36Z]     => pending, fetching full body...
+[2026-03-10T22:00:37Z]     => pending (Larry evaluates)
+[2026-03-10T22:00:37Z]   [198e8c5d17d67520] info@announcements.soundcloud.com | Weekly Download: Your Passport to Puerto Rico, Plus Listen to an Exclu
+[2026-03-10T22:00:37Z]     has_attachment: False
+[2026-03-10T22:00:37Z]     => label (soundcloud sender domain)
+[2026-03-10T22:00:37Z]   [198e833ec79437da] competitivecyclist@b.competitivecyclist.com | Don’t put off that upgrade... Parts are up to 50% off
+[2026-03-10T22:00:37Z]     has_attachment: False
+[2026-03-10T22:00:37Z]     => label (promotional subject)
+[2026-03-10T22:00:37Z]   [198e7fecc56504e4] newsletter@news.geocaching.com | Save the date: World Postcard Day is October 1! 📫
+[2026-03-10T22:00:38Z]     has_attachment: False
+[2026-03-10T22:00:38Z]     => pending, fetching full body...
+[2026-03-10T22:00:38Z]     => pending (Larry evaluates)
+[2026-03-10T22:00:38Z]   [198e7d9c0ae0e482] info@mail.levi.com | Jeans starting at $39.99
+[2026-03-10T22:00:38Z]     has_attachment: False
+[2026-03-10T22:00:38Z]     => pending, fetching full body...
+[2026-03-10T22:00:39Z]     => pending (Larry evaluates)
+[2026-03-10T22:00:39Z]   [198e76cbcd51a2cf] Hyatt@em.hyatt.com | This Limited-Time Offer Ends August 28
+[2026-03-10T22:00:39Z]     has_attachment: False
+[2026-03-10T22:00:39Z]     => pending, fetching full body...
+[2026-03-10T22:00:40Z]     => pending (Larry evaluates)
+[2026-03-10T22:00:40Z]   [198e76852218348f] hello@jensonusa.com | Just for You: 20% Off the Good Stuff
+[2026-03-10T22:00:40Z]     has_attachment: False
+[2026-03-10T22:00:40Z]     => label (promotional subject)
+[2026-03-10T22:00:40Z]   [198e68ac63cfa5ad] microcenter@email.microcenter.com | MSI 5090 Gaming Desktop $3999...PowerSpec 9070 XT Gaming Desktop $1799
+[2026-03-10T22:00:40Z]     has_attachment: False
+[2026-03-10T22:00:40Z]     => pending, fetching full body...
+[2026-03-10T22:00:41Z]     => pending (Larry evaluates)
+[2026-03-10T22:00:41Z]   [198e64488c691b55] edwardw@roadid.com | Last call for Delta Blue.
+[2026-03-10T22:00:41Z]     has_attachment: False
+[2026-03-10T22:00:41Z]     => pending, fetching full body...
+[2026-03-10T22:00:42Z]     => pending (Larry evaluates)
+[2026-03-10T22:00:42Z]   [198dca273452f2b8] sales@silca.cc | Does lube choice, wax temp, or pure artistry matter more?
+[2026-03-10T22:00:42Z]     has_attachment: False
+[2026-03-10T22:00:42Z]     => pending, fetching full body...
+[2026-03-10T22:00:42Z]     => pending (Larry evaluates)
+[2026-03-10T22:00:42Z]   [198d81734b9d0828] info@mail.levi.com | White jeans, styled for summer
+[2026-03-10T22:00:43Z]     has_attachment: False
+[2026-03-10T22:00:43Z]     => pending, fetching full body...
+[2026-03-10T22:00:43Z]     => pending (Larry evaluates)
+[2026-03-10T22:00:43Z]   [198ccac3e7edfa49] microcenter@email.microcenter.com | Nelko P21 Portable Bluetooth Label Printer $19! GE Surge Protector $10
+[2026-03-10T22:00:44Z]     has_attachment: False
+[2026-03-10T22:00:44Z]     => pending, fetching full body...
+[2026-03-10T22:00:44Z]     => pending (Larry evaluates)
+[2026-03-10T22:00:44Z]   [198a8cad7a3d2582] microcenter@email.microcenter.com | Inland Desktop USB Speakers $10...HD Pro Webcam C90 $59
+[2026-03-10T22:00:44Z]     has_attachment: False
+[2026-03-10T22:00:44Z]     => pending, fetching full body...
+[2026-03-10T22:00:45Z]     => pending (Larry evaluates)
+[2026-03-10T22:00:45Z]   [19895fe4dd31ac99] info@mail.levi.com | Elevate your everyday uniform
+[2026-03-10T22:00:45Z]     has_attachment: False
+[2026-03-10T22:00:45Z]     => pending, fetching full body...
+[2026-03-10T22:00:46Z]     => pending (Larry evaluates)
+[2026-03-10T22:00:46Z]   [19895994869eb387] no-reply@info.prodigygame.com | Join the Adventure with Our New Treasure Track
+[2026-03-10T22:00:46Z]     has_attachment: False
+[2026-03-10T22:00:46Z]     => pending, fetching full body...
+[2026-03-10T22:00:46Z]     => pending (Larry evaluates)
+[2026-03-10T22:00:46Z]   [1988911347c24a68] no-reply@lyftmail.com | Your ride with Ricardo on August 8
+[2026-03-10T22:00:47Z]     has_attachment: False
+[2026-03-10T22:00:47Z]     => keep (ride receipt)
+[2026-03-10T22:00:47Z]   [198875598a7fdcfd] no-reply@lyftmail.com | Your scheduled ride reservation
+[2026-03-10T22:00:47Z]     has_attachment: False
+[2026-03-10T22:00:47Z]     => keep (reservation/booking in subject)
+[2026-03-10T22:00:47Z]   [19884eaac4a67938] info@yakimavalleyhops.com | Plan Ahead: Office Closed Aug 8
+[2026-03-10T22:00:47Z]     has_attachment: False
+[2026-03-10T22:00:47Z]     => pending, fetching full body...
+[2026-03-10T22:00:48Z]     => pending (Larry evaluates)
+[2026-03-10T22:00:48Z] Wrote 20 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-10 22:00:48Z] === fetch.sh complete ===
+[2026-03-10 22:00:48Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

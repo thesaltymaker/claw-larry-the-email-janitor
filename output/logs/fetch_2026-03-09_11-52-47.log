@@ -1,0 +1,103 @@
+[2026-03-09 15:52:47Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-09 15:52:47Z] Using last_processed_date: 2025/10/28
+[2026-03-09 15:52:47Z] Cutoff date (normalised): 2025/10/28
+[2026-03-09 15:52:47Z] Searching Gmail: before:2025/10/28 --max 25
+[2026-03-09 15:52:48Z] Parsed 25 new emails to evaluate
+[2026-03-09 15:52:48Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-09T15:52:49Z]   [19a27dbb7a1c8a75] info@mail.levi.com | Layer-friendly styles
+[2026-03-09T15:52:49Z]     has_attachment: False
+[2026-03-09T15:52:49Z]     => pending, fetching full body...
+[2026-03-09T15:52:49Z]     => pending (Larry evaluates)
+[2026-03-09T15:52:49Z]   [19a2740cfba9640d] hello@jensonusa.com | The Descent: When the Terrain Turns Ruthless
+[2026-03-09T15:52:50Z]     has_attachment: False
+[2026-03-09T15:52:50Z]     => pending, fetching full body...
+[2026-03-09T15:52:50Z]     => pending (Larry evaluates)
+[2026-03-09T15:52:50Z]   [19a26eed024789e8] info@email.meetup.com | 📅 Just scheduled: Epoxy Resin Christmas Ornament - Class Fee $20
+[2026-03-09T15:52:50Z]     has_attachment: False
+[2026-03-09T15:52:50Z]     => label (meetup sender)
+[2026-03-09T15:52:50Z]   [19a260d61d233958] competitivecyclist@b.competitivecyclist.com | Spooky savings are here! Extra 20% off sale components
+[2026-03-09T15:52:51Z]     has_attachment: False
+[2026-03-09T15:52:51Z]     => label (promotional subject)
+[2026-03-09T15:52:51Z]   [19a236f3584e1435] info@mail.levi.com | We’ve got the forecast
+[2026-03-09T15:52:51Z]     has_attachment: False
+[2026-03-09T15:52:51Z]     => pending, fetching full body...
+[2026-03-09T15:52:52Z]     => pending (Larry evaluates)
+[2026-03-09T15:52:52Z]   [19a21a26bd6f7e29] info@mail.levi.com | Hours left! 40% off + free shipping for Red Tab™ members
+[2026-03-09T15:52:52Z]     has_attachment: False
+[2026-03-09T15:52:52Z]     => label (promotional subject)
+[2026-03-09T15:52:52Z]   [19a20641c0190fce] edwardw@roadid.com | Holiday deals without the holiday noise.
+[2026-03-09T15:52:52Z]     has_attachment: False
+[2026-03-09T15:52:52Z]     => pending, fetching full body...
+[2026-03-09T15:52:53Z]     => pending (Larry evaluates)
+[2026-03-09T15:52:53Z]   [19a1d0edc32f3e61] no-reply@lyftmail.com | Your ride with Mariam on October 24
+[2026-03-09T15:52:54Z]     has_attachment: False
+[2026-03-09T15:52:54Z]     => keep (ride receipt)
+[2026-03-09T15:52:54Z]   [19a1c73374903688] info@mail.levi.com | The evolution of denim style
+[2026-03-09T15:52:54Z]     has_attachment: False
+[2026-03-09T15:52:54Z]     => pending, fetching full body...
+[2026-03-09T15:52:54Z]     => pending (Larry evaluates)
+[2026-03-09T15:52:54Z]   [19a197071a791f81] info@mail.levi.com | Get reimagined
+[2026-03-09T15:52:55Z]     has_attachment: False
+[2026-03-09T15:52:55Z]     => pending, fetching full body...
+[2026-03-09T15:52:55Z]     => pending (Larry evaluates)
+[2026-03-09T15:52:55Z]   [19a177a91b588e5b] info@mail.levi.com | 40% off + free shipping for Red Tab™ members
+[2026-03-09T15:52:55Z]     has_attachment: False
+[2026-03-09T15:52:55Z]     => label (promotional subject)
+[2026-03-09T15:52:55Z]   [19a1725648f5b758] hello@jensonusa.com | Our Anniversary, but We're Celebrating YOU 🎉
+[2026-03-09T15:52:56Z]     has_attachment: False
+[2026-03-09T15:52:56Z]     => pending, fetching full body...
+[2026-03-09T15:52:56Z]     => pending (Larry evaluates)
+[2026-03-09T15:52:56Z]   [19a161b860563ffa] edwardw@roadid.com | Motivation isn't enough.
+[2026-03-09T15:52:57Z]     has_attachment: False
+[2026-03-09T15:52:57Z]     => pending, fetching full body...
+[2026-03-09T15:52:57Z]     => pending (Larry evaluates)
+[2026-03-09T15:52:57Z]   [19a11e8a440b3bf3] info@elevatecycling.com | Thursday Gear Drop: your move, Joshua ⚡
+[2026-03-09T15:52:57Z]     has_attachment: False
+[2026-03-09T15:52:57Z]     => pending, fetching full body...
+[2026-03-09T15:52:58Z]     => pending (Larry evaluates)
+[2026-03-09T15:52:58Z]   [19a11e896376e1b4] no-reply@email.alltrails.com | Plan your next adventure with friends
+[2026-03-09T15:52:58Z]     has_attachment: False
+[2026-03-09T15:52:58Z]     => pending, fetching full body...
+[2026-03-09T15:52:58Z]     => pending (Larry evaluates)
+[2026-03-09T15:52:58Z]   [19a11dc856c61cbb] info@yakimavalleyhops.com | 2025 Citra & Centennial Pellets!
+[2026-03-09T15:52:59Z]     has_attachment: False
+[2026-03-09T15:52:59Z]     => pending, fetching full body...
+[2026-03-09T15:52:59Z]     => pending (Larry evaluates)
+[2026-03-09T15:52:59Z]   [19a0ce10845cad44] info@brusso.com | 📸 Show us your Brusso gear!
+[2026-03-09T15:53:00Z]     has_attachment: False
+[2026-03-09T15:53:00Z]     => pending, fetching full body...
+[2026-03-09T15:53:00Z]     => pending (Larry evaluates)
+[2026-03-09T15:53:00Z]   [19a0cd9c80e453c9] hello@jensonusa.com | Test Your Limits with Patagonia's MTB Apparel 🚲
+[2026-03-09T15:53:00Z]     has_attachment: False
+[2026-03-09T15:53:00Z]     => pending, fetching full body...
+[2026-03-09T15:53:01Z]     => pending (Larry evaluates)
+[2026-03-09T15:53:01Z]   [19a07a115e33d33b] no-reply@email.alltrails.com | New looks for our best-selling socks
+[2026-03-09T15:53:01Z]     has_attachment: False
+[2026-03-09T15:53:01Z]     => pending, fetching full body...
+[2026-03-09T15:53:02Z]     => pending (Larry evaluates)
+[2026-03-09T15:53:02Z]   [19a0764e1ec334d7] info@mail.levi.com | Prep your faves
+[2026-03-09T15:53:02Z]     has_attachment: False
+[2026-03-09T15:53:02Z]     => pending, fetching full body...
+[2026-03-09T15:53:02Z]     => pending (Larry evaluates)
+[2026-03-09T15:53:02Z]   [19a042ca92b4ddec] alerts@notifications.soundcloud.com | New Release 🔥
+[2026-03-09T15:53:03Z]     has_attachment: False
+[2026-03-09T15:53:03Z]     => label (soundcloud sender)
+[2026-03-09T15:53:03Z]   [19a02b5ef0356bc5] hello@jensonusa.com | All I Have to Do Is Dream - Time Road Bike Dream Build
+[2026-03-09T15:53:03Z]     has_attachment: False
+[2026-03-09T15:53:03Z]     => pending, fetching full body...
+[2026-03-09T15:53:04Z]     => pending (Larry evaluates)
+[2026-03-09T15:53:04Z]   [19a0182381595fa6] edwardw@roadid.com | Grit, Gratitude, and Total Commitment
+[2026-03-09T15:53:04Z]     has_attachment: False
+[2026-03-09T15:53:04Z]     => pending, fetching full body...
+[2026-03-09T15:53:04Z]     => pending (Larry evaluates)
+[2026-03-09T15:53:04Z]   [199f945f12f121ed] info@mail.levi.com | Personality hire? Try style hire.
+[2026-03-09T15:53:05Z]     has_attachment: False
+[2026-03-09T15:53:05Z]     => pending, fetching full body...
+[2026-03-09T15:53:05Z]     => pending (Larry evaluates)
+[2026-03-09T15:53:05Z]   [199f76cb8b35d8d1] edwardw@roadid.com | Big’s Backyard Ultra starts now.
+[2026-03-09T15:53:05Z]     has_attachment: False
+[2026-03-09T15:53:05Z]     => pending, fetching full body...
+[2026-03-09T15:53:06Z]     => pending (Larry evaluates)
+[2026-03-09T15:53:06Z] Wrote 25 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-09 15:53:06Z] === fetch.sh complete ===
+[2026-03-09 15:53:06Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

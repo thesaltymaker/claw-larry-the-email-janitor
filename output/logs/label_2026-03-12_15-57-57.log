@@ -1,0 +1,15 @@
+[2026-03-12 19:57:57Z] === label.sh started ===
+[2026-03-12 19:57:57Z] Auth OK
+[2026-03-12 19:57:57Z] Sanitize: Traceback (most recent call last):
+  File "/home/thesa/.openclaw/workspace/larry-email-janitor/scripts/sanitize_json.py", line 313, in <module>
+    main()
+    ~~~~^^
+  File "/home/thesa/.openclaw/workspace/larry-email-janitor/scripts/sanitize_json.py", line 306, in main
+    json.dump(data, f, ensure_ascii=False, indent=2)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linuxbrew/.linuxbrew/Cellar/python@3.14/3.14.3_1/lib/python3.14/json/__init__.py", line 182, in dump
+    fp.write(chunk)
+    ~~~~~~~~^^^^^^^
+UnicodeEncodeError: 'utf-8' codec can't encode character '\udcc5' in position 7: surrogates not allowed
+[2026-03-12 19:57:58Z] DEBUG: validation raw result: 'ERROR: approved.json is not valid JSON: Expecting value: line 10 column 18 (char 260)'
+[2026-03-12 19:57:58Z] ERROR: approved.json is not valid JSON: Expecting value: line 10 column 18 (char 260)

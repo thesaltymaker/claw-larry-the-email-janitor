@@ -1,0 +1,47 @@
+[2026-04-04 16:57:58Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-04 16:57:58Z] Using last_processed_email: 2026/04/04
+[2026-04-04 16:57:58Z] Cutoff date (normalised): 2026/04/04
+[2026-04-04 16:57:58Z] Searching Gmail: before:2026/04/04 --max 10
+[2026-04-04 16:57:59Z] Parsed 10 new emails to evaluate
+[2026-04-04 16:57:59Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-04T16:57:59Z]   [19d5530d3b6eca5f] worldofhyatt@loyalty.hyatt.com | Ends Soon: Save 20% on Your Next Points Purchase
+[2026-04-04T16:57:59Z]     has_attachment: False
+[2026-04-04T16:57:59Z]     => pending, fetching full body...
+[2026-04-04T16:58:00Z]     => pending (Larry evaluates)
+[2026-04-04T16:58:00Z]   [19d54e4d50d14662] hello@wyze.com | Customize Your Home Security System
+[2026-04-04T16:58:00Z]     has_attachment: False
+[2026-04-04T16:58:00Z]     => pending, fetching full body...
+[2026-04-04T16:58:00Z]     => pending (Larry evaluates)
+[2026-04-04T16:58:00Z]   [19d5427619491f06] hello@jensonusa.com | Can you stop on a dime? New Magura at Jenson
+[2026-04-04T16:58:01Z]     has_attachment: False
+[2026-04-04T16:58:01Z]     => pending, fetching full body...
+[2026-04-04T16:58:01Z]     => pending (Larry evaluates)
+[2026-04-04T16:58:01Z]   [19d542622e939a14] no-reply@email.alltrails.com | Get 50% off Plus 🌼
+[2026-04-04T16:58:02Z]     has_attachment: False
+[2026-04-04T16:58:02Z]     => label (promotional subject)
+[2026-04-04T16:58:02Z]   [19d53e4b943a20af] info@mail.levi.com | Shop The Spring Event in stores
+[2026-04-04T16:58:02Z]     has_attachment: False
+[2026-04-04T16:58:02Z]     => pending, fetching full body...
+[2026-04-04T16:58:02Z]     => pending (Larry evaluates)
+[2026-04-04T16:58:02Z]   [19d501df129140cc] info@mail.levi.com | Styles starting at $18
+[2026-04-04T16:58:03Z]     has_attachment: False
+[2026-04-04T16:58:03Z]     => pending, fetching full body...
+[2026-04-04T16:58:03Z]     => pending (Larry evaluates)
+[2026-04-04T16:58:03Z]   [19d4fbf0243f800a] hello@wyze.com | Welcome to Wyze 🎉 Here’s 10% off your first order.
+[2026-04-04T16:58:03Z]     has_attachment: False
+[2026-04-04T16:58:03Z]     => label (promotional subject)
+[2026-04-04T16:58:03Z]   [19d4eff260bdfd37] info@yakimavalleyhops.com | Upcoming Account Upgrades
+[2026-04-04T16:58:04Z]     has_attachment: False
+[2026-04-04T16:58:04Z]     => pending, fetching full body...
+[2026-04-04T16:58:04Z]     => pending (Larry evaluates)
+[2026-04-04T16:58:04Z]   [19d4ed1490f91c9c] info@elevatecycling.com | We don’t restock.
+[2026-04-04T16:58:04Z]     has_attachment: False
+[2026-04-04T16:58:04Z]     => pending, fetching full body...
+[2026-04-04T16:58:05Z]     => pending (Larry evaluates)
+[2026-04-04T16:58:05Z]   [19d4e62ad8f7c5de] microcenter@email.microcenter.com | Keychron K10 Max Wireless Keyboard $99...FiFine A6T USB Condenser Mic 
+[2026-04-04T16:58:05Z]     has_attachment: False
+[2026-04-04T16:58:05Z]     => pending, fetching full body...
+[2026-04-04T16:58:06Z]     => pending (Larry evaluates)
+[2026-04-04T16:58:06Z] Wrote 10 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-04 16:58:06Z] === fetch.sh complete ===
+[2026-04-04 16:58:06Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

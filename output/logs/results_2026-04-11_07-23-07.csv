@@ -1,0 +1,11 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+19d356a6568591d1,info@mail.levi.com,Big on bootcut? Try these.,2026-03-28,review-for-delete,larry,Generic promotional email with discount code but no transactional content,ok
+19d3541647b80020,hello@jensonusa.com,Up to 60% Off Suspension; Wheels; & More for the Spring Sale,2026-03-28,review-for-delete,rule,promotional subject,ok
+19d328d783741b87,alerts@notifications.soundcloud.com,New Release,2026-03-27,review-for-delete,rule,soundcloud sender domain,ok
+19d30cb7428611a9,info@mail.levi.com,Just for you: 20% off,2026-03-27,review-for-delete,rule,promotional subject,ok
+19d2ef65d1da7acc,support@sweatgutr.com,Replace your sweatband. 10% off.,2026-03-27,review-for-delete,rule,promotional subject,ok
+19d2ba0938427a41,info@elevatecycling.com,If you want it; move.,2026-03-26,review-for-delete,larry,Promotional product email with no transactional content,ok
+19d358e50d92b135,no-reply@accounts.google.com,Security alert,2026-03-28,keep,rule,google security sender,n/a
+19d2b5560ff983d1,no-reply@accounts.google.com,Security alert,2026-03-26,keep,rule,google security sender,n/a
+19d2b555fb52f2c3,no-reply@accounts.google.com,Your Google Account was recovered successfully,2026-03-26,keep,rule,google security sender,n/a
+19d2b5524084d146,noreply@google.com,Google Verification Code,2026-03-26,keep,larry,Contains Google verification code - security information to keep,n/a

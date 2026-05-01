@@ -1,0 +1,11 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+16f621a3c5473dfd,info@meetup.com,Don't forget: 2 events this Tuesday,2020-01-01,review-for-delete,rule,meetup sender domain,FAILED
+16f61fa2bc760f35,hft@em.harborfreight.com,HAPPY NEW YEAR • Your 25% Off Coupon Ends Today,2020-01-01,review-for-delete,rule,promotional subject,FAILED
+16f581326252c0b3,hft@em.harborfreight.com,Don't Miss Out! New Year's Sale Going on Now,2019-12-30,review-for-delete,rule,promotional subject,FAILED
+16f58110298ff1a4,info@meetup.com,Tomorrow: Can you make "Weekly Open Make Night"?,2019-12-30,review-for-delete,rule,meetup event subject,FAILED
+16f5761f00bf1148,noreply@youtube.com,New reply on "Highly enjoyable. Thanks for recording.",2019-12-30,review-for-delete,larry,generic marketing with no personal data,FAILED
+16f5251150cb50a4,info@meetup.com,Saturday: Join 4 Hackers at "make THS Better Workday",2019-12-29,review-for-delete,rule,meetup event subject,FAILED
+16f522bb024bb4e8,hft@em.harborfreight.com,New Year's Sale Going on Now,2019-12-29,review-for-delete,rule,promotional subject,FAILED
+16f4f32c06eb31fe,info@meetup.com,Latest RSVPs for Woodshop Tool Sign Off-Jointer; Planer; & Bandsaw (Members Only) on Tue; February 18,2019-12-28,review-for-delete,rule,meetup event subject,FAILED
+16f5ccbe0debe117,no-reply@cc.yahoo-inc.com,Sign in notification from Yahoo,2019-12-31,keep,rule,security notice,n/a
+16f5c54ed5a4e175,thesaltymaker@gmail.com,Bike light,2019-12-30,keep,rule,personal category label,n/a

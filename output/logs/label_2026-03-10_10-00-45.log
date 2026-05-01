@@ -1,0 +1,33 @@
+[2026-03-10 14:00:45Z] === label.sh started ===
+[2026-03-10 14:00:45Z] Auth OK
+[2026-03-10 14:00:45Z] Sanitize: OK: no sanitization needed
+[2026-03-10 14:00:45Z] DEBUG: validation raw result: 'OK total=15 label=15 keep=0'
+[2026-03-10 14:00:45Z] approved.json validation: OK total=15 label=15 keep=0
+[2026-03-10 14:00:45Z] To label: 15  |  To keep: 0
+[2026-03-10 14:00:45Z] Applying label Label_2751606050804256082 to 15 threads...
+[2026-03-10 14:00:46Z]   198de3ac6eeb59c5: Modified thread 198de3ac6eeb59c5
+[2026-03-10 14:00:47Z]   198dd474722eecf5: Modified thread 198dd474722eecf5
+[2026-03-10 14:00:47Z]   198d7f312ea1ea89: Modified thread 198d7f312ea1ea89
+[2026-03-10 14:00:48Z]   198d6d0cbcc0d3c1: Modified thread 198d6d0cbcc0d3c1
+[2026-03-10 14:00:48Z]   198d2d04c223f50a: Modified thread 198d2d04c223f50a
+[2026-03-10 14:00:49Z]   198d222de73af972: Modified thread 198d222de73af972
+[2026-03-10 14:00:49Z]   198ce58977c49efd: Modified thread 198ce58977c49efd
+[2026-03-10 14:00:50Z]   198cdc0e2b5942c8: Modified thread 198cdc0e2b5942c8
+[2026-03-10 14:00:51Z]   198cdcc8ed0b621e: Modified thread 198cdcc8ed0b621e
+[2026-03-10 14:00:51Z]   198c8d409d0c1693: Modified thread 198c8d409d0c1693
+[2026-03-10 14:00:52Z]   198c8775c05b1fc9: Modified thread 198c8775c05b1fc9
+[2026-03-10 14:00:52Z]   198c7d8d228a1e2b: Modified thread 198c7d8d228a1e2b
+[2026-03-10 14:00:53Z]   198c37584d98fa0c: Modified thread 198c37584d98fa0c
+[2026-03-10 14:00:53Z]   198c30853461aab6: Modified thread 198c30853461aab6
+[2026-03-10 14:00:54Z]   198c2ebe167b0af7: Modified thread 198c2ebe167b0af7
+[2026-03-10 14:00:54Z] All labels applied successfully.
+[2026-03-10 14:00:54Z] CSV written: /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-10_10-00-45.csv
+[2026-03-10 14:00:54Z] Updated evaluated_emails.log (+15 entries)
+[2026-03-10 14:00:54Z] Updated last_processed_date.txt: 2025/08/19 (earliest email in batch)
+[2026-03-10 14:00:54Z] === label.sh complete ===
+[2026-03-10 14:00:54Z]   Total evaluated:      15
+[2026-03-10 14:00:54Z]   Labeled:              15
+[2026-03-10 14:00:54Z]   Kept:                 0
+[2026-03-10 14:00:54Z]   Label failures:       0
+[2026-03-10 14:00:54Z]   CSV:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-10_10-00-45.csv
+[2026-03-10 14:00:54Z]   Log:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/label_2026-03-10_10-00-45.log

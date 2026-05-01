@@ -1,0 +1,20 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+194f8e459b8e2842,info@mail.levi.com,New washes just arrived,2025-02-15,review-for-delete,rule,promotional content,FAILED
+194f898d15e82584,info@email.meetup.com,Join 6 Inspired Makers at ...,2025-02-15,review-for-delete,rule,meetup sender domain,FAILED
+194f7f5e2607e825,competitivecyclist@b.competitivecyclist.com,Top road & MTB footwear brands ...,2025-02-15,review-for-delete,rule,promotional subject,FAILED
+194f66d758a082e4,info@email.meetup.com,Thursday: Join 4 Inspired Makers ...,2025-02-14,review-for-delete,rule,meetup sender domain,FAILED
+194f5c50a01b3d75,info@mail.levi.com,Styled with love,2025-02-14,review-for-delete,rule,promotional subject,FAILED
+194f589c645d8783,sales@myotcstore.com,Love is in the Air! Up to 50% Off Storewide!,2025-02-14,review-for-delete,rule,promotional subject,FAILED
+194f552c6d45c6c4,info@email.meetup.com,Tomorrow: A waitlist is available for ...,2025-02-14,review-for-delete,rule,meetup sender domain,FAILED
+194f515a98e80d1a,competitivecyclist@b.competitivecyclist.com,Up to 50% off Giro; FOX; Specialized; Pearl Izumi & more,2025-02-14,review-for-delete,rule,promotional subject,FAILED
+194f4e0d301c0a5a,info@email.meetup.com,Wednesday: Join 7 Inspired Makers at ...,2025-02-13,review-for-delete,rule,meetup sender domain,FAILED
+194f4a6c401a35b2,info@mail.levi.com,The best of the best,2025-02-13,review-for-delete,rule,promotional subject,FAILED
+194f476a341e3d5d,info@mail.levi.com,NOW: Get an extra 40% off sale,2025-02-13,review-for-delete,rule,promotional subject,FAILED
+194f44c1593d45a0,info@brusso.com,15% Off Brass Pulls,2025-02-13,review-for-delete,rule,promotional subject,FAILED
+194f41f51d8c23b7,competitivecyclist@b.competitivecyclist.com,$2;000 off MTBs inside,2025-02-13,review-for-delete,rule,promotional subject,FAILED
+194f3f8a3c3d3c5f,info@mail.levi.com,A fresh take on head-to-toe denim,2025-02-12,review-for-delete,rule,promotional subject,FAILED
+194f3d3a5d4e2d1c,info@email.meetup.com,Tuesday: Join 5 Inspired Makers at ...,2025-02-12,review-for-delete,rule,meetup sender domain,FAILED
+194f3a4c7e8d4a9f,info@email.meetup.com,Just scheduled: Machine Shop Lathe 101 (Members Only),2025-02-12,review-for-delete,rule,meetup sender domain,FAILED
+194f375d9e9c5b7a,info@mail.levi.com,Jeans made for boots,2025-02-12,review-for-delete,rule,promotional subject,FAILED
+194f346eaeaf6c5d,info@email.meetup.com,Tomorrow: A waitlist is available for ...,2025-02-12,review-for-delete,rule,meetup sender domain,FAILED
+194f317fc0b07d5f,festool-us@email.festool.com,Updates to Our Privacy Policy and Terms of Use,2025-02-12,review-for-delete,rule,promotional subject,FAILED

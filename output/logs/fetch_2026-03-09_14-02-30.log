@@ -1,0 +1,101 @@
+[2026-03-09 18:02:30Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-09 18:02:30Z] Using last_processed_date: 2025/01/13
+[2026-03-09 18:02:30Z] Cutoff date (normalised): 2025/01/13
+[2026-03-09 18:02:30Z] Searching Gmail: before:2025/01/13 --max 25
+[2026-03-09 18:02:31Z] Parsed 25 new emails to evaluate
+[2026-03-09 18:02:31Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-09T18:02:31Z]   [1945b0c5bca25be9] Hyatt@em.hyatt.com | Earn up to 65,000 Bonus Points
+[2026-03-09T18:02:31Z]     has_attachment: False
+[2026-03-09T18:02:31Z]     => pending, fetching full body...
+[2026-03-09T18:02:32Z]     => pending (Larry evaluates)
+[2026-03-09T18:02:32Z]   [1945abb95431041b] competitivecyclist@b.competitivecyclist.com | ❗Rapha Sale ends tomorrow❗
+[2026-03-09T18:02:32Z]     has_attachment: False
+[2026-03-09T18:02:32Z]     => pending, fetching full body...
+[2026-03-09T18:02:32Z]     => pending (Larry evaluates)
+[2026-03-09T18:02:32Z]   [1945ab2c01da13ff] no-reply@t1.hpe-esp.hyatt.com | Sign in to Your World of Hyatt Account
+[2026-03-09T18:02:33Z]     has_attachment: False
+[2026-03-09T18:02:33Z]     => pending, fetching full body...
+[2026-03-09T18:02:33Z]     => pending (Larry evaluates)
+[2026-03-09T18:02:33Z]   [19457f2d3ec5ff98] no-reply@info.prodigygame.com | Joshua, check out what your child achieved this year
+[2026-03-09T18:02:34Z]     has_attachment: False
+[2026-03-09T18:02:34Z]     => pending, fetching full body...
+[2026-03-09T18:02:34Z]     => pending (Larry evaluates)
+[2026-03-09T18:02:34Z]   [194579a9735a2cca] no-reply@accounts.google.com | Your Google Account was recovered successfully
+[2026-03-09T18:02:34Z]     has_attachment: False
+[2026-03-09T18:02:34Z]     => keep (google security sender)
+[2026-03-09T18:02:34Z]   [194579a9677ba60f] no-reply@accounts.google.com | Security alert
+[2026-03-09T18:02:35Z]     has_attachment: False
+[2026-03-09T18:02:35Z]     => keep (google security sender)
+[2026-03-09T18:02:35Z]   [19457999e8b1bf73] noreply@google.com | Google Verification Code
+[2026-03-09T18:02:35Z]     has_attachment: False
+[2026-03-09T18:02:35Z]     => pending, fetching full body...
+[2026-03-09T18:02:35Z]     => pending (Larry evaluates)
+[2026-03-09T18:02:35Z]   [1945783bc76d52a3] Hyatt@express.medallia.com | Your recent stay at Hyatt Regency Reston - a brief survey
+[2026-03-09T18:02:36Z]     has_attachment: False
+[2026-03-09T18:02:36Z]     => pending, fetching full body...
+[2026-03-09T18:02:36Z]     => KEEP (confirmation number in body)
+[2026-03-09T18:02:36Z]   [19456dc3c2fb6143] info@mail.levi.com | Extra 50% off your favorites
+[2026-03-09T18:02:36Z]     has_attachment: False
+[2026-03-09T18:02:36Z]     => label (promotional subject)
+[2026-03-09T18:02:36Z]   [194561f8a96b7c55] info@meetup.com | 🗞️ Latest RSVPs for Make a LED Edge Lit Name Plaque (Members Only)
+[2026-03-09T18:02:37Z]     has_attachment: False
+[2026-03-09T18:02:37Z]     => pending, fetching full body...
+[2026-03-09T18:02:37Z]     => pending (Larry evaluates)
+[2026-03-09T18:02:37Z]   [1945594fe56f125f] competitivecyclist@b.competitivecyclist.com | 🥂 Up to 50% off New Year Sale 🥂
+[2026-03-09T18:02:38Z]     has_attachment: False
+[2026-03-09T18:02:38Z]     => label (promotional subject)
+[2026-03-09T18:02:38Z]   [1945244f772e19e7] neopro@neoprocycling.com | ✅New year, BRAND new NeoPro - now LIVE!✅
+[2026-03-09T18:02:38Z]     has_attachment: False
+[2026-03-09T18:02:38Z]     => pending, fetching full body...
+[2026-03-09T18:02:38Z]     => pending (Larry evaluates)
+[2026-03-09T18:02:38Z]   [19451ce56bd91962] no-reply@lyftmail.com | Your ride with Md Abdulla on January 8
+[2026-03-09T18:02:39Z]     has_attachment: False
+[2026-03-09T18:02:39Z]     => keep (ride receipt)
+[2026-03-09T18:02:39Z]   [19451a70a0f91030] no-reply@lyftmail.com | Your ride with Yu Fei Li on January 10
+[2026-03-09T18:02:39Z]     has_attachment: False
+[2026-03-09T18:02:39Z]     => keep (ride receipt)
+[2026-03-09T18:02:39Z]   [19450bcc342e6aa6] sales@myotcstore.com | Seasonal Savings: 30% Off All Winter Essentials!
+[2026-03-09T18:02:39Z]     has_attachment: False
+[2026-03-09T18:02:39Z]     => label (promotional subject)
+[2026-03-09T18:02:39Z]   [194507072964bea9] competitivecyclist@b.competitivecyclist.com | Bibtights, the key to staying warm 🔑
+[2026-03-09T18:02:40Z]     has_attachment: False
+[2026-03-09T18:02:40Z]     => pending, fetching full body...
+[2026-03-09T18:02:40Z]     => pending (Larry evaluates)
+[2026-03-09T18:02:40Z]   [194503f881e5663c]  | 
+[2026-03-09T18:02:40Z]     has_attachment: False
+[2026-03-09T18:02:40Z]     => pending, fetching full body...
+[2026-03-09T18:02:41Z]     => pending (Larry evaluates)
+[2026-03-09T18:02:41Z]   [1944f285712ef3fe] no-reply@t1.hpe-esp.hyatt.com | Thank You for Staying – Online Checkout is Now Available
+[2026-03-09T18:02:41Z]     has_attachment: False
+[2026-03-09T18:02:41Z]     => pending, fetching full body...
+[2026-03-09T18:02:42Z]     => pending (Larry evaluates)
+[2026-03-09T18:02:42Z]   [1944d031716a07b2] Hyatt@em.hyatt.com | Limited-Time Offers in Europe, Asia Pacific and Beyond—Plan Your New Y
+[2026-03-09T18:02:42Z]     has_attachment: False
+[2026-03-09T18:02:42Z]     => pending, fetching full body...
+[2026-03-09T18:02:42Z]     => pending (Larry evaluates)
+[2026-03-09T18:02:42Z]   [1944c8d001b5158a] info@mail.levi.com | The jeans you’ll wear on repeat this year
+[2026-03-09T18:02:43Z]     has_attachment: False
+[2026-03-09T18:02:43Z]     => pending, fetching full body...
+[2026-03-09T18:02:43Z]     => pending (Larry evaluates)
+[2026-03-09T18:02:43Z]   [1944c2cc8417de7f] info@yakimavalleyhops.com | All 2024 LUPOMAX Pellets Now Available
+[2026-03-09T18:02:43Z]     has_attachment: False
+[2026-03-09T18:02:43Z]     => pending, fetching full body...
+[2026-03-09T18:02:44Z]     => pending (Larry evaluates)
+[2026-03-09T18:02:44Z]   [1944c223637e2239] info@meetup.com | 🗞️ Latest RSVPs for Make a LED Edge Lit Name Plaque (Members Only)
+[2026-03-09T18:02:44Z]     has_attachment: False
+[2026-03-09T18:02:44Z]     => pending, fetching full body...
+[2026-03-09T18:02:44Z]     => pending (Larry evaluates)
+[2026-03-09T18:02:44Z]   [1944b6e0dcf0018c] microcenter@email.microcenter.com | 128GB microSDXC 2-Pack $19...Creative Labs 2 Speaker System $19
+[2026-03-09T18:02:45Z]     has_attachment: False
+[2026-03-09T18:02:45Z]     => pending, fetching full body...
+[2026-03-09T18:02:45Z]     => pending (Larry evaluates)
+[2026-03-09T18:02:45Z]   [1944b4c281a1af7a] competitivecyclist@b.competitivecyclist.com | Indoor training top picks
+[2026-03-09T18:02:46Z]     has_attachment: False
+[2026-03-09T18:02:46Z]     => pending, fetching full body...
+[2026-03-09T18:02:46Z]     => pending (Larry evaluates)
+[2026-03-09T18:02:46Z]   [19447f8734fa0d2a] no-reply@lyftmail.com | Your ride with Md Abdulla on January 8
+[2026-03-09T18:02:46Z]     has_attachment: False
+[2026-03-09T18:02:46Z]     => keep (ride receipt)
+[2026-03-09T18:02:46Z] Wrote 25 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-09 18:02:46Z] === fetch.sh complete ===
+[2026-03-09 18:02:46Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

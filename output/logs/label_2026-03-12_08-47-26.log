@@ -1,0 +1,38 @@
+[2026-03-12 12:47:26Z] === label.sh started ===
+[2026-03-12 12:47:26Z] Auth OK
+[2026-03-12 12:47:26Z] Sanitize: SANITIZED: text-level repairs (unterminated strings/escapes/quotes/trailing commas/brackets); corrected summary: '20 emails evaluated. 20 labeled, 0 kept.' -> '19 emails evaluated. 19 labeled, 0 kept.'
+[2026-03-12 12:47:27Z] DEBUG: validation raw result: 'OK total=19 label=19 keep=0'
+[2026-03-12 12:47:27Z] approved.json validation: OK total=19 label=19 keep=0
+[2026-03-12 12:47:27Z] To label: 19  |  To keep: 0
+[2026-03-12 12:47:27Z] Applying label Label_2751606050804256082 to 19 threads...
+[2026-03-12 12:47:27Z]   194f6e4686e6c2df: Modified thread 194f6e4686e6c2df
+[2026-03-12 12:47:28Z]   194f69d6cb263859: Modified thread 194f69d6cb263859
+[2026-03-12 12:47:29Z]   194f6811c7001366: Modified thread 194f6811c7001366
+[2026-03-12 12:47:29Z]   194f67f95c921145: Modified thread 194f67f95c921145
+[2026-03-12 12:47:30Z]   194f603d663c98ea: Modified thread 194f603d663c98ea
+[2026-03-12 12:47:30Z]   194f58ae5b7441f1: Modified thread 194f58ae5b7441f1
+[2026-03-12 12:47:31Z]   194f51e41a984db1: Modified thread 194f51e41a984db1
+[2026-03-12 12:47:31Z]   194f265dfd69143b: Modified thread 194f265dfd69143b
+[2026-03-12 12:47:32Z]   194f1bfdb531069c: Modified thread 194f1bfdb531069c
+[2026-03-12 12:47:32Z]   194f1599854a27f5: Modified thread 194f1599854a27f5
+[2026-03-12 12:47:33Z]   194f018d0b9d9512: Modified thread 194f018d0b9d9512
+[2026-03-12 12:47:33Z]   194ec3687d1d71d9: Modified thread 194ec3687d1d71d9
+[2026-03-12 12:47:34Z]   194eaceabbf2432a: Modified thread 194eaceabbf2432a
+[2026-03-12 12:47:35Z]   194e70d3bb58b50b: Modified thread 194e70d3bb58b50b
+[2026-03-12 12:47:35Z]   194e5f880262ab77: Modified thread 194e5f880262ab77
+[2026-03-12 12:47:36Z]   194e313be00f19a3: Modified thread 194e313be00f19a3
+[2026-03-12 12:47:36Z]   194e0a7cc601b9c0: Modified thread 194e0a7cc601b9c0
+[2026-03-12 12:47:37Z]   194dcfc88619c1a6: Modified thread 194dcfc88619c1a6
+[2026-03-12 12:47:37Z]   194dc45d35518207: Modified thread 194dc45d35518207
+[2026-03-12 12:47:37Z] All labels applied successfully.
+[2026-03-12 12:47:37Z] CSV written: /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-12_08-47-26.csv
+[2026-03-12 12:47:37Z] Updated evaluated_emails.log (+19 entries)
+[2026-03-12 12:47:38Z] Updated last_processed_email.txt: 2025/02/06 (earliest email in batch)
+[2026-03-12 12:47:38Z] Post-label recount — labeled: 19, kept: 0, label_failures: 0
+[2026-03-12 12:47:38Z] === label.sh complete ===
+[2026-03-12 12:47:38Z]   Total evaluated:      19
+[2026-03-12 12:47:38Z]   Labeled:              19
+[2026-03-12 12:47:38Z]   Kept:                 0
+[2026-03-12 12:47:38Z]   Label failures:       0
+[2026-03-12 12:47:38Z]   CSV:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-12_08-47-26.csv
+[2026-03-12 12:47:38Z]   Log:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/label_2026-03-12_08-47-26.log

@@ -1,0 +1,21 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+19b29e753a9f0752,info@email.meetup.com,Just scheduled: Intro to the Babylock Embroidery Machine (Members Only),2025-12-16,review-for-delete,rule,meetup sender domain,ok
+19b291eb375fd4ea,info@email.meetup.com,Just scheduled: New Year's Eve at Tampa Hackerspace,2025-12-16,review-for-delete,rule,meetup sender domain,ok
+19b28fe761f9e262,info@email.meetup.com,Just scheduled: Tampa Hackerspace Board Game Night,2025-12-16,review-for-delete,rule,meetup sender domain,ok
+19afedf7501849a8,info@email.meetup.com,Just scheduled: Woodshop Safety (Members Only),2025-12-08,review-for-delete,rule,meetup sender domain,ok
+19aee2d6533a6cba,info@email.meetup.com,Just scheduled: Feb 2026 Homebrew Hillsborough: Rapid7,2025-12-05,review-for-delete,rule,meetup sender domain,ok
+19a7fe06cef27aa5,sales@kaliprotectives.com,Still thinking about that helmet? It's 30% off for Black Friday.,2025-11-13,review-for-delete,rule,promotional subject,ok
+19a7e47a41be1b60,info@elevatecycling.com,Thursday Gear Drop: last rides of the season deserve better gear,2025-11-13,review-for-delete,larry,Promotional product email with no transactional content,ok
+19a7e3005fc0ad26,no-reply@email.alltrails.com,Monday is National Hiking Day!,2025-11-13,review-for-delete,larry,Promotional nonprofit email with no transactional content,ok
+19a7e2bcfb27340f,hello@jensonusa.com,Up to 30% Off THULE; ROAM; POC; ADIDAS TERREX; KAKADU & MORE,2025-11-13,review-for-delete,rule,promotional subject,ok
+19a7e0275d82caf7,info@yakimavalleyhops.com,2025 Mosaic: T90 and Whole Cones,2025-11-13,review-for-delete,larry,Promotional product email with no transactional content,ok
+19a7df3e4e8b719e,info@evocsports.us,Time to Save Big - Limited Time Offer!,2025-11-13,review-for-delete,larry,Promotional product email with no transactional content,ok
+19a7d75129d4d63d,microcenter@email.microcenter.com,Nelko Portable Bluetooth Label Printer $19! 64GB Flash Drive 5-Pack $23,2025-11-13,review-for-delete,larry,Promotional product email with no transactional content,ok
+19a7d65060ce60fc,info@mail.levi.com,Don't forget to sign up; scratch off; & save,2025-11-13,review-for-delete,larry,Generic promotional email with no transactional content,ok
+19af43f979f0717e,no-reply@twitch.tv,Your Twitch Account - Successful Log-in,2025-12-06,keep,rule,personal category label,n/a
+19ad1cc4d0476bfd,thesaltymaker@gmail.com,Cutting Board 101 Class 11-29-2025 Payment Request,2025-11-29,keep,rule,personal category label,n/a
+19ad1c76d0d0177a,thesaltymaker@gmail.com,Led sign class 11-22-2025 Payment Request,2025-11-29,keep,rule,personal category label,n/a
+19ad1bdc8032e04e,thesaltymaker@gmail.com,BJP class 11 13 2025,2025-11-29,keep,rule,personal category label,n/a
+19a8235a0749ef57,no-reply@cc.yahoo.com,Passkey created for your Yahoo account,2025-11-14,keep,rule,personal category label,n/a
+19a7e4184ca098fc,help@jensonusa.narvar.com,Your package was delivered!,2025-11-13,keep,rule,shipping/delivery in subject,n/a
+19a7c00583feb03b,help@jensonusa.narvar.com,Your package is scheduled for delivery!,2025-11-13,keep,rule,shipping/delivery in subject,n/a

@@ -1,0 +1,20 @@
+[2026-03-09 13:36:24Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-09 13:36:24Z] Using last_processed_date: 2019/12/16
+[2026-03-09 13:36:24Z] Cutoff date (normalised): 2019/12/16
+[2026-03-09 13:36:24Z] Searching Gmail: before:2019/12/16 --max 25
+[2026-03-09 13:36:26Z] Parsed 3 new emails to evaluate
+[2026-03-09 13:36:26Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-09T13:36:26Z]   [16eff8f1eb650f98] info@meetup.com | Tomorrow: Join 10 Hackers at "Laser Cutter Orientation"
+[2026-03-09T13:36:26Z]     has_attachment: False
+[2026-03-09T13:36:26Z]     => label (meetup event subject)
+[2026-03-09T13:36:26Z]   [16efd5f692c8dd63] hft@em.harborfreight.com | Don't Miss Out • Friends & Family Sale • Going on Now
+[2026-03-09T13:36:26Z]     has_attachment: False
+[2026-03-09T13:36:26Z]     => pending, fetching full body...
+[2026-03-09T13:36:27Z]     => pending (Larry evaluates)
+[2026-03-09T13:36:27Z]   [16ef2c38fad7298d] bikefoolery@gmail.com | 
+[2026-03-09T13:36:27Z]     WARNING: metadata fetch failed for 16ef2c38fad7298d: Expecting value: line 1 column 1 (char 0)
+[2026-03-09T13:36:27Z]     => pending, fetching full body...
+[2026-03-09T13:36:27Z]     => WARNING: empty body response, leaving as pending
+[2026-03-09T13:36:27Z] Wrote 3 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-09 13:36:27Z] === fetch.sh complete ===
+[2026-03-09 13:36:27Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

@@ -1,0 +1,83 @@
+[2026-03-10 18:23:31Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-10 18:23:31Z] Using last_processed_email: 2025/05/29
+[2026-03-10 18:23:31Z] Cutoff date (normalised): 2025/05/29
+[2026-03-10 18:23:31Z] Searching Gmail: before:2025/05/29 --max 20
+[2026-03-10 18:23:33Z] Parsed 20 new emails to evaluate
+[2026-03-10 18:23:33Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-10T18:23:33Z]   [19713ee0d6fc1bf2] newsletter@news.geocaching.com | Celebrating 25 years of geocaching milestones! 🎉
+[2026-03-10T18:23:33Z]     has_attachment: False
+[2026-03-10T18:23:33Z]     => pending, fetching full body...
+[2026-03-10T18:23:34Z]     => pending (Larry evaluates)
+[2026-03-10T18:23:34Z]   [197134a64e4f359c] no-reply@m1.hpe-esp.hyatt.com | Your Account Summary – Adventure More, Earn More
+[2026-03-10T18:23:34Z]     has_attachment: False
+[2026-03-10T18:23:34Z]     => pending, fetching full body...
+[2026-03-10T18:23:34Z]     => pending (Larry evaluates)
+[2026-03-10T18:23:34Z]   [1971323ffe46ee89] hello@jensonusa.com | Gifts for Fun Dads
+[2026-03-10T18:23:35Z]     has_attachment: False
+[2026-03-10T18:23:35Z]     => pending, fetching full body...
+[2026-03-10T18:23:35Z]     => pending (Larry evaluates)
+[2026-03-10T18:23:35Z]   [197121975753eea3] competitivecyclist@b.competitivecyclist.com | 👀 Is this the prettiest road bike we’ve ever built?
+[2026-03-10T18:23:36Z]     has_attachment: False
+[2026-03-10T18:23:36Z]     => pending, fetching full body...
+[2026-03-10T18:23:36Z]     => pending (Larry evaluates)
+[2026-03-10T18:23:36Z]   [19711f2053bf2a9f] info@mail.levi.com | It's not over yet...
+[2026-03-10T18:23:36Z]     has_attachment: False
+[2026-03-10T18:23:36Z]     => pending, fetching full body...
+[2026-03-10T18:23:37Z]     => pending (Larry evaluates)
+[2026-03-10T18:23:37Z]   [19711c3df0d0a216] microcenter@email.microcenter.com | ASUS RTX 5070 Ti Gaming Laptop $1999...MSI RTX 5090 Gaming Laptop $409
+[2026-03-10T18:23:37Z]     has_attachment: False
+[2026-03-10T18:23:37Z]     => pending, fetching full body...
+[2026-03-10T18:23:37Z]     => pending (Larry evaluates)
+[2026-03-10T18:23:37Z]   [197119927d405268] info@meetup.com | 🗞️ Latest RSVPs for Make a LED Edge Lit Name Plaque (Members Only)
+[2026-03-10T18:23:38Z]     has_attachment: False
+[2026-03-10T18:23:38Z]     => label (meetup sender domain)
+[2026-03-10T18:23:38Z]   [197116d459fc7d24] no-reply@strava.com | Switch to one-time codes
+[2026-03-10T18:23:38Z]     has_attachment: False
+[2026-03-10T18:23:38Z]     => pending, fetching full body...
+[2026-03-10T18:23:39Z]     => pending (Larry evaluates)
+[2026-03-10T18:23:39Z]   [1970f6724f477f90] hello@jensonusa.com | ⏳ Last Chance: Memorial Day Deals End Wednesday
+[2026-03-10T18:23:39Z]     has_attachment: False
+[2026-03-10T18:23:39Z]     => label (promotional subject)
+[2026-03-10T18:23:39Z]   [1970f0c2a0f6c23b] edwardw@roadid.com | Don’t Miss Out On These Memorial Day Deals.
+[2026-03-10T18:23:39Z]     has_attachment: False
+[2026-03-10T18:23:39Z]     => pending, fetching full body...
+[2026-03-10T18:23:40Z]     => pending (Larry evaluates)
+[2026-03-10T18:23:40Z]   [1970e345420e44ba] competitivecyclist@b.competitivecyclist.com | Memorial Day Sale’s in final hours...
+[2026-03-10T18:23:40Z]     has_attachment: False
+[2026-03-10T18:23:40Z]     => pending, fetching full body...
+[2026-03-10T18:23:40Z]     => pending (Larry evaluates)
+[2026-03-10T18:23:40Z]   [1970d31a1a32ce80] sales@silca.cc | SILCA Memorial Day Sale Ends Tonight!
+[2026-03-10T18:23:41Z]     has_attachment: False
+[2026-03-10T18:23:41Z]     => pending, fetching full body...
+[2026-03-10T18:23:41Z]     => pending (Larry evaluates)
+[2026-03-10T18:23:41Z]   [1970d0d161d32d9f] info@mail.levi.com | Very airy meets super easy
+[2026-03-10T18:23:42Z]     has_attachment: False
+[2026-03-10T18:23:42Z]     => pending, fetching full body...
+[2026-03-10T18:23:42Z]     => pending (Larry evaluates)
+[2026-03-10T18:23:42Z]   [1970c9adcfa4a810] competitivecyclist@b.competitivecyclist.com | ICYMI: Memorial Day Sale ends today!
+[2026-03-10T18:23:42Z]     has_attachment: False
+[2026-03-10T18:23:42Z]     => pending, fetching full body...
+[2026-03-10T18:23:43Z]     => pending (Larry evaluates)
+[2026-03-10T18:23:43Z]   [1970c79e0d9bfc3c] edwardw@roadid.com | This Is It—Final Hours to Save Up to 40%!
+[2026-03-10T18:23:43Z]     has_attachment: False
+[2026-03-10T18:23:43Z]     => pending, fetching full body...
+[2026-03-10T18:23:43Z]     => pending (Larry evaluates)
+[2026-03-10T18:23:43Z]   [19709e78cc6cfc55] edwardw@roadid.com | Freedom is Calling—and so Are These Deals!
+[2026-03-10T18:23:44Z]     has_attachment: False
+[2026-03-10T18:23:44Z]     => pending, fetching full body...
+[2026-03-10T18:23:44Z]     => pending (Larry evaluates)
+[2026-03-10T18:23:44Z]   [19709c3f955e8cab] no-reply@twitch.tv | Your Twitch Account - Successful Log-in
+[2026-03-10T18:23:45Z]     has_attachment: False
+[2026-03-10T18:23:45Z]     => keep (personal category label)
+[2026-03-10T18:23:45Z]   [19707c6e99e6af95] competitivecyclist@b.competitivecyclist.com | Ends tomorrow⏰ Up to 50% off tons of gear
+[2026-03-10T18:23:45Z]     has_attachment: False
+[2026-03-10T18:23:45Z]     => label (promotional subject)
+[2026-03-10T18:23:45Z]   [1970751f9a1fc292] edwardw@roadid.com | This Weekend Only: Up to 40% OFF
+[2026-03-10T18:23:45Z]     has_attachment: False
+[2026-03-10T18:23:45Z]     => label (promotional subject)
+[2026-03-10T18:23:45Z]   [19706d9969d5445e] info@meetup.com | Steven posted in Tampa Hackerspace
+[2026-03-10T18:23:46Z]     has_attachment: False
+[2026-03-10T18:23:46Z]     => label (meetup sender domain)
+[2026-03-10T18:23:46Z] Wrote 20 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-10 18:23:46Z] === fetch.sh complete ===
+[2026-03-10 18:23:46Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

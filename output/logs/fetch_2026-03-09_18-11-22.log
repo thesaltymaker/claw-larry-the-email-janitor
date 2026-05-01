@@ -1,0 +1,99 @@
+[2026-03-09 22:11:22Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-09 22:11:22Z] Using last_processed_date: 2024/11/02
+[2026-03-09 22:11:22Z] Cutoff date (normalised): 2024/11/02
+[2026-03-09 22:11:22Z] Searching Gmail: before:2024/11/02 --max 25
+[2026-03-09 22:11:23Z] Parsed 25 new emails to evaluate
+[2026-03-09 22:11:23Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-09T22:11:23Z]   [192e95c66b6a80ab] competitivecyclist@b.competitivecyclist.com | Buttered lightning—our November Bike Of The Month is here
+[2026-03-09T22:11:23Z]     has_attachment: False
+[2026-03-09T22:11:23Z]     => pending, fetching full body...
+[2026-03-09T22:11:24Z]     => pending (Larry evaluates)
+[2026-03-09T22:11:24Z]   [192e89de2c9fda3c] help@jensonusa.narvar.com | Your package was delivered!
+[2026-03-09T22:11:24Z]     has_attachment: False
+[2026-03-09T22:11:24Z]     => keep (personal category label)
+[2026-03-09T22:11:24Z]   [192e88f89a5ea3d2] webcustomerservice@ontrac.com | OnTrac Package Delivery Confirmation: D10015717612413
+[2026-03-09T22:11:24Z]     has_attachment: False
+[2026-03-09T22:11:24Z]     => keep (confirmation keyword in subject)
+[2026-03-09T22:11:24Z]   [192e847709f4e37e] sales@kaliprotectives.com | Black Friday Starts Now!
+[2026-03-09T22:11:25Z]     has_attachment: False
+[2026-03-09T22:11:25Z]     => pending, fetching full body...
+[2026-03-09T22:11:25Z]     => pending (Larry evaluates)
+[2026-03-09T22:11:25Z]   [192e79f88ceaf173] competitivecyclist@b.competitivecyclist.com | 🚨 20% off 1 full-price item 🚨
+[2026-03-09T22:11:25Z]     has_attachment: False
+[2026-03-09T22:11:25Z]     => label (promotional subject)
+[2026-03-09T22:11:25Z]   [192e4d4bfcc23b9c] info@p.competitivecyclist.com | 15% Off an Item In Your Cart!
+[2026-03-09T22:11:26Z]     has_attachment: False
+[2026-03-09T22:11:26Z]     => label (promotional subject)
+[2026-03-09T22:11:26Z]   [192e42bf0442728a] info@mail.levi.com | Taking it back to the very beginning
+[2026-03-09T22:11:26Z]     has_attachment: False
+[2026-03-09T22:11:26Z]     => pending, fetching full body...
+[2026-03-09T22:11:26Z]     => pending (Larry evaluates)
+[2026-03-09T22:11:26Z]   [192e32346bfb802f] info@mail.levi.com | A chance to win your favorite jeans
+[2026-03-09T22:11:27Z]     has_attachment: False
+[2026-03-09T22:11:27Z]     => pending, fetching full body...
+[2026-03-09T22:11:27Z]     => pending (Larry evaluates)
+[2026-03-09T22:11:27Z]   [192e30a7bfc1bf5f] competitivecyclist@b.competitivecyclist.com | Your Cart Is About To Expire
+[2026-03-09T22:11:28Z]     has_attachment: False
+[2026-03-09T22:11:28Z]     => pending, fetching full body...
+[2026-03-09T22:11:28Z]     => pending (Larry evaluates)
+[2026-03-09T22:11:28Z]   [192e2c35cd1c7469] microcenter@email.microcenter.com | $24 Electronics Tool Set...$14 USB Type-A&C Wall Charger
+[2026-03-09T22:11:28Z]     has_attachment: False
+[2026-03-09T22:11:28Z]     => pending, fetching full body...
+[2026-03-09T22:11:29Z]     => pending (Larry evaluates)
+[2026-03-09T22:11:29Z]   [192e27c436e6ec6f] competitivecyclist@b.competitivecyclist.com | ⚡ MTB Guide to e-bikes ⚡
+[2026-03-09T22:11:29Z]     has_attachment: False
+[2026-03-09T22:11:29Z]     => pending, fetching full body...
+[2026-03-09T22:11:29Z]     => pending (Larry evaluates)
+[2026-03-09T22:11:29Z]   [192e0d53fe3be86b] help@jensonusa.narvar.com | Your package is scheduled for delivery!
+[2026-03-09T22:11:30Z]     has_attachment: False
+[2026-03-09T22:11:30Z]     => keep (personal category label)
+[2026-03-09T22:11:30Z]   [192dff396aaee241] help@jensonusa.narvar.com | Your package is on the way!
+[2026-03-09T22:11:30Z]     has_attachment: False
+[2026-03-09T22:11:30Z]     => keep (personal category label)
+[2026-03-09T22:11:30Z]   [192dd55561ab1121] competitivecyclist@b.competitivecyclist.com | Shoo-in brands we’re hitting the road with
+[2026-03-09T22:11:31Z]     has_attachment: False
+[2026-03-09T22:11:31Z]     => pending, fetching full body...
+[2026-03-09T22:11:31Z]     => pending (Larry evaluates)
+[2026-03-09T22:11:31Z]   [192da89c31c32948] info@announcements.soundcloud.com | Weekly Download: Jungle/DnB’s New Era, Plus an Exclusive Interview Wit
+[2026-03-09T22:11:31Z]     has_attachment: False
+[2026-03-09T22:11:31Z]     => label (soundcloud sender)
+[2026-03-09T22:11:31Z]   [192da3999d8c32cb] noreply@jensonusa.com | Order # 6623497 Confirmation
+[2026-03-09T22:11:32Z]     has_attachment: False
+[2026-03-09T22:11:32Z]     => keep (order in subject)
+[2026-03-09T22:11:32Z]   [192d94ac942b680d] info@mail.levi.com | 30% off when you build a fall ‘fit
+[2026-03-09T22:11:32Z]     has_attachment: False
+[2026-03-09T22:11:32Z]     => label (promotional subject)
+[2026-03-09T22:11:32Z]   [192d924aad30c857] newsletter@news.geocaching.com | How do you define a geocaching goal?
+[2026-03-09T22:11:32Z]     has_attachment: False
+[2026-03-09T22:11:32Z]     => pending, fetching full body...
+[2026-03-09T22:11:33Z]     => pending (Larry evaluates)
+[2026-03-09T22:11:33Z]   [192d8ea77f008ad3] competitivecyclist@b.competitivecyclist.com | Don’t Let Somebody Else Ride Away With Your Gear
+[2026-03-09T22:11:33Z]     has_attachment: False
+[2026-03-09T22:11:33Z]     => pending, fetching full body...
+[2026-03-09T22:11:33Z]     => pending (Larry evaluates)
+[2026-03-09T22:11:33Z]   [192d8705d3a3623c] microcenter@email.microcenter.com | $399 HP ProDesk 400 Mini Desktop...$999 PowerSpec G521 Gaming Desktop
+[2026-03-09T22:11:34Z]     has_attachment: False
+[2026-03-09T22:11:34Z]     => pending, fetching full body...
+[2026-03-09T22:11:34Z]     => pending (Larry evaluates)
+[2026-03-09T22:11:34Z]   [192d82e2cae3013e] competitivecyclist@b.competitivecyclist.com | These bestsellers are riding off
+[2026-03-09T22:11:35Z]     has_attachment: False
+[2026-03-09T22:11:35Z]     => pending, fetching full body...
+[2026-03-09T22:11:35Z]     => pending (Larry evaluates)
+[2026-03-09T22:11:35Z]   [192d707aefc6ce24] info@mail.levi.com | Your perfect fit is inside
+[2026-03-09T22:11:35Z]     has_attachment: False
+[2026-03-09T22:11:35Z]     => pending, fetching full body...
+[2026-03-09T22:11:36Z]     => pending (Larry evaluates)
+[2026-03-09T22:11:36Z]   [192d5d99bce9d9ff] info@brusso.com | Save on select hinges: only hours left
+[2026-03-09T22:11:36Z]     has_attachment: False
+[2026-03-09T22:11:36Z]     => pending, fetching full body...
+[2026-03-09T22:11:36Z]     => pending (Larry evaluates)
+[2026-03-09T22:11:36Z]   [192d43b15a2afcae] info@mail.levi.com | Last call: Extra 50% off sale
+[2026-03-09T22:11:37Z]     has_attachment: False
+[2026-03-09T22:11:37Z]     => label (promotional subject)
+[2026-03-09T22:11:37Z]   [192d309aa23fd5dc] competitivecyclist@b.competitivecyclist.com | Choose your path 👟😎
+[2026-03-09T22:11:37Z]     has_attachment: False
+[2026-03-09T22:11:37Z]     => pending, fetching full body...
+[2026-03-09T22:11:38Z]     => pending (Larry evaluates)
+[2026-03-09T22:11:38Z] Wrote 25 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-09 22:11:38Z] === fetch.sh complete ===
+[2026-03-09 22:11:38Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

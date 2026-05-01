@@ -1,0 +1,99 @@
+[2026-03-10 12:16:48Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-10 12:16:48Z] Using last_processed_date: 2023/12/21
+[2026-03-10 12:16:48Z] Cutoff date (normalised): 2023/12/21
+[2026-03-10 12:16:48Z] Searching Gmail: before:2023/12/21 --max 25
+[2026-03-10 12:16:49Z] Parsed 25 new emails to evaluate
+[2026-03-10 12:16:49Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-10T12:16:49Z]   [18c884a5b3a53d2d] info@yakimavalleyhops.com | Order Today to Avoid Delay
+[2026-03-10T12:16:50Z]     has_attachment: False
+[2026-03-10T12:16:50Z]     => pending, fetching full body...
+[2026-03-10T12:16:50Z]     => pending (Larry evaluates)
+[2026-03-10T12:16:50Z]   [18c881888bb32335] mail@update.strava.com | 
+[2026-03-10T12:16:51Z]     has_attachment: False
+[2026-03-10T12:16:51Z]     => pending, fetching full body...
+[2026-03-10T12:16:51Z]     => pending (Larry evaluates)
+[2026-03-10T12:16:51Z]   [18c87f85252b11b4] microcenter@microcenterinsider.com | $299 Samsung 55" 4K UHD Smart TV! $449 LG 65" 4K UHD Smart TV
+[2026-03-10T12:16:51Z]     has_attachment: False
+[2026-03-10T12:16:51Z]     => pending, fetching full body...
+[2026-03-10T12:16:52Z]     => pending (Larry evaluates)
+[2026-03-10T12:16:52Z]   [18c87f5468ec63a7] festool-us@communication.festool.com | Happy Holidays from Festool
+[2026-03-10T12:16:52Z]     has_attachment: False
+[2026-03-10T12:16:52Z]     => pending, fetching full body...
+[2026-03-10T12:16:53Z]     => pending (Larry evaluates)
+[2026-03-10T12:16:53Z]   [18c876ca979788a6] thompsonmilton.787235@gmail.com | Successful Thank you for order JWW-1U8-AT84127934013 of item.
+[2026-03-10T12:16:53Z]     has_attachment: False
+[2026-03-10T12:16:53Z]     => keep (personal category label)
+[2026-03-10T12:16:53Z]   [18c8449ee5392e40] info@announcements.soundcloud.com | Update to the Latest App Version to Experience New SoundCloud Features
+[2026-03-10T12:16:53Z]     has_attachment: False
+[2026-03-10T12:16:53Z]     => label (soundcloud sender)
+[2026-03-10T12:16:53Z]   [18c82ed489403b1b] microcenter@microcenterinsider.com | $449 MSI 15.6" Gaming Laptop! $599 Dell 3530 15.6" Laptop
+[2026-03-10T12:16:54Z]     has_attachment: False
+[2026-03-10T12:16:54Z]     => pending, fetching full body...
+[2026-03-10T12:16:54Z]     => pending (Larry evaluates)
+[2026-03-10T12:16:54Z]   [18c7e21d25fc9e5a] peloton@mail.op.onepeloton.com | The best way to spread holiday cheer...
+[2026-03-10T12:16:54Z]     has_attachment: False
+[2026-03-10T12:16:54Z]     => pending, fetching full body...
+[2026-03-10T12:16:55Z]     => pending (Larry evaluates)
+[2026-03-10T12:16:55Z]   [18c7de3c1e7ce58c] info@email.meetup.com | Tampa Hackerspace Reminder: 2 events coming up soon
+[2026-03-10T12:16:55Z]     has_attachment: False
+[2026-03-10T12:16:55Z]     => label (meetup sender)
+[2026-03-10T12:16:55Z]   [18c7dd5292d67069] info@yakimavalleyhops.com | Second Helping Sale Ends Tonight
+[2026-03-10T12:16:56Z]     has_attachment: False
+[2026-03-10T12:16:56Z]     => pending, fetching full body...
+[2026-03-10T12:16:56Z]     => pending (Larry evaluates)
+[2026-03-10T12:16:56Z]   [18c7d4ae1112257f] microcenter@microcenterinsider.com | $949 MSI Codex R Gaming PC! $1799 PowerSpec G446 Gaming PC
+[2026-03-10T12:16:56Z]     has_attachment: False
+[2026-03-10T12:16:56Z]     => pending, fetching full body...
+[2026-03-10T12:16:57Z]     => pending (Larry evaluates)
+[2026-03-10T12:16:57Z]   [18c7a6234a3e2f5a] arbortech@arbortech.com.au | Meet Shayla Giroux 💁‍♀️
+[2026-03-10T12:16:57Z]     has_attachment: False
+[2026-03-10T12:16:57Z]     => pending, fetching full body...
+[2026-03-10T12:16:58Z]     => pending (Larry evaluates)
+[2026-03-10T12:16:58Z]   [18c78cfe31d3c933] info@email.meetup.com | 📅 Saturday': A waitlist is available for "Wood Shop Lathe 101 (Members
+[2026-03-10T12:16:58Z]     has_attachment: False
+[2026-03-10T12:16:58Z]     => label (meetup sender)
+[2026-03-10T12:16:58Z]   [18c73ef437578085] shop@fit2run.com | Thank you for your purchase! How'd we do?
+[2026-03-10T12:16:58Z]     has_attachment: False
+[2026-03-10T12:16:58Z]     => keep (order in subject)
+[2026-03-10T12:16:58Z]   [18c7323009783919] microcenter@microcenterinsider.com | $449 MSI 15.6" Gaming Laptop! $799 HP Victus 16.1" Gaming Laptop
+[2026-03-10T12:16:59Z]     has_attachment: False
+[2026-03-10T12:16:59Z]     => pending, fetching full body...
+[2026-03-10T12:16:59Z]     => pending (Larry evaluates)
+[2026-03-10T12:16:59Z]   [18c702db3599d1ee] info@email.meetup.com | 📅 Thursday': A waitlist is available for "Let's Learn to Turn Ornament
+[2026-03-10T12:17:00Z]     has_attachment: False
+[2026-03-10T12:17:00Z]     => label (meetup sender)
+[2026-03-10T12:17:00Z]   [18c6ec94d8486477] shop@fit2run.com | Hey Josh, How About Some New Apparel To Go With Those New Shoes?
+[2026-03-10T12:17:00Z]     has_attachment: False
+[2026-03-10T12:17:00Z]     => pending, fetching full body...
+[2026-03-10T12:17:00Z]     => pending (Larry evaluates)
+[2026-03-10T12:17:00Z]   [18c6b0a0239b9d53] info@email.meetup.com | 📅 Wednesday': A waitlist is available for "Placeholder: Student Trip M
+[2026-03-10T12:17:01Z]     has_attachment: False
+[2026-03-10T12:17:01Z]     => label (meetup sender)
+[2026-03-10T12:17:01Z]   [18c6991db3c876d5] peloton@mail.op.onepeloton.com | In case of holiday travel
+[2026-03-10T12:17:01Z]     has_attachment: False
+[2026-03-10T12:17:01Z]     => pending, fetching full body...
+[2026-03-10T12:17:02Z]     => pending (Larry evaluates)
+[2026-03-10T12:17:02Z]   [18c6957e48d871d4] info@yakimavalleyhops.com | Second Helping Sale 🍗
+[2026-03-10T12:17:02Z]     has_attachment: False
+[2026-03-10T12:17:02Z]     => pending, fetching full body...
+[2026-03-10T12:17:02Z]     => pending (Larry evaluates)
+[2026-03-10T12:17:02Z]   [18c690d11a6991fd] microcenter@microcenterinsider.com | NEW Bambu A1 Combo 3D Printer Available Today in All Stores
+[2026-03-10T12:17:03Z]     has_attachment: False
+[2026-03-10T12:17:03Z]     => pending, fetching full body...
+[2026-03-10T12:17:03Z]     => pending (Larry evaluates)
+[2026-03-10T12:17:03Z]   [18c65c63ea830167] info@email.meetup.com | 📅 Tuesday: Join 3 Inspired Makers at "Weekly Open Make Night"
+[2026-03-10T12:17:04Z]     has_attachment: False
+[2026-03-10T12:17:04Z]     => label (meetup sender)
+[2026-03-10T12:17:04Z]   [18c651a1cc9059b9] info@meetup.com | 📅 Just scheduled: Let's Learn to Turn Ornaments!
+[2026-03-10T12:17:04Z]     has_attachment: False
+[2026-03-10T12:17:04Z]     => label (meetup event subject)
+[2026-03-10T12:17:04Z]   [18c64d77b46ffa3c] no-reply@marketing.lyftmail.com | Reminder: Redeem your 20% off
+[2026-03-10T12:17:04Z]     has_attachment: False
+[2026-03-10T12:17:04Z]     => label (promotional subject)
+[2026-03-10T12:17:04Z]   [18c644b9c6bbdc58] globalintake-noreply@sedgwick.com | Waiting for a replacement device? We may need you to take action
+[2026-03-10T12:17:05Z]     has_attachment: False
+[2026-03-10T12:17:05Z]     => pending, fetching full body...
+[2026-03-10T12:17:05Z]     => KEEP (confirmation number in body)
+[2026-03-10T12:17:05Z] Wrote 25 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-10 12:17:05Z] === fetch.sh complete ===
+[2026-03-10 12:17:05Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

@@ -1,0 +1,67 @@
+[2026-04-11 16:38:27Z] === label.sh started ===
+[2026-04-11 16:38:27Z] Auth OK
+[2026-04-11 16:38:27Z] Sanitize: 
+[2026-04-11 16:38:27Z] DEBUG: validation raw result: 'OK total=50 label=48 keep=2'
+[2026-04-11 16:38:27Z] approved.json validation: OK total=50 label=48 keep=2
+[2026-04-11 16:38:27Z] To label: 48  |  To keep: 2
+[2026-04-11 16:38:27Z] Applying label Label_2751606050804256082 to 48 threads...
+[2026-04-11 16:38:28Z]   197d77d3a705224c: Modified thread 197d77d3a705224c
+[2026-04-11 16:38:29Z]   197d6eafa4181bee: Modified thread 197d6eafa4181bee
+[2026-04-11 16:38:29Z]   197d6d1b38194de6: Modified thread 197d6d1b38194de6
+[2026-04-11 16:38:30Z]   197d6640a4a1441d: Modified thread 197d6640a4a1441d
+[2026-04-11 16:38:31Z]   197d60e6abb34f67: Modified thread 197d60e6abb34f67
+[2026-04-11 16:38:31Z]   197d5d83fedb80b5: Modified thread 197d5d83fedb80b5
+[2026-04-11 16:38:32Z]   197d54f790801dcb: Modified thread 197d54f790801dcb
+[2026-04-11 16:38:33Z]   197d54f44c84fabe: Modified thread 197d54f44c84fabe
+[2026-04-11 16:38:33Z]   197d405c49dbbcab: Modified thread 197d405c49dbbcab
+[2026-04-11 16:38:34Z]   197d14dc4cd7952e: Modified thread 197d14dc4cd7952e
+[2026-04-11 16:38:34Z]   197d0fbb292e8e42: Modified thread 197d0fbb292e8e42
+[2026-04-11 16:38:35Z]   197d02b14978a5db: Modified thread 197d02b14978a5db
+[2026-04-11 16:38:36Z]   197d005bd8bdfebd: Modified thread 197d005bd8bdfebd
+[2026-04-11 16:38:36Z]   197cd2ecf92216b1: Modified thread 197cd2ecf92216b1
+[2026-04-11 16:38:37Z]   197cca28265679c3: Modified thread 197cca28265679c3
+[2026-04-11 16:38:38Z]   197cbee20dd68a86: Modified thread 197cbee20dd68a86
+[2026-04-11 16:38:39Z]   197caab8967b2489: Modified thread 197caab8967b2489
+[2026-04-11 16:38:39Z]   197caa77359d32f5: Modified thread 197caa77359d32f5
+[2026-04-11 16:38:40Z]   197c80d240691b6c: Modified thread 197c80d240691b6c
+[2026-04-11 16:38:41Z]   197c7d59358d8b5d: Modified thread 197c7d59358d8b5d
+[2026-04-11 16:38:41Z]   197c776b295a9450: Modified thread 197c776b295a9450
+[2026-04-11 16:38:42Z]   197c765ffd905f37: Modified thread 197c765ffd905f37
+[2026-04-11 16:38:42Z]   197c6b5dfcb6b802: Modified thread 197c6b5dfcb6b802
+[2026-04-11 16:38:43Z]   197c68e60469e5dd: Modified thread 197c68e60469e5dd
+[2026-04-11 16:38:44Z]   197c3493d7a2d177: Modified thread 197c3493d7a2d177
+[2026-04-11 16:38:44Z]   197c2c8414b7a0b0: Modified thread 197c2c8414b7a0b0
+[2026-04-11 16:38:45Z]   197c2b8bbdf030f3: Modified thread 197c2b8bbdf030f3
+[2026-04-11 16:38:46Z]   197c253921e2f067: Modified thread 197c253921e2f067
+[2026-04-11 16:38:47Z]   197c2369c82c344f: Modified thread 197c2369c82c344f
+[2026-04-11 16:38:47Z]   197c0b7a2d87b60e: Modified thread 197c0b7a2d87b60e
+[2026-04-11 16:38:48Z]   197bd696425f8ddf: Modified thread 197bd696425f8ddf
+[2026-04-11 16:38:49Z]   197bd2d07e421071: Modified thread 197bd2d07e421071
+[2026-04-11 16:38:49Z]   197bc3a69f84d470: Modified thread 197bc3a69f84d470
+[2026-04-11 16:38:50Z]   197bc08033c46887: Modified thread 197bc08033c46887
+[2026-04-11 16:38:51Z]   197b83137225c29f: Modified thread 197b83137225c29f
+[2026-04-11 16:38:52Z]   197b6e041c58f06e: Modified thread 197b6e041c58f06e
+[2026-04-11 16:38:52Z]   197b36de09ba9ab3: Modified thread 197b36de09ba9ab3
+[2026-04-11 16:38:53Z]   197b2e32c1887b47: Modified thread 197b2e32c1887b47
+[2026-04-11 16:38:53Z]   197b2da813fd5616: Modified thread 197b2da813fd5616
+[2026-04-11 16:38:54Z]   197b22050d4e1ad5: Modified thread 197b22050d4e1ad5
+[2026-04-11 16:38:55Z]   197ae173c20123eb: Modified thread 197ae173c20123eb
+[2026-04-11 16:38:55Z]   197ace251d51ec15: Modified thread 197ace251d51ec15
+[2026-04-11 16:38:56Z]   197ac947ba59debc: Modified thread 197ac947ba59debc
+[2026-04-11 16:38:57Z]   197ac6dc4c9292e8: Modified thread 197ac6dc4c9292e8
+[2026-04-11 16:38:57Z]   197ac46dec1f3e75: Modified thread 197ac46dec1f3e75
+[2026-04-11 16:38:58Z]   197a8950b473b2a1: Modified thread 197a8950b473b2a1
+[2026-04-11 16:38:59Z]   197a88ff61f75b5b: Modified thread 197a88ff61f75b5b
+[2026-04-11 16:38:59Z]   197a7d8c599155dc: Modified thread 197a7d8c599155dc
+[2026-04-11 16:38:59Z] All labels applied successfully.
+[2026-04-11 16:39:00Z] CSV written: /home/thesa/.openclaw/workspace/larry-the-email-janitor/output/logs/results_2026-04-11_12-38-27.csv
+[2026-04-11 16:39:00Z] Updated evaluated_emails.log (+50 entries)
+[2026-04-11 16:39:00Z] Updated last_processed_email.txt: 2025/06/25 (earliest email in batch)
+[2026-04-11 16:39:00Z] Post-label recount — labeled: 48, kept: 2, label_failures: 0
+[2026-04-11 16:39:00Z] === label.sh complete ===
+[2026-04-11 16:39:00Z]   Total evaluated:      50
+[2026-04-11 16:39:00Z]   Labeled:              48
+[2026-04-11 16:39:00Z]   Kept:                 2
+[2026-04-11 16:39:00Z]   Label failures:       0
+[2026-04-11 16:39:00Z]   CSV:                  /home/thesa/.openclaw/workspace/larry-the-email-janitor/output/logs/results_2026-04-11_12-38-27.csv
+[2026-04-11 16:39:00Z]   Log:                  /home/thesa/.openclaw/workspace/larry-the-email-janitor/output/logs/label_2026-04-11_12-38-27.log

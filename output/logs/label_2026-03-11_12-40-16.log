@@ -1,0 +1,18 @@
+[2026-03-11 16:40:16Z] === label.sh started ===
+[2026-03-11 16:40:16Z] Auth OK
+[2026-03-11 16:40:16Z] Sanitize: SANITIZED: corrected summary: '17 emails processed: 14 for deletion, 3 kept (reservations, receipts, ride confirmations). No new sender patterns detected. Existing rules applied for promo emails, ride receipts, and reservations.' -> '17 emails evaluated. 0 labeled, 3 kept.'
+[2026-03-11 16:40:16Z] DEBUG: validation raw result: 'OK total=17 label=0 keep=3'
+[2026-03-11 16:40:16Z] approved.json validation: OK total=17 label=0 keep=3
+[2026-03-11 16:40:16Z] To label: 0  |  To keep: 3
+[2026-03-11 16:40:16Z] No threads to label this batch.
+[2026-03-11 16:40:16Z] CSV written: /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-11_12-40-16.csv
+[2026-03-11 16:40:16Z] Updated evaluated_emails.log (+3 entries)
+[2026-03-11 16:40:16Z] Updated last_processed_email.txt: 2026/03/11 (earliest email in batch)
+[2026-03-11 16:40:16Z] Post-label recount — labeled: 0, kept: 3, label_failures: 0
+[2026-03-11 16:40:16Z] === label.sh complete ===
+[2026-03-11 16:40:16Z]   Total evaluated:      3
+[2026-03-11 16:40:16Z]   Labeled:              0
+[2026-03-11 16:40:16Z]   Kept:                 3
+[2026-03-11 16:40:16Z]   Label failures:       0
+[2026-03-11 16:40:16Z]   CSV:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-11_12-40-16.csv
+[2026-03-11 16:40:16Z]   Log:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/label_2026-03-11_12-40-16.log

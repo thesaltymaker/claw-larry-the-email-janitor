@@ -1,0 +1,5 @@
+[2026-03-09 16:36:02Z] === label.sh started ===
+[2026-03-09 16:36:03Z] Auth OK
+[2026-03-09 16:36:03Z] Sanitize: /home/thesa/.openclaw/workspace/larry-email-janitor/scripts/sanitize_json.py:6: SyntaxWarning: "\&" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\&"? A raw string is also an option.
+  1. Invalid backslash escapes: \& \' \, etc. — stripped (backslash removed, char kept)
+OK: no sanitization needed

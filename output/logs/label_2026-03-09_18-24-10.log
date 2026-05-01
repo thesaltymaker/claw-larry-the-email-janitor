@@ -1,0 +1,30 @@
+[2026-03-09 22:24:10Z] === label.sh started ===
+[2026-03-09 22:24:10Z] Auth OK
+[2026-03-09 22:24:10Z] Sanitize: OK: no sanitization needed
+[2026-03-09 22:24:10Z] approved.json validation: OK total=5 label=5 keep=0
+[2026-03-09 22:24:10Z] To label: 5  |  To keep: 0
+[2026-03-09 22:24:10Z] Applying label Label_2751606050804256082 to 5 threads...
+[2026-03-09 22:24:12Z]   19389cba7d3f6bae: Google API error (404 notFound): Requested entity was not found.
+[2026-03-09 22:24:12Z] WARNING: possible failure for 19389cba7d3f6bae
+[2026-03-09 22:24:12Z]   19389adabc215db0: Google API error (404 notFound): Requested entity was not found.
+[2026-03-09 22:24:12Z] WARNING: possible failure for 19389adabc215db0
+[2026-03-09 22:24:13Z]   193893ac63ec6d69: Google API error (404 notFound): Requested entity was not found.
+[2026-03-09 22:24:13Z] WARNING: possible failure for 193893ac63ec6d69
+[2026-03-09 22:24:13Z]   19388ba9bd0d7fa0: Google API error (404 notFound): Requested entity was not found.
+[2026-03-09 22:24:13Z] WARNING: possible failure for 19388ba9bd0d7fa0
+[2026-03-09 22:24:14Z]   193889bc907015d5: Modified thread 193889bc907015d5
+[2026-03-09 22:24:14Z] WARNING: 4 threads may have failed:
+[2026-03-09 22:24:14Z]   - 19389cba7d3f6bae
+[2026-03-09 22:24:14Z]   - 19389adabc215db0
+[2026-03-09 22:24:14Z]   - 193893ac63ec6d69
+[2026-03-09 22:24:14Z]   - 19388ba9bd0d7fa0
+[2026-03-09 22:24:14Z] CSV written: /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-09_18-24-10.csv
+[2026-03-09 22:24:14Z] Updated evaluated_emails.log (+5 entries)
+[2026-03-09 22:24:14Z] Updated last_processed_date.txt: 2024/12/02 (earliest email in batch)
+[2026-03-09 22:24:14Z] === label.sh complete ===
+[2026-03-09 22:24:14Z]   Total evaluated:      5
+[2026-03-09 22:24:14Z]   Labeled:              5
+[2026-03-09 22:24:14Z]   Kept:                 0
+[2026-03-09 22:24:14Z]   Label failures:       4
+[2026-03-09 22:24:14Z]   CSV:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-09_18-24-10.csv
+[2026-03-09 22:24:14Z]   Log:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/label_2026-03-09_18-24-10.log

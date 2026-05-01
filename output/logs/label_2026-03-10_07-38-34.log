@@ -1,0 +1,5 @@
+[2026-03-10 11:38:34Z] === label.sh started ===
+[2026-03-10 11:38:34Z] Auth OK
+[2026-03-10 11:38:34Z] Sanitize: OK: no sanitization needed
+[2026-03-10 11:38:34Z] DEBUG: validation raw result: 'ERROR: approved.json does not have "approved": true — Larry has not signed off'
+[2026-03-10 11:38:34Z] ERROR: approved.json does not have "approved": true — Larry has not signed off

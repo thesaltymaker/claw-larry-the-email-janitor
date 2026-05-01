@@ -1,0 +1,79 @@
+[2026-03-12 13:10:06Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-12 13:10:06Z] Using last_processed_email: 2025/01/28
+[2026-03-12 13:10:06Z] Cutoff date (normalised): 2025/01/28
+[2026-03-12 13:10:06Z] Searching Gmail: before:2025/01/28 --max 20
+[2026-03-12 13:10:07Z] Parsed 20 new emails to evaluate
+[2026-03-12 13:10:07Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-12T13:10:07Z]   [194a4bd6b2e89a0c] no-reply@lyftmail.com | Your ride with Kariosky on January 26
+[2026-03-12T13:10:07Z]     has_attachment: False
+[2026-03-12T13:10:07Z]     => keep (ride receipt)
+[2026-03-12T13:10:07Z]   [194a1a887c91aade] no-reply@t1.hpe-esp.hyatt.com | Online Check-In is Now Available for Your Stay at Hyatt Regency Reston
+[2026-03-12T13:10:08Z]     has_attachment: False
+[2026-03-12T13:10:08Z]     => pending, fetching full body...
+[2026-03-12T13:10:08Z]     => KEEP (confirmation number in body)
+[2026-03-12T13:10:08Z]   [19499d8eef9beab6] info@mail.levi.com | Leg room for days for your everyday
+[2026-03-12T13:10:08Z]     has_attachment: False
+[2026-03-12T13:10:08Z]     => pending, fetching full body...
+[2026-03-12T13:10:09Z]     => pending (Larry evaluates)
+[2026-03-12T13:10:09Z]   [19499d72808c03eb] info@mail.levi.com | Go big or go bigger
+[2026-03-12T13:10:09Z]     has_attachment: False
+[2026-03-12T13:10:09Z]     => pending, fetching full body...
+[2026-03-12T13:10:13Z]     => pending (Larry evaluates)
+[2026-03-12T13:10:13Z]   [1948b2fa919e760c] thesaltymaker@gmail.com | Jetson DiceCam
+[2026-03-12T13:10:14Z]     has_attachment: False
+[2026-03-12T13:10:14Z]     => keep (personal category label)
+[2026-03-12T13:10:14Z]   [194891517661a97d] competitivecyclist@b.competitivecyclist.com | The little things that keep the heat
+[2026-03-12T13:10:14Z]     has_attachment: False
+[2026-03-12T13:10:14Z]     => pending, fetching full body...
+[2026-03-12T13:10:14Z]     => pending (Larry evaluates)
+[2026-03-12T13:10:14Z]   [1947caf215f8cafb] voice-noreply@google.com | Your Google Voice number (813) 693-2404 will expire in 30 days
+[2026-03-12T13:10:15Z]     has_attachment: False
+[2026-03-12T13:10:15Z]     => pending, fetching full body...
+[2026-03-12T13:10:15Z]     => pending (Larry evaluates)
+[2026-03-12T13:10:15Z]   [1947be10fbc4db7f] thesaltymaker@gmail.com | Dice JetCam running on the Jetson Nano 4gb
+[2026-03-12T13:10:15Z]     has_attachment: False
+[2026-03-12T13:10:15Z]     => keep (personal category label)
+[2026-03-12T13:10:15Z]   [1946f3ded08f0bad] competitivecyclist@b.competitivecyclist.com | Win a free Wahoo Trainer!
+[2026-03-12T13:10:16Z]     has_attachment: False
+[2026-03-12T13:10:16Z]     => pending, fetching full body...
+[2026-03-12T13:10:16Z]     => pending (Larry evaluates)
+[2026-03-12T13:10:16Z]   [1945fc71cf14f1d4] competitivecyclist@b.competitivecyclist.com | Ends today: up to 40% off Rapha
+[2026-03-12T13:10:16Z]     has_attachment: False
+[2026-03-12T13:10:16Z]     => label (promotional subject)
+[2026-03-12T13:10:16Z]   [194579a9735a2cca] no-reply@accounts.google.com | Your Google Account was recovered successfully
+[2026-03-12T13:10:17Z]     has_attachment: False
+[2026-03-12T13:10:17Z]     => keep (google security sender)
+[2026-03-12T13:10:17Z]   [194579a9677ba60f] no-reply@accounts.google.com | Security alert
+[2026-03-12T13:10:17Z]     has_attachment: False
+[2026-03-12T13:10:17Z]     => keep (google security sender)
+[2026-03-12T13:10:17Z]   [19457999e8b1bf73] noreply@google.com | Google Verification Code
+[2026-03-12T13:10:18Z]     has_attachment: False
+[2026-03-12T13:10:18Z]     => pending, fetching full body...
+[2026-03-12T13:10:18Z]     => pending (Larry evaluates)
+[2026-03-12T13:10:18Z]   [1945783bc76d52a3] Hyatt@express.medallia.com | Your recent stay at Hyatt Regency Reston - a brief survey
+[2026-03-12T13:10:18Z]     has_attachment: False
+[2026-03-12T13:10:18Z]     => pending, fetching full body...
+[2026-03-12T13:10:19Z]     => KEEP (confirmation number in body)
+[2026-03-12T13:10:19Z]   [19451ce56bd91962] no-reply@lyftmail.com | Your ride with Md Abdulla on January 8
+[2026-03-12T13:10:19Z]     has_attachment: False
+[2026-03-12T13:10:19Z]     => keep (ride receipt)
+[2026-03-12T13:10:19Z]   [19451a70a0f91030] no-reply@lyftmail.com | Your ride with Yu Fei Li on January 10
+[2026-03-12T13:10:19Z]     has_attachment: False
+[2026-03-12T13:10:19Z]     => keep (ride receipt)
+[2026-03-12T13:10:19Z]   [194503f881e5663c]  | 
+[2026-03-12T13:10:20Z]     has_attachment: False
+[2026-03-12T13:10:20Z]     => pending, fetching full body...
+[2026-03-12T13:10:20Z]     => pending (Larry evaluates)
+[2026-03-12T13:10:20Z]   [1944f285712ef3fe] no-reply@t1.hpe-esp.hyatt.com | Thank You for Staying – Online Checkout is Now Available
+[2026-03-12T13:10:20Z]     has_attachment: False
+[2026-03-12T13:10:20Z]     => pending, fetching full body...
+[2026-03-12T13:10:21Z]     => KEEP (confirmation number in body)
+[2026-03-12T13:10:21Z]   [19447f8734fa0d2a] no-reply@lyftmail.com | Your ride with Md Abdulla on January 8
+[2026-03-12T13:10:21Z]     has_attachment: False
+[2026-03-12T13:10:21Z]     => keep (ride receipt)
+[2026-03-12T13:10:21Z]   [19447f6af293d6c1] info@meetup.com | 🗞️ Latest RSVPs for Make a LED Edge Lit Name Plaque (Members Only)
+[2026-03-12T13:10:22Z]     has_attachment: False
+[2026-03-12T13:10:22Z]     => label (meetup sender domain)
+[2026-03-12T13:10:22Z] Wrote 20 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-12 13:10:22Z] === fetch.sh complete ===
+[2026-03-12 13:10:22Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

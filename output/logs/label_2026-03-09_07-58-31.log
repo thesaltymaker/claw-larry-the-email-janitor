@@ -1,0 +1,3 @@
+[2026-03-09 11:58:31Z] === label.sh started ===
+[2026-03-09 11:58:31Z] Auth OK
+[2026-03-09 11:58:31Z] ERROR: approved.json could not be repaired: Expecting ',' delimiter: line 1 column 1291 (char 1290)

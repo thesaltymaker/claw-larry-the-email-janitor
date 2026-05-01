@@ -1,0 +1,3 @@
+[2026-03-12 12:42:09Z] === label.sh started ===
+[2026-03-12 12:42:09Z] Auth OK
+[2026-03-12 12:42:09Z] ERROR: approved.json could not be repaired: Expecting value: line 178 column 3 (char 5649)

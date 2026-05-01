@@ -1,0 +1,5 @@
+[2026-04-12 16:04:00Z] === label.sh started ===
+[2026-04-12 16:04:01Z] Auth OK
+[2026-04-12 16:04:01Z] Sanitize: 
+[2026-04-12 16:04:01Z] DEBUG: validation raw result: 'ERROR: approved.json has no emails array or it is empty'
+[2026-04-12 16:04:01Z] ERROR: approved.json has no emails array or it is empty

@@ -1,0 +1,191 @@
+[2026-04-12 21:32:50Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-12 21:32:50Z] Using last_processed_email: 2022/08/02
+[2026-04-12 21:32:50Z] Cutoff date (normalised): 2022/08/02
+[2026-04-12 21:32:50Z] Searching Gmail: before:2022/08/02 --max 50
+[2026-04-12 21:32:51Z] Parsed 50 new emails to evaluate
+[2026-04-12 21:32:51Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-12T21:32:51Z]   [1825bc915bfe7913] no-reply@twitch.tv | EFFYLives is live: effy is pro wrestling
+[2026-04-12T21:32:51Z]     has_attachment: False
+[2026-04-12T21:32:51Z]     => pending, fetching full body...
+[2026-04-12T21:32:52Z]     => pending (Larry evaluates)
+[2026-04-12T21:32:52Z]   [1825bb3f7f790468] info@meetup.com | 📅 Sunday: Can you make "Sew Awesome! (Textile Arts & Crafts)"?
+[2026-04-12T21:32:52Z]     has_attachment: False
+[2026-04-12T21:32:52Z]     => label (meetup sender domain)
+[2026-04-12T21:32:52Z]   [1825a44608423861] noreply+pauls-hardware@gleam.io | Entry confirmed: Paul's PC Giveaway - Awesome Hardware Extra Life Stre
+[2026-04-12T21:32:52Z]     has_attachment: False
+[2026-04-12T21:32:52Z]     => keep (confirmation keyword in subject)
+[2026-04-12T21:32:52Z]   [1825a439ddf1b074] noreply+pauls-hardware@gleam.io | Entry confirmed: The BeQuiet! Giveaway - Awesome Hardware Extra Life S
+[2026-04-12T21:32:53Z]     has_attachment: False
+[2026-04-12T21:32:53Z]     => keep (confirmation keyword in subject)
+[2026-04-12T21:32:53Z]   [1825a3c9c1206a9d] verify@twitter.com | New login to Twitter from Chrome on Chrome OS
+[2026-04-12T21:32:53Z]     has_attachment: False
+[2026-04-12T21:32:53Z]     => pending, fetching full body...
+[2026-04-12T21:32:53Z]     => pending (Larry evaluates)
+[2026-04-12T21:32:53Z]   [1825a3a39eff9616] no-reply@twitch.tv | Your Twitch Account - Successful Log-in
+[2026-04-12T21:32:54Z]     has_attachment: False
+[2026-04-12T21:32:54Z]     => pending, fetching full body...
+[2026-04-12T21:32:54Z]     => pending (Larry evaluates)
+[2026-04-12T21:32:54Z]   [1825a3723777112a] no-reply@gleam.io | Confirm your email to log in to Corsair 5000D Case (US/Canada) by Bitw
+[2026-04-12T21:32:54Z]     has_attachment: False
+[2026-04-12T21:32:54Z]     => keep (confirmation keyword in subject)
+[2026-04-12T21:32:54Z]   [1825909c83098a76] verify@twitter.com | New login to Twitter from SafariMobileIos on iPhone
+[2026-04-12T21:32:55Z]     has_attachment: False
+[2026-04-12T21:32:55Z]     => pending, fetching full body...
+[2026-04-12T21:32:55Z]     => pending (Larry evaluates)
+[2026-04-12T21:32:55Z]   [18258a9271c33212] info@meetup.com | Last chance: 2 events tomorrow
+[2026-04-12T21:32:56Z]     has_attachment: False
+[2026-04-12T21:32:56Z]     => label (meetup sender domain)
+[2026-04-12T21:32:56Z]   [182572c0580b24d3] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Hatsune Miku: Project DIVA Mega 
+[2026-04-12T21:32:56Z]     has_attachment: False
+[2026-04-12T21:32:56Z]     => pending, fetching full body...
+[2026-04-12T21:32:56Z]     => pending (Larry evaluates)
+[2026-04-12T21:32:56Z]   [18256b1a6d06c70f] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-12T21:32:57Z]     has_attachment: False
+[2026-04-12T21:32:57Z]     => pending, fetching full body...
+[2026-04-12T21:32:57Z]     => pending (Larry evaluates)
+[2026-04-12T21:32:57Z]   [182553502fbea601] no-reply@twitch.tv | WBPL76 is live: WBPL-76 is on the air!
+[2026-04-12T21:32:57Z]     has_attachment: False
+[2026-04-12T21:32:57Z]     => pending, fetching full body...
+[2026-04-12T21:32:58Z]     => pending (Larry evaluates)
+[2026-04-12T21:32:58Z]   [18254b6fd87586c3] info@meetup.com | 📅 Saturday: Can you make "Make THS Better Workday"?
+[2026-04-12T21:32:58Z]     has_attachment: False
+[2026-04-12T21:32:58Z]     => label (meetup sender domain)
+[2026-04-12T21:32:58Z]   [1824d24bfa56f9b9] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Yakuza Kiwami 2!
+[2026-04-12T21:32:58Z]     has_attachment: False
+[2026-04-12T21:32:58Z]     => pending, fetching full body...
+[2026-04-12T21:32:59Z]     => pending (Larry evaluates)
+[2026-04-12T21:32:59Z]   [1824ce522286ea6a] hft@em.harborfreight.com | GIANT Liquidation – Making Room for New Products
+[2026-04-12T21:32:59Z]     has_attachment: False
+[2026-04-12T21:32:59Z]     => pending, fetching full body...
+[2026-04-12T21:33:00Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:00Z]   [1824c8a8aab39ba6] info@meetup.com | 📅 Thursday': A waitlist is available for "Shopbot Safety and Usage (Me
+[2026-04-12T21:33:00Z]     has_attachment: False
+[2026-04-12T21:33:00Z]     => label (meetup sender domain)
+[2026-04-12T21:33:00Z]   [1824753c5fe5d50c] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Wrestling!
+[2026-04-12T21:33:00Z]     has_attachment: False
+[2026-04-12T21:33:00Z]     => pending, fetching full body...
+[2026-04-12T21:33:01Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:01Z]   [182475262f8c603d] no-reply@twitch.tv | lucasgvariety is live: D&D 5E - The Yawning Portal Campaign | Chapter 
+[2026-04-12T21:33:01Z]     has_attachment: False
+[2026-04-12T21:33:01Z]     => pending, fetching full body...
+[2026-04-12T21:33:01Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:01Z]   [18246f48b093a9c8] no-reply@twitch.tv | WBPL76 is live: WBPL-76 is on the air!
+[2026-04-12T21:33:02Z]     has_attachment: False
+[2026-04-12T21:33:02Z]     => pending, fetching full body...
+[2026-04-12T21:33:02Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:02Z]   [1824679980fb7c47] no-reply@twitch.tv | EFFYLives is live: Multiversus EFFY
+[2026-04-12T21:33:02Z]     has_attachment: False
+[2026-04-12T21:33:02Z]     => pending, fetching full body...
+[2026-04-12T21:33:03Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:03Z]   [182463a5e2e166dc] Hyatt@em.hyatt.com | Your Account Summary—Works of Art, on Display All Around the World​
+[2026-04-12T21:33:03Z]     has_attachment: False
+[2026-04-12T21:33:03Z]     => pending, fetching full body...
+[2026-04-12T21:33:03Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:03Z]   [18244bbcd5985c1f] info@yakimavalleyhops.com | New English Varieties 🇬🇧
+[2026-04-12T21:33:04Z]     has_attachment: False
+[2026-04-12T21:33:04Z]     => pending, fetching full body...
+[2026-04-12T21:33:04Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:04Z]   [18244b40589482cc] no-reply@info.prodigygame.com | 3, 2, 1 blast off 🚀
+[2026-04-12T21:33:05Z]     has_attachment: False
+[2026-04-12T21:33:05Z]     => pending, fetching full body...
+[2026-04-12T21:33:05Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:05Z]   [182429e18554ae3a] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Hatsune Miku: Project DIVA Mega 
+[2026-04-12T21:33:05Z]     has_attachment: False
+[2026-04-12T21:33:05Z]     => pending, fetching full body...
+[2026-04-12T21:33:06Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:06Z]   [182421c3cbb1a323] no-reply@twitch.tv | WBPL76 is live: WBPL-76 is on the air!
+[2026-04-12T21:33:06Z]     has_attachment: False
+[2026-04-12T21:33:06Z]     => pending, fetching full body...
+[2026-04-12T21:33:06Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:06Z]   [182406dddcfa940c] info@meetup.com | Tampa Hackerspace Reminder: 2 events coming up soon
+[2026-04-12T21:33:07Z]     has_attachment: False
+[2026-04-12T21:33:07Z]     => label (meetup sender domain)
+[2026-04-12T21:33:07Z]   [1823fd52ff7f5624] no-reply@twitch.tv | EFFYLives is live: Fall Guys Fall EFFY Fall Morning
+[2026-04-12T21:33:07Z]     has_attachment: False
+[2026-04-12T21:33:07Z]     => pending, fetching full body...
+[2026-04-12T21:33:07Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:07Z]   [1823ee76d3f966e7] info@meetup.com | Last chance: 3 events tomorrow
+[2026-04-12T21:33:08Z]     has_attachment: False
+[2026-04-12T21:33:08Z]     => label (meetup sender domain)
+[2026-04-12T21:33:08Z]   [1823d2eaefafa48f] no-reply@twitch.tv | WBPL76 is live: WBPL-76 is on the air!
+[2026-04-12T21:33:08Z]     has_attachment: False
+[2026-04-12T21:33:08Z]     => pending, fetching full body...
+[2026-04-12T21:33:08Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:08Z]   [1823d085b36049f5] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Wrestling!
+[2026-04-12T21:33:09Z]     has_attachment: False
+[2026-04-12T21:33:09Z]     => pending, fetching full body...
+[2026-04-12T21:33:09Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:09Z]   [1823bca0e8609cbd] no-reply@twitch.tv | EFFYLives is live: EFFY STAR WARS LEGOS GAY
+[2026-04-12T21:33:09Z]     has_attachment: False
+[2026-04-12T21:33:09Z]     => pending, fetching full body...
+[2026-04-12T21:33:10Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:10Z]   [1823b5c6af3969d6] Geocaching@communication.geocaching.com | Are you up to the challenge?
+[2026-04-12T21:33:10Z]     has_attachment: False
+[2026-04-12T21:33:10Z]     => pending, fetching full body...
+[2026-04-12T21:33:11Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:11Z]   [18239d37df7c8f59] location-history-noreply@google.com | Reminder: Decide by September 1, 2022 if you’d like to keep your Locat
+[2026-04-12T21:33:11Z]     has_attachment: False
+[2026-04-12T21:33:11Z]     => pending, fetching full body...
+[2026-04-12T21:33:11Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:11Z]   [18237c8186979a9f] no-reply@twitch.tv | EFFYLives is live: EFFY is Monday NOT Raw is Independent Pro Wrestling
+[2026-04-12T21:33:12Z]     has_attachment: False
+[2026-04-12T21:33:12Z]     => pending, fetching full body...
+[2026-04-12T21:33:12Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:12Z]   [182378280cad6262] noreply@youtube.com | New reply to a comment on "The GREAT PYRAMID Power Plant Hypothesis | 
+[2026-04-12T21:33:12Z]     has_attachment: False
+[2026-04-12T21:33:12Z]     => pending, fetching full body...
+[2026-04-12T21:33:13Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:13Z]   [18236f55d4f57326] info@meetup.com | 📅 Saturday': A waitlist is available for "Steel TIG Welding Safety and
+[2026-04-12T21:33:13Z]     has_attachment: False
+[2026-04-12T21:33:13Z]     => label (meetup sender domain)
+[2026-04-12T21:33:13Z]   [182349c0f813b035] info@meetup.com | Last chance: 2 events tomorrow
+[2026-04-12T21:33:13Z]     has_attachment: False
+[2026-04-12T21:33:13Z]     => label (meetup sender domain)
+[2026-04-12T21:33:13Z]   [18232aeaade9724f] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Far Cry 5!
+[2026-04-12T21:33:14Z]     has_attachment: False
+[2026-04-12T21:33:14Z]     => pending, fetching full body...
+[2026-04-12T21:33:14Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:14Z]   [18232aaa1294ec5c] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-12T21:33:14Z]     has_attachment: False
+[2026-04-12T21:33:14Z]     => pending, fetching full body...
+[2026-04-12T21:33:15Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:15Z]   [1822e66e7faccaeb] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Wrestling!
+[2026-04-12T21:33:15Z]     has_attachment: False
+[2026-04-12T21:33:15Z]     => pending, fetching full body...
+[2026-04-12T21:33:15Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:15Z]   [1822d8432de78390] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-12T21:33:16Z]     has_attachment: False
+[2026-04-12T21:33:16Z]     => pending, fetching full body...
+[2026-04-12T21:33:16Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:16Z]   [1822d716eb7d3f0f] messages@meetup.com | New messages from marija kokich
+[2026-04-12T21:33:17Z]     has_attachment: False
+[2026-04-12T21:33:17Z]     => label (meetup sender domain)
+[2026-04-12T21:33:17Z]   [1822d4a9afbaad79] noreply+jay@gleam.io | Entry confirmed: JayzTwoCents - Dream Setup Giveaway!!! - 7 Entries co
+[2026-04-12T21:33:17Z]     has_attachment: False
+[2026-04-12T21:33:17Z]     => keep (confirmation keyword in subject)
+[2026-04-12T21:33:17Z]   [1822a50352e3a1d5] info@meetup.com | Last chance: 3 events tomorrow
+[2026-04-12T21:33:17Z]     has_attachment: False
+[2026-04-12T21:33:17Z]     => label (meetup sender domain)
+[2026-04-12T21:33:17Z]   [18229aab03c7d54b] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Wrestling!
+[2026-04-12T21:33:18Z]     has_attachment: False
+[2026-04-12T21:33:18Z]     => pending, fetching full body...
+[2026-04-12T21:33:18Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:18Z]   [18228e12db7def1f] hft@em.harborfreight.com | Your Coupon for a FREE BUCKET Inside
+[2026-04-12T21:33:18Z]     has_attachment: False
+[2026-04-12T21:33:18Z]     => pending, fetching full body...
+[2026-04-12T21:33:19Z]     => pending (Larry evaluates)
+[2026-04-12T21:33:19Z]   [18227ece71885084] info@meetup.com | 📅 Just scheduled: Woodshop Safety (Members Only)
+[2026-04-12T21:33:19Z]     has_attachment: False
+[2026-04-12T21:33:19Z]     => label (meetup sender domain)
+[2026-04-12T21:33:19Z]   [18226aee8a7f0543] info@meetup.com | Tampa Hackerspace Reminder: 3 events coming up soon
+[2026-04-12T21:33:19Z]     has_attachment: False
+[2026-04-12T21:33:19Z]     => label (meetup sender domain)
+[2026-04-12T21:33:19Z]   [182267e5bc6d15bc] messages@meetup.com | New messages from marija kokich
+[2026-04-12T21:33:20Z]     has_attachment: False
+[2026-04-12T21:33:20Z]     => label (meetup sender domain)
+[2026-04-12T21:33:20Z]   [1822630c6c56031a] messages@meetup.com | New messages from marija kokich
+[2026-04-12T21:33:20Z]     has_attachment: False
+[2026-04-12T21:33:20Z]     => label (meetup sender domain)
+[2026-04-12T21:33:20Z] Wrote 50 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-12 21:33:20Z] === fetch.sh complete ===
+[2026-04-12 21:33:20Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

@@ -1,0 +1,99 @@
+[2026-03-09 22:46:16Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-09 22:46:16Z] Using last_processed_date: 2024/12/02
+[2026-03-09 22:46:16Z] Cutoff date (normalised): 2024/12/02
+[2026-03-09 22:46:16Z] Searching Gmail: before:2024/12/02 --max 25
+[2026-03-09 22:46:17Z] Parsed 25 new emails to evaluate
+[2026-03-09 22:46:17Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-09T22:46:17Z]   [1937adcd24a82e5c] competitivecyclist@b.competitivecyclist.com | ❗Last call: up to 50% off Black Friday deals❗
+[2026-03-09T22:46:18Z]     has_attachment: False
+[2026-03-09T22:46:18Z]     => label (promotional subject)
+[2026-03-09T22:46:18Z]   [1937a68c16f3f8e4] microcenter@email.microcenter.com | Black Friday's Here! Don't Miss This - Lenovo Legion RTX 4070 Laptop $
+[2026-03-09T22:46:18Z]     has_attachment: False
+[2026-03-09T22:46:18Z]     => pending, fetching full body...
+[2026-03-09T22:46:18Z]     => pending (Larry evaluates)
+[2026-03-09T22:46:18Z]   [19379b998abbf160] info@mail.levi.com | 40% off our most unique denim
+[2026-03-09T22:46:19Z]     has_attachment: False
+[2026-03-09T22:46:19Z]     => label (promotional subject)
+[2026-03-09T22:46:19Z]   [19379649d5c63557] competitivecyclist@b.competitivecyclist.com | Deeper price drops on Castelli: up to 50% off
+[2026-03-09T22:46:19Z]     has_attachment: False
+[2026-03-09T22:46:19Z]     => label (promotional subject)
+[2026-03-09T22:46:19Z]   [19378d98cd1dd77a] info@yakimavalleyhops.com | Shop Black Friday Sales
+[2026-03-09T22:46:20Z]     has_attachment: False
+[2026-03-09T22:46:20Z]     => pending, fetching full body...
+[2026-03-09T22:46:20Z]     => pending (Larry evaluates)
+[2026-03-09T22:46:20Z]   [19378a8395015028] festool-us@communication.festool.com | Joshua, Don't Miss Out: Black Friday Products Available Now!
+[2026-03-09T22:46:20Z]     has_attachment: False
+[2026-03-09T22:46:20Z]     => pending, fetching full body...
+[2026-03-09T22:46:21Z]     => pending (Larry evaluates)
+[2026-03-09T22:46:21Z]   [19378447281c3780] competitivecyclist@b.competitivecyclist.com | BLACK FRIDAY: up to 50% off
+[2026-03-09T22:46:21Z]     has_attachment: False
+[2026-03-09T22:46:21Z]     => label (promotional subject)
+[2026-03-09T22:46:21Z]   [19378446ce969f65] microcenter@email.microcenter.com | Black Friday's Here! Doors Open 8AM - Samsung 990 PRO 2TB SSD $169
+[2026-03-09T22:46:21Z]     has_attachment: False
+[2026-03-09T22:46:21Z]     => pending, fetching full body...
+[2026-03-09T22:46:22Z]     => pending (Larry evaluates)
+[2026-03-09T22:46:22Z]   [19377891cc42ce30] info@mail.levi.com | ALL the deals we’re running this season
+[2026-03-09T22:46:22Z]     has_attachment: False
+[2026-03-09T22:46:22Z]     => pending, fetching full body...
+[2026-03-09T22:46:23Z]     => pending (Larry evaluates)
+[2026-03-09T22:46:23Z]   [193754df4bcec00c] competitivecyclist@b.competitivecyclist.com | Extra 10% off ends SOON
+[2026-03-09T22:46:23Z]     has_attachment: False
+[2026-03-09T22:46:23Z]     => label (promotional subject)
+[2026-03-09T22:46:23Z]   [1937538077c82176] info@brusso.com | Black Friday is here!
+[2026-03-09T22:46:23Z]     has_attachment: False
+[2026-03-09T22:46:23Z]     => pending, fetching full body...
+[2026-03-09T22:46:24Z]     => pending (Larry evaluates)
+[2026-03-09T22:46:24Z]   [19374ce8789fc1e2] neopro@neoprocycling.com | 🔥40% OFF BIBS NOW $36, CARGOS NOW $45🚲
+[2026-03-09T22:46:24Z]     has_attachment: False
+[2026-03-09T22:46:24Z]     => label (promotional subject)
+[2026-03-09T22:46:24Z]   [19374ce608b69891] info@mail.levi.com | Styles from $12.25? Say less.
+[2026-03-09T22:46:24Z]     has_attachment: False
+[2026-03-09T22:46:24Z]     => pending, fetching full body...
+[2026-03-09T22:46:25Z]     => pending (Larry evaluates)
+[2026-03-09T22:46:25Z]   [19373844412dbc8a] info@mail.levi.com | Full of thanks. Stuffed with savings.
+[2026-03-09T22:46:25Z]     has_attachment: False
+[2026-03-09T22:46:25Z]     => pending, fetching full body...
+[2026-03-09T22:46:25Z]     => pending (Larry evaluates)
+[2026-03-09T22:46:25Z]   [19372f17d631f74c] competitivecyclist@b.competitivecyclist.com | Happy Thanksgiving! Here’s an extra 10% off just for you
+[2026-03-09T22:46:26Z]     has_attachment: False
+[2026-03-09T22:46:26Z]     => label (promotional subject)
+[2026-03-09T22:46:26Z]   [19370e12d3ef565a] info@mail.levi.com | Beat the cold?
+[2026-03-09T22:46:26Z]     has_attachment: False
+[2026-03-09T22:46:26Z]     => pending, fetching full body...
+[2026-03-09T22:46:27Z]     => pending (Larry evaluates)
+[2026-03-09T22:46:27Z]   [193701a116006426] competitivecyclist@b.competitivecyclist.com | Early Black Friday deals on Lake & Sweet Protection
+[2026-03-09T22:46:27Z]     has_attachment: False
+[2026-03-09T22:46:27Z]     => pending, fetching full body...
+[2026-03-09T22:46:27Z]     => pending (Larry evaluates)
+[2026-03-09T22:46:27Z]   [1936f7241957e3f0] info@mail.levi.com | Here’s how to save even more…
+[2026-03-09T22:46:28Z]     has_attachment: False
+[2026-03-09T22:46:28Z]     => pending, fetching full body...
+[2026-03-09T22:46:28Z]     => pending (Larry evaluates)
+[2026-03-09T22:46:28Z]   [1936ea1c7005401c] info@email.meetup.com | Tampa Hackerspace Reminder: 2 events coming up soon
+[2026-03-09T22:46:28Z]     has_attachment: False
+[2026-03-09T22:46:28Z]     => label (meetup sender)
+[2026-03-09T22:46:28Z]   [1936ea1b76c4bf39] info@email.meetup.com | 📅 Tuesday': A waitlist is available for "Woodshop Tool Sign Off-Jointe
+[2026-03-09T22:46:29Z]     has_attachment: False
+[2026-03-09T22:46:29Z]     => label (meetup sender)
+[2026-03-09T22:46:29Z]   [1936e1f32d323d06] info@mail.levi.com | New washes for your favorite fits
+[2026-03-09T22:46:29Z]     has_attachment: False
+[2026-03-09T22:46:29Z]     => pending, fetching full body...
+[2026-03-09T22:46:30Z]     => pending (Larry evaluates)
+[2026-03-09T22:46:30Z]   [1936dbbfd3d02991] competitivecyclist@b.competitivecyclist.com | Offseason planning? Take up to 50% off helmets & more
+[2026-03-09T22:46:30Z]     has_attachment: False
+[2026-03-09T22:46:30Z]     => label (promotional subject)
+[2026-03-09T22:46:30Z]   [1936c95106dd978f] sales@kaliprotectives.com | Black Friday Head Start - Sitewide Savings
+[2026-03-09T22:46:30Z]     has_attachment: False
+[2026-03-09T22:46:30Z]     => pending, fetching full body...
+[2026-03-09T22:46:31Z]     => pending (Larry evaluates)
+[2026-03-09T22:46:31Z]   [1936c34be67592b6] sales@myotcstore.com | Unlock Massive Savings This Black Friday!
+[2026-03-09T22:46:31Z]     has_attachment: False
+[2026-03-09T22:46:31Z]     => pending, fetching full body...
+[2026-03-09T22:46:31Z]     => pending (Larry evaluates)
+[2026-03-09T22:46:31Z]   [1936aef710b30095] info@mail.levi.com | The customer is always right
+[2026-03-09T22:46:32Z]     has_attachment: False
+[2026-03-09T22:46:32Z]     => pending, fetching full body...
+[2026-03-09T22:46:32Z]     => pending (Larry evaluates)
+[2026-03-09T22:46:32Z] Wrote 25 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-09 22:46:32Z] === fetch.sh complete ===
+[2026-03-09 22:46:32Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

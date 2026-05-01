@@ -1,0 +1,19 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+19499d8eef9beab6,info@mail.levi.com,Leg room for days for your everyday,2025-01-24,review-for-delete,rule,promotional subject,ok
+19499d72808c03eb,info@mail.levi.com,Go big or go bigger,2025-01-24,review-for-delete,rule,promotional subject,ok
+1947caf215f8cafb,competitivecyclist@b.competitivecyclist.com,The little things that keep the heat,2025-01-18,review-for-delete,rule,promotional subject,ok
+1946f3ded08f0bad,competitivecyclist@b.competitivecyclist.com,Win a free Wahoo Trainer!,2025-01-16,review-for-delete,rule,promotional subject,ok
+1945fc71cf14f1d4,competitivecyclist@b.competitivecyclist.com,Ends today: up to 40% off Rapha,2025-01-13,review-for-delete,rule,promotional subject,ok
+194503f881e5663c,Bill from your recent stay at Hyatt Regency Reston,2025-01-10,rule,review-for-delete,empty sender; potential spam,,ok
+19447f6af293d6c1,info@meetup.com,Latest RSVPs for Make a LED Edge Lit Name Plaque (Members Only),2025-01-08,review-for-delete,rule,meetup sender domain,ok
+194a4bd6b2e89a0c,no-reply@lyftmail.com,Your ride with Kariosky on January 26,2025-01-30,keep,rule,ride receipt,n/a
+194a1a887c91aade,no-reply@t1.hpe-esp.hyatt.com,Online Check-In is Now Available for Your Stay at Hyatt Regency Reston,2025-01-26,keep,rule,confirmation/booking number found in body,n/a
+1948b2fa919e760c,thesaltymaker@gmail.com,Jetson DiceCam,2025-01-21,keep,rule,personal category label,n/a
+1947be10fbc4db7f,thesaltymaker@gmail.com,Dice JetCam running on the Jetson Nano 4gb,2025-01-18,keep,rule,personal category label,n/a
+194579a9735a2cca,no-reply@accounts.google.com,Your Google Account was recovered successfully,2025-01-11,keep,rule,google security sender,n/a
+194579a9677ba60f,no-reply@accounts.google.com,Security alert,2025-01-11,keep,rule,google security sender,n/a
+1945783bc76d52a3,Hyatt@express.medallia.com,Your recent stay at Hyatt Regency Reston - a brief survey,2025-01-11,keep,rule,confirmation/booking number found in body,n/a
+19451ce56bd91962,no-reply@lyftmail.com,Your ride with Md Abdulla on January 8,2025-01-10,keep,rule,ride receipt,n/a
+19451a70a0f91030,no-reply@lyftmail.com,Your ride with Yu Fei Li on January 10,2025-01-10,keep,rule,ride receipt,n/a
+1944f285712ef3fe,no-reply@t1.hpe-esp.hyatt.com,Thank You for Staying - Online Checkout is Now Available,2025-01-10,keep,rule,confirmation/booking number found in body,n/a
+19447f8734fa0d2a,no-reply@lyftmail.com,Your ride with Md Abdulla on January 8,2025-01-08,keep,rule,ride receipt,n/a

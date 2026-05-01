@@ -1,0 +1,5 @@
+[2026-03-10 17:52:32Z] === label.sh started ===
+[2026-03-10 17:52:33Z] Auth OK
+[2026-03-10 17:52:33Z] Sanitize: SANITIZED: corrected summary: '{'total_emails': 13, 'actioned_emails': 13, 'kept_emails': 0, 'labeled_for_deletion_emails': 13, 'reasoning': "All emails in the pending list were promotional or contained sales information (e.g., 'Last Chance to Take Advantage', '30% OFF SITEWIDE', 'White jeans, styled for summer', 'Nelko P21 Portable Bluetooth Label Printer $19', 'Explore Edward's epic ride', 'HANDLE WITH CARE: Precision Steering', 'From parking lot to podium', 'Inland Desktop USB Speakers $10', 'Elevate your everyday uniform', 'Join the Adventure with Our New Treasure Track', 'New! Community Heatmap', 'PEDAL POWER: FIND YOUR FLOW', 'Lightweight. Durable. Proven at 10,000 Feet'). These met the criteria for labeling as spam."}' -> '13 emails evaluated. 0 labeled, 0 kept.'
+[2026-03-10 17:52:33Z] DEBUG: validation raw result: 'ERROR: approved.json does not have "approved": true — Larry has not signed off'
+[2026-03-10 17:52:33Z] ERROR: approved.json does not have "approved": true — Larry has not signed off

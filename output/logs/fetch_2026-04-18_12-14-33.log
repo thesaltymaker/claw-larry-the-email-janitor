@@ -1,0 +1,207 @@
+[2026-04-18 16:14:33Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-18 16:14:33Z] Using last_processed_email: 2021/09/26
+[2026-04-18 16:14:33Z] Cutoff date (normalised): 2021/09/26
+[2026-04-18 16:14:33Z] Searching Gmail: before:2021/09/26 --max 50
+[2026-04-18 16:14:34Z] Parsed 50 new emails to evaluate
+[2026-04-18 16:14:34Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-18T16:14:34Z]   [17c1a9c2fcd1f955] no-reply@twitch.tv | hammy_of_fpf is live: Ghosty Times!
+[2026-04-18T16:14:34Z]     has_attachment: False
+[2026-04-18T16:14:34Z]     => pending, fetching full body...
+[2026-04-18T16:14:35Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:35Z]   [17c1a7c580e8224a] editorialstaff@flipboard.com | Best animal photos of the week
+[2026-04-18T16:14:35Z]     has_attachment: False
+[2026-04-18T16:14:35Z]     => pending, fetching full body...
+[2026-04-18T16:14:35Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:35Z]   [17c18f86a1f24b69] no-reply@twitch.tv | hammy_of_fpf is live: PC Build | i7-10K |  Come Chill !
+[2026-04-18T16:14:36Z]     has_attachment: False
+[2026-04-18T16:14:36Z]     => pending, fetching full body...
+[2026-04-18T16:14:36Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:36Z]   [17c1898c8a05ed8e] no-reply@twitch.tv | SUBtember is almost over!
+[2026-04-18T16:14:37Z]     has_attachment: False
+[2026-04-18T16:14:37Z]     => pending, fetching full body...
+[2026-04-18T16:14:37Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:37Z]   [17c151d88ccf28a5] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-18T16:14:37Z]     has_attachment: False
+[2026-04-18T16:14:37Z]     => pending, fetching full body...
+[2026-04-18T16:14:38Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:38Z]   [17c151cf9cc10d4e] no-reply@twitch.tv | lucasgvariety is live: D&D 5E "The Sunless Citadel" of the Yawning Por
+[2026-04-18T16:14:38Z]     has_attachment: False
+[2026-04-18T16:14:38Z]     => pending, fetching full body...
+[2026-04-18T16:14:38Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:38Z]   [17c148f1a58d4d91] no-reply@twitch.tv | Thursday Night Football Kicks off Oct 7 at 8pm ET with Rams v Seahawks
+[2026-04-18T16:14:39Z]     has_attachment: False
+[2026-04-18T16:14:39Z]     => pending, fetching full body...
+[2026-04-18T16:14:39Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:39Z]   [17c101e9a6628aa5] no-reply@twitch.tv | hammy_of_fpf is live: Birthday Phasmo Stream w/Heartrate
+[2026-04-18T16:14:40Z]     has_attachment: False
+[2026-04-18T16:14:40Z]     => pending, fetching full body...
+[2026-04-18T16:14:40Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:40Z]   [17c100f65d57181d] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-18T16:14:40Z]     has_attachment: False
+[2026-04-18T16:14:40Z]     => pending, fetching full body...
+[2026-04-18T16:14:41Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:41Z]   [17c0f57133b6d9c8] mail@update.strava.com | Run to discover a place, yourself and a community
+[2026-04-18T16:14:41Z]     has_attachment: False
+[2026-04-18T16:14:41Z]     => pending, fetching full body...
+[2026-04-18T16:14:41Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:41Z]   [17c0db85c702e14b] voice-noreply@google.com | New voicemail from (314) 880-7703
+[2026-04-18T16:14:42Z]     has_attachment: False
+[2026-04-18T16:14:42Z]     => pending, fetching full body...
+[2026-04-18T16:14:42Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:42Z]   [17c0b1260e3b428c] no-reply@twitch.tv | hammy_of_fpf is live: Tech Tuesday/New Streaming Setup
+[2026-04-18T16:14:43Z]     has_attachment: False
+[2026-04-18T16:14:43Z]     => pending, fetching full body...
+[2026-04-18T16:14:43Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:43Z]   [17c0af7370d6ca58] no-reply@twitch.tv | Your Twitch Account - Successful Log-in
+[2026-04-18T16:14:43Z]     has_attachment: False
+[2026-04-18T16:14:43Z]     => pending, fetching full body...
+[2026-04-18T16:14:44Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:44Z]   [17c0af6f9eeff52d] account@twitch.tv | Your Twitch Login Verification Code
+[2026-04-18T16:14:44Z]     has_attachment: False
+[2026-04-18T16:14:44Z]     => pending, fetching full body...
+[2026-04-18T16:14:44Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:44Z]   [17c0ad4ae8769faa] no-reply@twitch.tv | lucasgvariety is live: ALIEN RPG: DESTROYER OF WORLDS | cinematic ACT 
+[2026-04-18T16:14:45Z]     has_attachment: False
+[2026-04-18T16:14:45Z]     => pending, fetching full body...
+[2026-04-18T16:14:45Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:45Z]   [17c0acb78856d7d1] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-18T16:14:46Z]     has_attachment: False
+[2026-04-18T16:14:46Z]     => pending, fetching full body...
+[2026-04-18T16:14:46Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:46Z]   [17c092c1b8f634b0] hyatt@em.hyatt.com | Don’t Miss This World of Hyatt Credit Card Limited Time Offer
+[2026-04-18T16:14:46Z]     has_attachment: False
+[2026-04-18T16:14:46Z]     => pending, fetching full body...
+[2026-04-18T16:14:47Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:47Z]   [17c0081470c8d763] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-18T16:14:47Z]     has_attachment: False
+[2026-04-18T16:14:47Z]     => pending, fetching full body...
+[2026-04-18T16:14:48Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:48Z]   [17c0017df1061ea6] thesaltymaker@gmail.com | Master closet
+[2026-04-18T16:14:48Z]     has_attachment: False
+[2026-04-18T16:14:48Z]     => keep (personal category label)
+[2026-04-18T16:14:48Z]   [17bfba595e877e36] no-reply@twitch.tv | hammy_of_fpf is live: New Streaming Setup ! Come Chat !
+[2026-04-18T16:14:48Z]     has_attachment: False
+[2026-04-18T16:14:48Z]     => pending, fetching full body...
+[2026-04-18T16:14:49Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:49Z]   [17bfb610119ab9dc] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-18T16:14:49Z]     has_attachment: False
+[2026-04-18T16:14:49Z]     => pending, fetching full body...
+[2026-04-18T16:14:50Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:50Z]   [17bfb07338a14b31] editorialstaff@flipboard.com | Train journeys: America's rail renaissance
+[2026-04-18T16:14:50Z]     has_attachment: False
+[2026-04-18T16:14:50Z]     => pending, fetching full body...
+[2026-04-18T16:14:50Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:50Z]   [17bfaf91007b977d] thesaltymaker@gmail.com | Marital left side bit holder
+[2026-04-18T16:14:51Z]     has_attachment: False
+[2026-04-18T16:14:51Z]     => keep (personal category label)
+[2026-04-18T16:14:51Z]   [17bf6621331f736e] no-reply@twitch.tv | hammy_of_fpf is live: Come watch me die ! with Co-Streamers! ( Shibby,
+[2026-04-18T16:14:51Z]     has_attachment: False
+[2026-04-18T16:14:51Z]     => pending, fetching full body...
+[2026-04-18T16:14:51Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:51Z]   [17bf63c9f3c9630c] mail@update.strava.com | Hone your mental skills like a pro
+[2026-04-18T16:14:52Z]     has_attachment: False
+[2026-04-18T16:14:52Z]     => pending, fetching full body...
+[2026-04-18T16:14:52Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:52Z]   [17bf6175f27310f0] hft@em.harborfreight.com | Your HUGE SAVINGS Coupons are Here
+[2026-04-18T16:14:52Z]     has_attachment: False
+[2026-04-18T16:14:52Z]     => pending, fetching full body...
+[2026-04-18T16:14:53Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:53Z]   [17bf1169fbde7955] no-reply@twitch.tv | lucasgvariety is live: BAND OF BLADES: THE IMMORTALS | Episode #8 "The
+[2026-04-18T16:14:53Z]     has_attachment: False
+[2026-04-18T16:14:53Z]     => pending, fetching full body...
+[2026-04-18T16:14:54Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:54Z]   [17bec05800469370] no-reply@twitch.tv | hammy_of_fpf is live: Time to use our Minds! ( Dungeons and Dragons wi
+[2026-04-18T16:14:54Z]     has_attachment: False
+[2026-04-18T16:14:54Z]     => pending, fetching full body...
+[2026-04-18T16:14:54Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:54Z]   [17beb55b9d8c51c8] mail@update.strava.com | Why do you show up even when it’s hard?
+[2026-04-18T16:14:55Z]     has_attachment: False
+[2026-04-18T16:14:55Z]     => pending, fetching full body...
+[2026-04-18T16:14:55Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:55Z]   [17be6eccdad66fd9] no-reply@twitch.tv | hammy_of_fpf is live: Time to Fry some Circuits!
+[2026-04-18T16:14:56Z]     has_attachment: False
+[2026-04-18T16:14:56Z]     => pending, fetching full body...
+[2026-04-18T16:14:56Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:56Z]   [17be6c569627c892] no-reply@twitch.tv | lucasgvariety is live: ROBOTECH: THE MACROSS SAGA | S3 E5!
+[2026-04-18T16:14:56Z]     has_attachment: False
+[2026-04-18T16:14:56Z]     => pending, fetching full body...
+[2026-04-18T16:14:57Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:57Z]   [17be501db99e0ad3] blog@prodigygame.com | The Top 7 Reasons Why Some Kids Find Math Hard 🔢
+[2026-04-18T16:14:57Z]     has_attachment: False
+[2026-04-18T16:14:57Z]     => pending, fetching full body...
+[2026-04-18T16:14:57Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:57Z]   [17be0d0dfeb9ecd9] Hyatt@em.hyatt.com | Take a Road Trip and Explore Hyatt Hotels and Resorts in the Southeast
+[2026-04-18T16:14:58Z]     has_attachment: False
+[2026-04-18T16:14:58Z]     => pending, fetching full body...
+[2026-04-18T16:14:58Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:58Z]   [17bdb67e75d1939a] no-reply@twitch.tv | lucasgvariety is live: CHASING ADVENTURE: The Song of the Bone Kings |
+[2026-04-18T16:14:59Z]     has_attachment: False
+[2026-04-18T16:14:59Z]     => pending, fetching full body...
+[2026-04-18T16:14:59Z]     => pending (Larry evaluates)
+[2026-04-18T16:14:59Z]   [17bd79086e2ce5f8] no-reply@twitch.tv | host00312 is now following you on Twitch
+[2026-04-18T16:14:59Z]     has_attachment: False
+[2026-04-18T16:14:59Z]     => pending, fetching full body...
+[2026-04-18T16:15:00Z]     => WARNING: empty body response, leaving as pending
+[2026-04-18T16:15:00Z]   [17bd6ac3653bc48f] mail@update.strava.com | See how Strava employees are using Stat Maps
+[2026-04-18T16:15:00Z]     has_attachment: False
+[2026-04-18T16:15:00Z]     => pending, fetching full body...
+[2026-04-18T16:15:00Z]     => pending (Larry evaluates)
+[2026-04-18T16:15:00Z]   [17bd2a01b3441d98] no-reply@twitch.tv | hammy_of_fpf is live: Let's Talk Free Play Florida and watch me get ga
+[2026-04-18T16:15:01Z]     has_attachment: False
+[2026-04-18T16:15:01Z]     => pending, fetching full body...
+[2026-04-18T16:15:06Z]     => pending (Larry evaluates)
+[2026-04-18T16:15:06Z]   [17bcd1c6f9161df7] no-reply@twitch.tv | hammy_of_fpf is live: Hi
+[2026-04-18T16:15:07Z]     has_attachment: False
+[2026-04-18T16:15:07Z]     => pending, fetching full body...
+[2026-04-18T16:15:07Z]     => pending (Larry evaluates)
+[2026-04-18T16:15:07Z]   [17bc6d6c1c0f0159] hyatt@em.hyatt.com | Exclusive Member Opportunity with Lindblad Expeditions
+[2026-04-18T16:15:08Z]     has_attachment: False
+[2026-04-18T16:15:08Z]     => pending, fetching full body...
+[2026-04-18T16:15:08Z]     => pending (Larry evaluates)
+[2026-04-18T16:15:08Z]   [17bc62b30316ac48] mail@update.strava.com | You’ve got it in you
+[2026-04-18T16:15:08Z]     has_attachment: False
+[2026-04-18T16:15:08Z]     => pending, fetching full body...
+[2026-04-18T16:15:09Z]     => pending (Larry evaluates)
+[2026-04-18T16:15:09Z]   [17bc2e8fabdd2598] no-reply@twitch.tv | hammy_of_fpf is live: Watch me Fail at Golfing
+[2026-04-18T16:15:09Z]     has_attachment: False
+[2026-04-18T16:15:09Z]     => pending, fetching full body...
+[2026-04-18T16:15:10Z]     => pending (Larry evaluates)
+[2026-04-18T16:15:10Z]   [17bc256235810b4a] noreply@prodigygame.com | Which side are you on?
+[2026-04-18T16:15:10Z]     has_attachment: False
+[2026-04-18T16:15:10Z]     => pending, fetching full body...
+[2026-04-18T16:15:10Z]     => pending (Larry evaluates)
+[2026-04-18T16:15:10Z]   [17bc10a681b60716] mail@update.strava.com | Your monthly stats recap has arrived
+[2026-04-18T16:15:11Z]     has_attachment: False
+[2026-04-18T16:15:11Z]     => pending, fetching full body...
+[2026-04-18T16:15:11Z]     => pending (Larry evaluates)
+[2026-04-18T16:15:11Z]   [17bc1011ae007718] mailer@prodigygame.com | Check out Marie Mann's math work!
+[2026-04-18T16:15:11Z]     has_attachment: False
+[2026-04-18T16:15:11Z]     => pending, fetching full body...
+[2026-04-18T16:15:12Z]     => pending (Larry evaluates)
+[2026-04-18T16:15:12Z]   [17bbdc0e853b260c] no-reply@twitch.tv | hammy_of_fpf is live: Arcade Board Repair !
+[2026-04-18T16:15:12Z]     has_attachment: False
+[2026-04-18T16:15:12Z]     => pending, fetching full body...
+[2026-04-18T16:15:13Z]     => pending (Larry evaluates)
+[2026-04-18T16:15:13Z]   [17bb423e0bf7a6c6] no-reply@twitch.tv | hammy_of_fpf is live: Secret Remote Stream!
+[2026-04-18T16:15:13Z]     has_attachment: False
+[2026-04-18T16:15:13Z]     => pending, fetching full body...
+[2026-04-18T16:15:13Z]     => pending (Larry evaluates)
+[2026-04-18T16:15:13Z]   [17bb07bf9bf1a176] noreply@marketing.lyftmail.com | Defending drivers and women's access to healthcare
+[2026-04-18T16:15:14Z]     has_attachment: False
+[2026-04-18T16:15:14Z]     => pending, fetching full body...
+[2026-04-18T16:15:14Z]     => pending (Larry evaluates)
+[2026-04-18T16:15:14Z]   [17baf2286fd007f9] hft@em.harborfreight.com | HUGE LABOR DAY SALE
+[2026-04-18T16:15:15Z]     has_attachment: False
+[2026-04-18T16:15:15Z]     => pending, fetching full body...
+[2026-04-18T16:15:15Z]     => pending (Larry evaluates)
+[2026-04-18T16:15:15Z]   [17bae7046860b066] no-reply@twitch.tv | hammy_of_fpf is live: First Cooking Stream ! Tacos!
+[2026-04-18T16:15:15Z]     has_attachment: False
+[2026-04-18T16:15:15Z]     => pending, fetching full body...
+[2026-04-18T16:15:16Z]     => pending (Larry evaluates)
+[2026-04-18T16:15:16Z]   [17bac9dcd61d67e6] mail@update.strava.com | Take advantage of Strava’s new privacy tools
+[2026-04-18T16:15:16Z]     has_attachment: False
+[2026-04-18T16:15:16Z]     => pending, fetching full body...
+[2026-04-18T16:15:16Z]     => pending (Larry evaluates)
+[2026-04-18T16:15:16Z] Wrote 50 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-18 16:15:16Z] === fetch.sh complete ===
+[2026-04-18 16:15:16Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

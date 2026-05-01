@@ -1,0 +1,96 @@
+[2026-03-10 11:12:28Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-10 11:12:28Z] Using last_processed_date: 2024/05/02
+[2026-03-10 11:12:28Z] Cutoff date (normalised): 2024/05/02
+[2026-03-10 11:12:28Z] Searching Gmail: before:2024/05/02 --max 25
+[2026-03-10 11:12:30Z] Parsed 25 new emails to evaluate
+[2026-03-10 11:12:30Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-10T11:12:30Z]   [18f34eabf2ae0c24] info@email.meetup.com | 
+[2026-03-10T11:12:30Z]     has_attachment: False
+[2026-03-10T11:12:30Z]     => label (meetup sender)
+[2026-03-10T11:12:30Z]   [18f306e5511a88b0] info@mail.levi.com | Happening now: Up to 75% off
+[2026-03-10T11:12:31Z]     has_attachment: False
+[2026-03-10T11:12:31Z]     => label (promotional subject)
+[2026-03-10T11:12:31Z]   [18f30615175a05ff] info@announcements.soundcloud.com | Weekly Download: Dream Pop’s Ethereal Evolution, Plus New Music From P
+[2026-03-10T11:12:31Z]     has_attachment: False
+[2026-03-10T11:12:31Z]     => label (soundcloud sender)
+[2026-03-10T11:12:31Z]   [18f2fca9d419ee52] newsletter@news.geocaching.com | Ready for a new souvenir?
+[2026-03-10T11:12:31Z]     has_attachment: False
+[2026-03-10T11:12:31Z]     => pending, fetching full body...
+[2026-03-10T11:12:32Z]     => pending (Larry evaluates)
+[2026-03-10T11:12:32Z]   [18f2fab819570deb] reply@mapmyfitness.underarmour.com | Reset Password
+[2026-03-10T11:12:32Z]     has_attachment: False
+[2026-03-10T11:12:32Z]     => keep (personal category label)
+[2026-03-10T11:12:32Z]   [18f2f1b68ecc37f6] microcenter@microcenterinsider.com | Laptop Gaming Deals! HP Omen 14th Gen 4070 Laptop - only $1299.99
+[2026-03-10T11:12:32Z]     has_attachment: False
+[2026-03-10T11:12:32Z]     => pending, fetching full body...
+[2026-03-10T11:12:33Z]     => pending (Larry evaluates)
+[2026-03-10T11:12:33Z]   [18f2c840e7cbd8a6] thesaltymaker@gmail.com | Fixed Milwaukee sander
+[2026-03-10T11:12:33Z]     has_attachment: False
+[2026-03-10T11:12:33Z]     => keep (personal category label)
+[2026-03-10T11:12:33Z]   [18f2c56a296d5e4a] info@email.meetup.com | 📅 Just scheduled: Tampa Hackerspace Board Game Night and Potluck
+[2026-03-10T11:12:34Z]     has_attachment: False
+[2026-03-10T11:12:34Z]     => label (meetup sender)
+[2026-03-10T11:12:34Z]   [18f2c4344215963b] info@email.meetup.com | 📅 Sunday': A waitlist is available for "Steel MIG Welding Safety and B
+[2026-03-10T11:12:34Z]     has_attachment: False
+[2026-03-10T11:12:34Z]     => label (meetup sender)
+[2026-03-10T11:12:34Z]   [18f2beeb46d4d2f4] peloton@mail.op.onepeloton.com | Spring deals you can’t miss
+[2026-03-10T11:12:34Z]     has_attachment: False
+[2026-03-10T11:12:34Z]     => pending, fetching full body...
+[2026-03-10T11:12:35Z]     => pending (Larry evaluates)
+[2026-03-10T11:12:35Z]   [18f2a5b43c2d3103] Hyatt@em.hyatt.com | Reach for Every Horizon with a World of Hyatt Credit Card
+[2026-03-10T11:12:35Z]     has_attachment: False
+[2026-03-10T11:12:35Z]     => pending, fetching full body...
+[2026-03-10T11:12:35Z]     => pending (Larry evaluates)
+[2026-03-10T11:12:35Z]   [18f21d4c56768ceb] no-reply@marketing.lyftmail.com | Lyft gift cards: $10 on us 🎓
+[2026-03-10T11:12:36Z]     has_attachment: False
+[2026-03-10T11:12:36Z]     => pending, fetching full body...
+[2026-03-10T11:12:36Z]     => pending (Larry evaluates)
+[2026-03-10T11:12:36Z]   [18f216c0fc8ea9f4] Hyatt@express.medallia.com | Your recent stay at Hyatt Regency Reston - a 2 minute survey
+[2026-03-10T11:12:36Z]     has_attachment: False
+[2026-03-10T11:12:36Z]     => pending, fetching full body...
+[2026-03-10T11:12:37Z]     => KEEP (confirmation number in body)
+[2026-03-10T11:12:37Z]   [18f1fe3afbaffd3b] no-reply@m1.hpe-esp.hyatt.com | Your Account Summary – New Hotels and Resorts Where You Can Earn
+[2026-03-10T11:12:37Z]     has_attachment: False
+[2026-03-10T11:12:37Z]     => pending, fetching full body...
+[2026-03-10T11:12:37Z]     => pending (Larry evaluates)
+[2026-03-10T11:12:37Z]   [18f1d0eaff9ac01e] info@email.meetup.com | 📅 Thursday': A waitlist is available for "Shopbot Safety and Usage (Me
+[2026-03-10T11:12:38Z]     has_attachment: False
+[2026-03-10T11:12:38Z]     => label (meetup sender)
+[2026-03-10T11:12:38Z]   [18f1b5a6b4443801] mail@update.strava.com | Join Brooks Running’s latest challenge
+[2026-03-10T11:12:38Z]     has_attachment: False
+[2026-03-10T11:12:38Z]     => pending, fetching full body...
+[2026-03-10T11:12:38Z]     => pending (Larry evaluates)
+[2026-03-10T11:12:38Z]   [18f1aee4e529c4a2] peloton@mail.op.onepeloton.com | Don't miss spring savings
+[2026-03-10T11:12:39Z]     has_attachment: False
+[2026-03-10T11:12:39Z]     => pending, fetching full body...
+[2026-03-10T11:12:39Z]     => pending (Larry evaluates)
+[2026-03-10T11:12:39Z]   [18f1a4a53a0cd1ad] no-reply@lyftmail.com | Your ride with Laxman on April 26
+[2026-03-10T11:12:40Z]     has_attachment: False
+[2026-03-10T11:12:40Z]     => keep (ride receipt)
+[2026-03-10T11:12:40Z]   [18f1a0ffa6d2b114] info@brusso.com | It's Time To Ditch The Shovels 🌨️
+[2026-03-10T11:12:40Z]     has_attachment: False
+[2026-03-10T11:12:40Z]     => pending, fetching full body...
+[2026-03-10T11:12:40Z]     => pending (Larry evaluates)
+[2026-03-10T11:12:40Z]   [18f19cf45af06371]  | 
+[2026-03-10T11:12:41Z]     has_attachment: False
+[2026-03-10T11:12:41Z]     => keep (personal category label)
+[2026-03-10T11:12:41Z]   [18f1931fed0b3828] no-reply@t1.hpe-esp.hyatt.com | Thank you - Express Checkout is now available.
+[2026-03-10T11:12:41Z]     has_attachment: False
+[2026-03-10T11:12:41Z]     => pending, fetching full body...
+[2026-03-10T11:12:41Z]     => KEEP (confirmation number in body)
+[2026-03-10T11:12:41Z]   [18f18764e9690e83] info@email.meetup.com | 📅 Just scheduled: 3D Printer Orientation: Printing at Tampa Hackerspac
+[2026-03-10T11:12:42Z]     has_attachment: False
+[2026-03-10T11:12:42Z]     => label (meetup sender)
+[2026-03-10T11:12:42Z]   [18f186f09ead058b] info@email.meetup.com | 📅 Just scheduled: 3D Printing Orientation: Models and Slicers
+[2026-03-10T11:12:42Z]     has_attachment: False
+[2026-03-10T11:12:42Z]     => label (meetup sender)
+[2026-03-10T11:12:42Z]   [18f186dfbaed2ae8] info@email.meetup.com | 📅 Just scheduled: 3D Printing Guild
+[2026-03-10T11:12:43Z]     has_attachment: False
+[2026-03-10T11:12:43Z]     => label (meetup sender)
+[2026-03-10T11:12:43Z]   [18f15ff73c0204dc] Hyatt@em.hyatt.com | Surprise! You’re Eligible to Earn Up to 30K Bonus Points.
+[2026-03-10T11:12:43Z]     has_attachment: False
+[2026-03-10T11:12:43Z]     => pending, fetching full body...
+[2026-03-10T11:12:43Z]     => pending (Larry evaluates)
+[2026-03-10T11:12:43Z] Wrote 25 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-10 11:12:43Z] === fetch.sh complete ===
+[2026-03-10 11:12:43Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

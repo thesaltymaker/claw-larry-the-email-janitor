@@ -1,0 +1,93 @@
+[2026-03-09 19:43:08Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-09 19:43:08Z] Using last_processed_date: 2024/12/03
+[2026-03-09 19:43:08Z] Cutoff date (normalised): 2024/12/03
+[2026-03-09 19:43:08Z] Searching Gmail: before:2024/12/03 --max 25
+[2026-03-09 19:43:09Z] Parsed 25 new emails to evaluate
+[2026-03-09 19:43:09Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-09T19:43:09Z]   [19389cba7d3f6bae] competitivecyclist@b.competitivecyclist.com | Final hours! ⏳ Up to 50% off Cyber Monday
+[2026-03-09T19:43:09Z]     has_attachment: False
+[2026-03-09T19:43:09Z]     => label (promotional subject)
+[2026-03-09T19:43:09Z]   [19389adabc215db0] neopro@neoprocycling.com | ⚠️Last chance to shop the sale!
+[2026-03-09T19:43:09Z]     has_attachment: False
+[2026-03-09T19:43:09Z]     => label (promotional subject)
+[2026-03-09T19:43:09Z]   [193893ac63ec6d69] info@mail.levi.com | ⏳40% off + free shipping ends soon
+[2026-03-09T19:43:10Z]     has_attachment: False
+[2026-03-09T19:43:10Z]     => label (promotional subject)
+[2026-03-09T19:43:10Z]   [19388ba9bd0d7fa0] competitivecyclist@b.competitivecyclist.com | Today only: bestselling brands up to 50% off
+[2026-03-09T19:43:10Z]     has_attachment: False
+[2026-03-09T19:43:10Z]     => label (promotional subject)
+[2026-03-09T19:43:10Z]   [193889bc907015d5] bikefoolery@gmail.com | 
+[2026-03-09T19:43:11Z]     WARNING: metadata fetch failed for 193889bc907015d5: Expecting value: line 1 column 1 (char 0)
+[2026-03-09T19:43:11Z]     => pending, fetching full body...
+[2026-03-09T19:43:11Z]     => WARNING: empty body response, leaving as pending
+[2026-03-09T19:43:11Z]   [193886b86081d5fc] info@yakimavalleyhops.com | Cyber Sales End Tonight ⏰
+[2026-03-09T19:43:11Z]     has_attachment: False
+[2026-03-09T19:43:11Z]     => pending, fetching full body...
+[2026-03-09T19:43:12Z]     => pending (Larry evaluates)
+[2026-03-09T19:43:12Z]   [19387d18cc2d4922] info@mail.levi.com | 40% off starts NOW
+[2026-03-09T19:43:12Z]     has_attachment: False
+[2026-03-09T19:43:12Z]     => label (promotional subject)
+[2026-03-09T19:43:12Z]   [1938785569cb4d61] neopro@neoprocycling.com | 🚀BLACK FRIDAY SALE ENDS TONIGHT
+[2026-03-09T19:43:12Z]     has_attachment: False
+[2026-03-09T19:43:12Z]     => pending, fetching full body...
+[2026-03-09T19:43:13Z]     => pending (Larry evaluates)
+[2026-03-09T19:43:13Z]   [193876f41c9d7b33] competitivecyclist@b.competitivecyclist.com | ❗Up to 50% off Cyber Monday Sale❗
+[2026-03-09T19:43:13Z]     has_attachment: False
+[2026-03-09T19:43:13Z]     => label (promotional subject)
+[2026-03-09T19:43:13Z]   [193870c4879e1932] competitivecyclist@b.competitivecyclist.com | Pick Up Where You Left Off
+[2026-03-09T19:43:13Z]     has_attachment: False
+[2026-03-09T19:43:13Z]     => pending, fetching full body...
+[2026-03-09T19:43:14Z]     => pending (Larry evaluates)
+[2026-03-09T19:43:14Z]   [19385f4c5641f061] sales@myotcstore.com | Cyber Monday Mega Deals: Shop Now and Save Big!
+[2026-03-09T19:43:14Z]     has_attachment: False
+[2026-03-09T19:43:14Z]     => label (promotional subject)
+[2026-03-09T19:43:14Z]   [1938547758fb73c9] info@mail.levi.com | 🗣️ LAST CALL!
+[2026-03-09T19:43:15Z]     has_attachment: False
+[2026-03-09T19:43:15Z]     => pending, fetching full body...
+[2026-03-09T19:43:15Z]     => pending (Larry evaluates)
+[2026-03-09T19:43:15Z]   [19384a2214c89cbd] competitivecyclist@b.competitivecyclist.com | Holiday deals end TMRW!
+[2026-03-09T19:43:15Z]     has_attachment: False
+[2026-03-09T19:43:15Z]     => pending, fetching full body...
+[2026-03-09T19:43:16Z]     => pending (Larry evaluates)
+[2026-03-09T19:43:16Z]   [19383da89302f923] info@mail.levi.com | Introducing the 12 Days of Denim 🎁👖🎁
+[2026-03-09T19:43:16Z]     has_attachment: False
+[2026-03-09T19:43:16Z]     => pending, fetching full body...
+[2026-03-09T19:43:16Z]     => pending (Larry evaluates)
+[2026-03-09T19:43:16Z]   [19383924e5b2050a] competitivecyclist@b.competitivecyclist.com | Tired tread? Take up to 40% off Vittoria & Continental
+[2026-03-09T19:43:17Z]     has_attachment: False
+[2026-03-09T19:43:17Z]     => label (promotional subject)
+[2026-03-09T19:43:17Z]   [19382a5f6a2b7440] no-reply@marketing.lyftmail.com | 20% off your next ride
+[2026-03-09T19:43:17Z]     has_attachment: False
+[2026-03-09T19:43:17Z]     => label (promotional subject)
+[2026-03-09T19:43:17Z]   [193829545a2c12a9] info@mail.levi.com | 40% off is headed out
+[2026-03-09T19:43:18Z]     has_attachment: False
+[2026-03-09T19:43:18Z]     => label (promotional subject)
+[2026-03-09T19:43:18Z]   [193824a91dedb5ba] competitivecyclist@b.competitivecyclist.com | 20% off or more on training accessories for Cyber Sale
+[2026-03-09T19:43:18Z]     has_attachment: False
+[2026-03-09T19:43:18Z]     => label (promotional subject)
+[2026-03-09T19:43:18Z]   [193803742f2f23a5] info@mail.levi.com | Highly recommended: Fave jeans @ 40% off
+[2026-03-09T19:43:18Z]     has_attachment: False
+[2026-03-09T19:43:18Z]     => label (promotional subject)
+[2026-03-09T19:43:18Z]   [1937f7b93b8c6aea] competitivecyclist@b.competitivecyclist.com | BIG BIKE SALE! Up to 40% off bikes & frames
+[2026-03-09T19:43:19Z]     has_attachment: False
+[2026-03-09T19:43:19Z]     => label (promotional subject)
+[2026-03-09T19:43:19Z]   [1937edc1c32e9bdc] info@mail.levi.com | $12.25 styles ends soon
+[2026-03-09T19:43:19Z]     has_attachment: False
+[2026-03-09T19:43:19Z]     => pending, fetching full body...
+[2026-03-09T19:43:19Z]     => pending (Larry evaluates)
+[2026-03-09T19:43:19Z]   [1937e6b63b5912b4] competitivecyclist@b.competitivecyclist.com | Bikes & bike parts up to 50% off 🤓
+[2026-03-09T19:43:20Z]     has_attachment: False
+[2026-03-09T19:43:20Z]     => label (promotional subject)
+[2026-03-09T19:43:20Z]   [1937d507ae2bfaad] info@mail.levi.com | Everything on your list for 40% off
+[2026-03-09T19:43:20Z]     has_attachment: False
+[2026-03-09T19:43:20Z]     => label (promotional subject)
+[2026-03-09T19:43:20Z]   [1937d237b0b33fda] competitivecyclist@b.competitivecyclist.com | 👾 CYBER WEEKEND up to 50% off 👾
+[2026-03-09T19:43:21Z]     has_attachment: False
+[2026-03-09T19:43:21Z]     => label (promotional subject)
+[2026-03-09T19:43:21Z]   [1937add8704120c4] info@mail.levi.com | Denim is better with more denim
+[2026-03-09T19:43:21Z]     has_attachment: False
+[2026-03-09T19:43:21Z]     => pending, fetching full body...
+[2026-03-09T19:43:21Z]     => pending (Larry evaluates)
+[2026-03-09T19:43:21Z] Wrote 25 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-09 19:43:21Z] === fetch.sh complete ===
+[2026-03-09 19:43:21Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

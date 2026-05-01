@@ -1,0 +1,99 @@
+[2026-03-10 11:58:51Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-10 11:58:51Z] Using last_processed_date: 2024/01/01
+[2026-03-10 11:58:51Z] Cutoff date (normalised): 2024/01/01
+[2026-03-10 11:58:51Z] Searching Gmail: before:2024/01/01 --max 25
+[2026-03-10 11:58:52Z] Parsed 25 new emails to evaluate
+[2026-03-10 11:58:52Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-10T11:58:52Z]   [18cbf8972d1e50c7] csteam@taoofherbs.com | Ends Today - Steel Libido RED Year End Clearance Sale
+[2026-03-10T11:58:52Z]     has_attachment: False
+[2026-03-10T11:58:52Z]     => pending, fetching full body...
+[2026-03-10T11:58:53Z]     => pending (Larry evaluates)
+[2026-03-10T11:58:53Z]   [18cbc8bae2c708bc] info@meetup.com | 📅 Just scheduled: Machine Shop Milling 101 (Members Only)
+[2026-03-10T11:58:53Z]     has_attachment: False
+[2026-03-10T11:58:53Z]     => label (meetup event subject)
+[2026-03-10T11:58:53Z]   [18cb863306694716] info@email.meetup.com | 📅 Thursday': A waitlist is available for "Shopbot Safety and Usage (Me
+[2026-03-10T11:58:53Z]     has_attachment: False
+[2026-03-10T11:58:53Z]     => label (meetup sender)
+[2026-03-10T11:58:53Z]   [18cb6bbec8b0dcc1] mail@update.strava.com | Save 25% 💸 Our biggest deal yet!
+[2026-03-10T11:58:54Z]     has_attachment: False
+[2026-03-10T11:58:54Z]     => pending, fetching full body...
+[2026-03-10T11:58:54Z]     => pending (Larry evaluates)
+[2026-03-10T11:58:54Z]   [18cb53c317ade868] csteam@taoofherbs.com | Ending Soon - Steel Libido RED Year End Clearance Sale
+[2026-03-10T11:58:54Z]     has_attachment: False
+[2026-03-10T11:58:54Z]     => pending, fetching full body...
+[2026-03-10T11:58:55Z]     => pending (Larry evaluates)
+[2026-03-10T11:58:55Z]   [18cb33faf31c7f95] bikefoolery@gmail.com | 
+[2026-03-10T11:58:55Z]     WARNING: metadata fetch failed for 18cb33faf31c7f95: Expecting value: line 1 column 1 (char 0)
+[2026-03-10T11:58:55Z]     => pending, fetching full body...
+[2026-03-10T11:58:56Z]     => WARNING: empty body response, leaving as pending
+[2026-03-10T11:58:56Z]   [18cb33ef09825651] bikefoolery@gmail.com | 
+[2026-03-10T11:58:56Z]     WARNING: metadata fetch failed for 18cb33ef09825651: Expecting value: line 1 column 1 (char 0)
+[2026-03-10T11:58:56Z]     => pending, fetching full body...
+[2026-03-10T11:58:56Z]     => WARNING: empty body response, leaving as pending
+[2026-03-10T11:58:56Z]   [18cb33ebad80dc39] bikefoolery@gmail.com | 
+[2026-03-10T11:58:57Z]     WARNING: metadata fetch failed for 18cb33ebad80dc39: Expecting value: line 1 column 1 (char 0)
+[2026-03-10T11:58:57Z]     => pending, fetching full body...
+[2026-03-10T11:58:57Z]     => WARNING: empty body response, leaving as pending
+[2026-03-10T11:58:57Z]   [18cb18f0b43f327f] no-reply@m1.hpe-esp.hyatt.com | Your Account Summary - A New Year With New Ways To Earn
+[2026-03-10T11:58:57Z]     has_attachment: False
+[2026-03-10T11:58:57Z]     => pending, fetching full body...
+[2026-03-10T11:58:58Z]     => pending (Larry evaluates)
+[2026-03-10T11:58:58Z]   [18cb0cb0a44a9ffc] microcenter@microcenterinsider.com | $24 TP-Link 5-Port Desktop Switch! $9 GE 6 Outlet Surge Protector
+[2026-03-10T11:58:58Z]     has_attachment: False
+[2026-03-10T11:58:58Z]     => pending, fetching full body...
+[2026-03-10T11:58:59Z]     => pending (Larry evaluates)
+[2026-03-10T11:58:59Z]   [18cadeae00712a8e] info@email.meetup.com | 📅 Tuesday: Can you make "Weekly Open Make Night"?
+[2026-03-10T11:58:59Z]     has_attachment: False
+[2026-03-10T11:58:59Z]     => label (meetup sender)
+[2026-03-10T11:58:59Z]   [18cad126ac974680] info@announcements.soundcloud.com | Update to the Latest App Version to Experience New SoundCloud Features
+[2026-03-10T11:58:59Z]     has_attachment: False
+[2026-03-10T11:58:59Z]     => label (soundcloud sender)
+[2026-03-10T11:58:59Z]   [18cac732933798e1] mail@update.strava.com | 25% off 💰 This. Is. Big.
+[2026-03-10T11:59:00Z]     has_attachment: False
+[2026-03-10T11:59:00Z]     => label (promotional subject)
+[2026-03-10T11:59:00Z]   [18cabb7fb3944b55] mail@update.strava.com | There it goes! Jc Mann nabbed your Local Legend title
+[2026-03-10T11:59:00Z]     has_attachment: False
+[2026-03-10T11:59:00Z]     => pending, fetching full body...
+[2026-03-10T11:59:00Z]     => pending (Larry evaluates)
+[2026-03-10T11:59:00Z]   [18caba5f94292884] microcenter@microcenterinsider.com | $299 65" Class 4K UHD Google TV! $349 Samsung 55" 4K UHD Smart TV
+[2026-03-10T11:59:01Z]     has_attachment: False
+[2026-03-10T11:59:01Z]     => pending, fetching full body...
+[2026-03-10T11:59:01Z]     => pending (Larry evaluates)
+[2026-03-10T11:59:01Z]   [18caaf08e533870f] csteam@taoofherbs.com | Steel Libido RED Year End Clearance Sale - Extra 10% off Save up to 65
+[2026-03-10T11:59:02Z]     has_attachment: False
+[2026-03-10T11:59:02Z]     => label (promotional subject)
+[2026-03-10T11:59:02Z]   [18ca74dcf39a59ee] mail@update.strava.com | 25% off 🔥 Your 2024 boost is here!
+[2026-03-10T11:59:02Z]     has_attachment: False
+[2026-03-10T11:59:02Z]     => label (promotional subject)
+[2026-03-10T11:59:02Z]   [18ca72a74d95c0a1] newsletter@news.geocaching.com | Happy holidays from Geocaching HQ!
+[2026-03-10T11:59:02Z]     has_attachment: False
+[2026-03-10T11:59:02Z]     => pending, fetching full body...
+[2026-03-10T11:59:03Z]     => pending (Larry evaluates)
+[2026-03-10T11:59:03Z]   [18ca6bba743dd45d] peloton@mail.op.onepeloton.com | Get 60 days free + accessories discount
+[2026-03-10T11:59:03Z]     has_attachment: False
+[2026-03-10T11:59:03Z]     => pending, fetching full body...
+[2026-03-10T11:59:03Z]     => pending (Larry evaluates)
+[2026-03-10T11:59:03Z]   [18ca688ab2f1116d] microcenter@microcenterinsider.com | $1099 HP Intel Core i7 17.3" Gaming Laptop! $599 Dell i7 15.6" Laptop
+[2026-03-10T11:59:04Z]     has_attachment: False
+[2026-03-10T11:59:04Z]     => pending, fetching full body...
+[2026-03-10T11:59:04Z]     => pending (Larry evaluates)
+[2026-03-10T11:59:04Z]   [18ca1922d60f9b42] peloton@mail.op.onepeloton.com | Let the holiday spirit move you
+[2026-03-10T11:59:04Z]     has_attachment: False
+[2026-03-10T11:59:04Z]     => pending, fetching full body...
+[2026-03-10T11:59:05Z]     => pending (Larry evaluates)
+[2026-03-10T11:59:05Z]   [18ca17e35191d372] csteam@taoofherbs.com | Year End Clearance Sale on Steel Libido RED - Extra 10% off Save up to
+[2026-03-10T11:59:05Z]     has_attachment: False
+[2026-03-10T11:59:05Z]     => label (promotional subject)
+[2026-03-10T11:59:05Z]   [18c9e8c33545c2f1] thesaltymaker@gmail.com | Reindeer
+[2026-03-10T11:59:06Z]     has_attachment: False
+[2026-03-10T11:59:06Z]     => keep (personal category label)
+[2026-03-10T11:59:06Z]   [18c9c4d27d992013] microcenter@microcenterinsider.com | $449 MSI 15.6" Gaming Laptop! $599 Dell Inspiron 3530 15.6" Laptop
+[2026-03-10T11:59:06Z]     has_attachment: False
+[2026-03-10T11:59:06Z]     => pending, fetching full body...
+[2026-03-10T11:59:06Z]     => pending (Larry evaluates)
+[2026-03-10T11:59:06Z]   [18c945e5681f6c49] info@email.meetup.com | 📅 Thursday: Join 5 Inspired Makers at "3D Printer Orientation: Printin
+[2026-03-10T11:59:07Z]     has_attachment: False
+[2026-03-10T11:59:07Z]     => label (meetup sender)
+[2026-03-10T11:59:07Z] Wrote 25 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-10 11:59:07Z] === fetch.sh complete ===
+[2026-03-10 11:59:07Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

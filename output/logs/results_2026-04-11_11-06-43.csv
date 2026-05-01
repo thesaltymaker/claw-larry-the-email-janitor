@@ -1,0 +1,21 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+19a63b69906f704b,Your New Account with ReserveAmerica,2025-11-08,larry,review-for-delete,Service notification with no transactional content,,ok
+19a5f123af0611e2,sales@silca.cc,Our Most-Wanted Gear. Up to 60% Off,2025-11-07,review-for-delete,rule,promotional subject,ok
+19a5e6a150155b9c,edwardw@roadid.com,The early bird's still chirpin' (and everything's 30% OFF),2025-11-07,review-for-delete,rule,promotional subject,ok
+19a5bd5e7720cf1d,edwardw@roadid.com,You're about to save 30% sitewide.,2025-11-06,review-for-delete,larry,Promotional product email with no transactional content,ok
+19a5b39861c20a2a,no-reply@marketing.lyftmail.com,Lyft and United: It's all new; it's all miles,2025-11-06,review-for-delete,larry,Lyft promotional email (not a ride receipt) with no transactional content,ok
+19a5adf232ec85bc,info@mail.levi.com,Limited time: 30% off sitewide,2025-11-06,review-for-delete,rule,promotional subject,ok
+19a5a386d04c6071,info@elevatecycling.com,Thursday Gear Drop: precision gear for serious riders,2025-11-06,review-for-delete,larry,Promotional product email with no transactional content,ok
+19a59e621f7b4ffe,sales@silca.cc,Shop Early. Save Big. Guaranteed.,2025-11-06,review-for-delete,larry,Promotional product email with no transactional content,ok
+19a596dff2d7eb45,microcenter@email.microcenter.com,Inland PD 30W Travel Charger $14...Power Strip Surge Protector $24,2025-11-06,review-for-delete,larry,Promotional product email with no transactional content,ok
+19a59451c616119b,edwardw@roadid.com,30% Off Starts NOW,2025-11-06,review-for-delete,rule,promotional subject,ok
+19a79d07903261cd,help@jensonusa.narvar.com,Your package was delivered!,2025-11-12,keep,rule,shipping/delivery in subject,n/a
+19a7164d8f83fcd0,help@jensonusa.narvar.com,Your package is on the way!,2025-11-11,keep,rule,shipping/delivery in subject,n/a
+19a70e9372dde434,help@jensonusa.narvar.com,Your Order is Packed; Labeled; and Ready to Ship!,2025-11-10,keep,rule,order in subject,n/a
+19a6bc6107c90a7e,help@jensonusa.narvar.com,Your package is on the way!,2025-11-09,keep,rule,shipping/delivery in subject,n/a
+19a5f9db6acb9f1a,bikefoolery@gmail.com,2025-11-07,larry,keep,Personal email from user's own address,,n/a
+19a5f9471552b1ee,bikefoolery@gmail.com,2025-11-07,larry,keep,Personal email from user's own address,,n/a
+19a5f7d608c16bf0,bikefoolery@gmail.com,2025-11-07,larry,keep,Personal email from user's own address,,n/a
+19a5f7bd7ef8a4e4,bikefoolery@gmail.com,2025-11-07,larry,keep,Personal email from user's own address,,n/a
+19a5f723f966088e,no-reply@lyftmail.com,Your ride with Barekzai on November 3,2025-11-07,keep,rule,ride receipt,n/a
+19a5df87c97422cc,Bill from your recent stay at Hyatt Regency Reston,2025-11-07,larry,keep,Contains hotel bill with transactional data - financial record to keep,,n/a

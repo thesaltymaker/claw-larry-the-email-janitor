@@ -1,0 +1,96 @@
+[2026-03-09 18:35:47Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-09 18:35:47Z] Using last_processed_date: 2024/12/26
+[2026-03-09 18:35:47Z] Cutoff date (normalised): 2024/12/26
+[2026-03-09 18:35:47Z] Searching Gmail: before:2024/12/26 --max 25
+[2026-03-09 18:35:48Z] Parsed 25 new emails to evaluate
+[2026-03-09 18:35:48Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-09T18:35:48Z]   [193ff2a0da18edf8] info@mail.levi.com | Celebrating the season
+[2026-03-09T18:35:48Z]     has_attachment: False
+[2026-03-09T18:35:48Z]     => pending, fetching full body...
+[2026-03-09T18:35:48Z]     => pending (Larry evaluates)
+[2026-03-09T18:35:48Z]   [193f9442f56e7459] no-reply@info.prodigygame.com | Joshua, the holiday activity bundle is yours to keep
+[2026-03-09T18:35:49Z]     has_attachment: False
+[2026-03-09T18:35:49Z]     => pending, fetching full body...
+[2026-03-09T18:35:49Z]     => pending (Larry evaluates)
+[2026-03-09T18:35:49Z]   [193f8c928e745db9] competitivecyclist@b.competitivecyclist.com | Gift Certificates ranging from $25 to $3,000
+[2026-03-09T18:35:49Z]     has_attachment: False
+[2026-03-09T18:35:49Z]     => pending, fetching full body...
+[2026-03-09T18:35:50Z]     => pending (Larry evaluates)
+[2026-03-09T18:35:50Z]   [193f8c1743dd63dc] neopro@neoprocycling.com | ✨🚲Boxing Day Sale is coming!!
+[2026-03-09T18:35:50Z]     has_attachment: False
+[2026-03-09T18:35:50Z]     => pending, fetching full body...
+[2026-03-09T18:35:51Z]     => pending (Larry evaluates)
+[2026-03-09T18:35:51Z]   [193f732547344b87] sales@myotcstore.com | Hurry, Holiday Sale 40% off Sitewide
+[2026-03-09T18:35:51Z]     has_attachment: False
+[2026-03-09T18:35:51Z]     => label (promotional subject)
+[2026-03-09T18:35:51Z]   [193f5fd47c39d5e6] competitivecyclist@b.competitivecyclist.com | Final hours! 20% off 1 full-price item
+[2026-03-09T18:35:51Z]     has_attachment: False
+[2026-03-09T18:35:51Z]     => label (promotional subject)
+[2026-03-09T18:35:51Z]   [193f59c31293b722] info@announcements.soundcloud.com | 2024 Look Back: The Year in Music, Plus an Exclusive Interview With Ta
+[2026-03-09T18:35:52Z]     has_attachment: False
+[2026-03-09T18:35:52Z]     => label (soundcloud sender)
+[2026-03-09T18:35:52Z]   [193f503d7eba158c] info@mail.levi.com | 50% off select styles!
+[2026-03-09T18:35:52Z]     has_attachment: False
+[2026-03-09T18:35:52Z]     => label (promotional subject)
+[2026-03-09T18:35:52Z]   [193f428d1341de42] no-reply@marketing.lyftmail.com | 30% off your next ride
+[2026-03-09T18:35:52Z]     has_attachment: False
+[2026-03-09T18:35:52Z]     => label (promotional subject)
+[2026-03-09T18:35:52Z]   [193f3a40057cee33] competitivecyclist@b.competitivecyclist.com | Ends TODAY! 20% off 1 full-price item
+[2026-03-09T18:35:53Z]     has_attachment: False
+[2026-03-09T18:35:53Z]     => label (promotional subject)
+[2026-03-09T18:35:53Z]   [193f0d6e03f63e0b] competitivecyclist@b.competitivecyclist.com | 20% off 1 full-price item ends TOMORROW
+[2026-03-09T18:35:53Z]     has_attachment: False
+[2026-03-09T18:35:53Z]     => label (promotional subject)
+[2026-03-09T18:35:53Z]   [193f03f191ab23e9] thesaltymaker@gmail.com | DnD group day two
+[2026-03-09T18:35:54Z]     has_attachment: False
+[2026-03-09T18:35:54Z]     => keep (personal category label)
+[2026-03-09T18:35:54Z]   [193efda25005b4db] info@mail.levi.com | Because winter waits for no one
+[2026-03-09T18:35:54Z]     has_attachment: False
+[2026-03-09T18:35:54Z]     => pending, fetching full body...
+[2026-03-09T18:35:54Z]     => pending (Larry evaluates)
+[2026-03-09T18:35:54Z]   [193ef0187f410545] microcenter@email.microcenter.com | Microsoft Surface Pro Copilot+PC 13" Laptop $799
+[2026-03-09T18:35:55Z]     has_attachment: False
+[2026-03-09T18:35:55Z]     => pending, fetching full body...
+[2026-03-09T18:35:55Z]     => pending (Larry evaluates)
+[2026-03-09T18:35:55Z]   [193ee7df737851e8] competitivecyclist@b.competitivecyclist.com | These bestsellers are riding off
+[2026-03-09T18:35:56Z]     has_attachment: False
+[2026-03-09T18:35:56Z]     => pending, fetching full body...
+[2026-03-09T18:35:56Z]     => pending (Larry evaluates)
+[2026-03-09T18:35:56Z]   [193ebfa6e59782a1] no-reply@twitch.tv | Your Twitch Account - Successful Log-in
+[2026-03-09T18:35:56Z]     has_attachment: False
+[2026-03-09T18:35:56Z]     => keep (personal category label)
+[2026-03-09T18:35:56Z]   [193ebca8e4b44915] no-reply@info.prodigygame.com | Joshua, don’t miss out on big savings
+[2026-03-09T18:35:57Z]     has_attachment: False
+[2026-03-09T18:35:57Z]     => pending, fetching full body...
+[2026-03-09T18:35:57Z]     => pending (Larry evaluates)
+[2026-03-09T18:35:57Z]   [193ebb1d7b6c37fa] competitivecyclist@b.competitivecyclist.com | Gift Certificates ranging from $25 to $3,000
+[2026-03-09T18:35:57Z]     has_attachment: False
+[2026-03-09T18:35:57Z]     => pending, fetching full body...
+[2026-03-09T18:35:58Z]     => pending (Larry evaluates)
+[2026-03-09T18:35:58Z]   [193eb2431753b9fd] thesaltymaker@gmail.com | DnD characters are born
+[2026-03-09T18:35:58Z]     has_attachment: False
+[2026-03-09T18:35:58Z]     => keep (personal category label)
+[2026-03-09T18:35:58Z]   [193ea716829174aa] info@mail.levi.com | There’s no time like the last minute 🎁
+[2026-03-09T18:35:59Z]     has_attachment: False
+[2026-03-09T18:35:59Z]     => pending, fetching full body...
+[2026-03-09T18:35:59Z]     => pending (Larry evaluates)
+[2026-03-09T18:35:59Z]   [193ea2aeed236cfc] sales@kaliprotectives.com | 🎁 Short on time? Kali Gift Cards Available NOW
+[2026-03-09T18:35:59Z]     has_attachment: False
+[2026-03-09T18:35:59Z]     => pending, fetching full body...
+[2026-03-09T18:36:00Z]     => pending (Larry evaluates)
+[2026-03-09T18:36:00Z]   [193e954e7fece8f0] competitivecyclist@b.competitivecyclist.com | Last chance for free 2-day shipping—get it by 12/24!
+[2026-03-09T18:36:00Z]     has_attachment: False
+[2026-03-09T18:36:00Z]     => label (promotional subject)
+[2026-03-09T18:36:00Z]   [193e44afc645d665] competitivecyclist@b.competitivecyclist.com | Your code is waiting! 20% off 1 full-price item
+[2026-03-09T18:36:00Z]     has_attachment: False
+[2026-03-09T18:36:00Z]     => label (promotional subject)
+[2026-03-09T18:36:00Z]   [193e1813820e31ea] no-reply@info.prodigygame.com | Joshua, save 50% on the perfect last-minute gift idea!
+[2026-03-09T18:36:01Z]     has_attachment: False
+[2026-03-09T18:36:01Z]     => pending, fetching full body...
+[2026-03-09T18:36:01Z]     => pending (Larry evaluates)
+[2026-03-09T18:36:01Z]   [193e16493df3b991] competitivecyclist@b.competitivecyclist.com | Don’t miss out on 20% off 1 full-price item!
+[2026-03-09T18:36:01Z]     has_attachment: False
+[2026-03-09T18:36:01Z]     => label (promotional subject)
+[2026-03-09T18:36:01Z] Wrote 25 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-09 18:36:01Z] === fetch.sh complete ===
+[2026-03-09 18:36:01Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

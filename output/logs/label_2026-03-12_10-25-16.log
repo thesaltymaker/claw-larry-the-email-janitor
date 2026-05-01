@@ -1,0 +1,30 @@
+[2026-03-12 14:25:16Z] === label.sh started ===
+[2026-03-12 14:25:16Z] Auth OK
+[2026-03-12 14:25:16Z] Sanitize: OK: no sanitization needed
+[2026-03-12 14:25:16Z] DEBUG: validation raw result: 'OK total=16 label=11 keep=5'
+[2026-03-12 14:25:16Z] approved.json validation: OK total=16 label=11 keep=5
+[2026-03-12 14:25:16Z] To label: 11  |  To keep: 5
+[2026-03-12 14:25:16Z] Applying label Label_2751606050804256082 to 11 threads...
+[2026-03-12 14:25:17Z]   193e11a597546703: Modified thread 193e11a597546703
+[2026-03-12 14:25:17Z]   193e01a29042cbbd: Modified thread 193e01a29042cbbd
+[2026-03-12 14:25:18Z]   193df0a9c7b11d83: Modified thread 193df0a9c7b11d83
+[2026-03-12 14:25:18Z]   193c0243e4da91da: Modified thread 193c0243e4da91da
+[2026-03-12 14:25:19Z]   193b719adba328dd: Modified thread 193b719adba328dd
+[2026-03-12 14:25:19Z]   193a6604c61aa7d7: Modified thread 193a6604c61aa7d7
+[2026-03-12 14:25:20Z]   193a39de9bd4e6a8: Modified thread 193a39de9bd4e6a8
+[2026-03-12 14:25:21Z]   1938ea92484cd48b: Modified thread 1938ea92484cd48b
+[2026-03-12 14:25:21Z]   1938e2f2eb9bbe80: Modified thread 1938e2f2eb9bbe80
+[2026-03-12 14:25:22Z]   1938ca4ee84f846c: Modified thread 1938ca4ee84f846c
+[2026-03-12 14:25:22Z]   1938c0dcea601320: Modified thread 1938c0dcea601320
+[2026-03-12 14:25:22Z] All labels applied successfully.
+[2026-03-12 14:25:22Z] CSV written: /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-12_10-25-16.csv
+[2026-03-12 14:25:22Z] Updated evaluated_emails.log (+16 entries)
+[2026-03-12 14:25:22Z] Updated last_processed_email.txt: 2024/12/03 (earliest email in batch)
+[2026-03-12 14:25:22Z] Post-label recount — labeled: 11, kept: 5, label_failures: 0
+[2026-03-12 14:25:22Z] === label.sh complete ===
+[2026-03-12 14:25:22Z]   Total evaluated:      16
+[2026-03-12 14:25:22Z]   Labeled:              11
+[2026-03-12 14:25:22Z]   Kept:                 5
+[2026-03-12 14:25:22Z]   Label failures:       0
+[2026-03-12 14:25:22Z]   CSV:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-12_10-25-16.csv
+[2026-03-12 14:25:22Z]   Log:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/label_2026-03-12_10-25-16.log

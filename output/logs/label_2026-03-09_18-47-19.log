@@ -1,0 +1,20 @@
+[2026-03-09 22:47:19Z] === label.sh started ===
+[2026-03-09 22:47:19Z] Auth OK
+[2026-03-09 22:47:19Z] Sanitize: OK: no sanitization needed
+[2026-03-09 22:47:19Z] approved.json validation: OK total=1 label=1 keep=0
+[2026-03-09 22:47:19Z] To label: 1  |  To keep: 0
+[2026-03-09 22:47:19Z] Applying label Label_2751606050804256082 to 1 threads...
+[2026-03-09 22:47:20Z]   19389cba7d3f6bae: Google API error (404 notFound): Requested entity was not found.
+[2026-03-09 22:47:20Z] WARNING: possible failure for 19389cba7d3f6bae
+[2026-03-09 22:47:20Z] WARNING: 1 threads may have failed:
+[2026-03-09 22:47:20Z]   - 19389cba7d3f6bae
+[2026-03-09 22:47:20Z] CSV written: /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-09_18-47-19.csv
+[2026-03-09 22:47:20Z] Updated evaluated_emails.log (+1 entries)
+[2026-03-09 22:47:20Z] Updated last_processed_date.txt: 2024/12/02 (earliest email in batch)
+[2026-03-09 22:47:20Z] === label.sh complete ===
+[2026-03-09 22:47:20Z]   Total evaluated:      1
+[2026-03-09 22:47:20Z]   Labeled:              1
+[2026-03-09 22:47:20Z]   Kept:                 0
+[2026-03-09 22:47:20Z]   Label failures:       1
+[2026-03-09 22:47:20Z]   CSV:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-09_18-47-19.csv
+[2026-03-09 22:47:20Z]   Log:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/label_2026-03-09_18-47-19.log

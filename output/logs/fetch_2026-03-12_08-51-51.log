@@ -1,0 +1,83 @@
+[2026-03-12 12:51:51Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-12 12:51:51Z] Using last_processed_email: 2025/02/06
+[2026-03-12 12:51:51Z] Cutoff date (normalised): 2025/02/06
+[2026-03-12 12:51:51Z] Searching Gmail: before:2025/02/06 --max 20
+[2026-03-12 12:51:52Z] Parsed 20 new emails to evaluate
+[2026-03-12 12:51:52Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-12T12:51:52Z]   [194d7646ac2aff2d] no-reply@info.prodigygame.com | Joshua, it's time to set a new learning goal
+[2026-03-12T12:51:53Z]     has_attachment: False
+[2026-03-12T12:51:53Z]     => pending, fetching full body...
+[2026-03-12T12:51:53Z]     => pending (Larry evaluates)
+[2026-03-12T12:51:53Z]   [194d65b15310e480] competitivecyclist@b.competitivecyclist.com | Find Castelli deals at our Winter Semi-Annual Sale
+[2026-03-12T12:51:53Z]     has_attachment: False
+[2026-03-12T12:51:53Z]     => pending, fetching full body...
+[2026-03-12T12:51:54Z]     => pending (Larry evaluates)
+[2026-03-12T12:51:54Z]   [194d65102e6c43f2] arbortech@arbortech.com.au | Carve your way to their heart ❤️
+[2026-03-12T12:51:54Z]     has_attachment: False
+[2026-03-12T12:51:54Z]     => pending, fetching full body...
+[2026-03-12T12:51:55Z]     => pending (Larry evaluates)
+[2026-03-12T12:51:55Z]   [194d2f4435f39a92] info@announcements.soundcloud.com | Weekly Download: A Jazz Thing, Music to Soundtrack Black History Month
+[2026-03-12T12:51:55Z]     has_attachment: False
+[2026-03-12T12:51:55Z]     => label (soundcloud sender domain)
+[2026-03-12T12:51:55Z]   [194d27239a3263a1] info@mail.levi.com | PSA: You can save up to $75 on your purchase 👀
+[2026-03-12T12:51:55Z]     has_attachment: False
+[2026-03-12T12:51:55Z]     => keep (order in subject)
+[2026-03-12T12:51:55Z]   [194d24afc2aa879b] bikefoolery@gmail.com | 
+[2026-03-12T12:51:56Z]     WARNING: metadata fetch failed for 194d24afc2aa879b: Expecting value: line 1 column 1 (char 0)
+[2026-03-12T12:51:56Z]     => pending, fetching full body...
+[2026-03-12T12:51:56Z]     => WARNING: empty body response, leaving as pending
+[2026-03-12T12:51:56Z]   [194d1f8ba5d473d4] competitivecyclist@b.competitivecyclist.com | Pivot’s all-new Trailcat SL & LT
+[2026-03-12T12:51:56Z]     has_attachment: False
+[2026-03-12T12:51:56Z]     => pending, fetching full body...
+[2026-03-12T12:51:57Z]     => pending (Larry evaluates)
+[2026-03-12T12:51:57Z]   [194d1cabdd588d1b] microcenter@email.microcenter.com | ASUS ROG Strix 16" Gaming Laptop $1499...HP Victus 15.6" Gaming Laptop
+[2026-03-12T12:51:57Z]     has_attachment: False
+[2026-03-12T12:51:57Z]     => pending, fetching full body...
+[2026-03-12T12:51:57Z]     => pending (Larry evaluates)
+[2026-03-12T12:51:57Z]   [194cd4d40ac8391c] info@mail.levi.com | FINAL HOURS 📣Up to 75% off closeout styles
+[2026-03-12T12:51:58Z]     has_attachment: False
+[2026-03-12T12:51:58Z]     => label (promotional subject)
+[2026-03-12T12:51:58Z]   [194cc53d965e65ee] sales@myotcstore.com | Transform Your Health with 40% Off Supplements!
+[2026-03-12T12:51:58Z]     has_attachment: False
+[2026-03-12T12:51:58Z]     => label (promotional subject)
+[2026-03-12T12:51:58Z]   [194cc11e0d4df1c3] competitivecyclist@b.competitivecyclist.com | Bibs, jerseys & more road apparel up to 50% off
+[2026-03-12T12:51:59Z]     has_attachment: False
+[2026-03-12T12:51:59Z]     => label (promotional subject)
+[2026-03-12T12:51:59Z]   [194cc0ff46b9d935] edwardw@roadid.com | Total eclipse of the cart.
+[2026-03-12T12:51:59Z]     has_attachment: False
+[2026-03-12T12:51:59Z]     => pending, fetching full body...
+[2026-03-12T12:51:59Z]     => pending (Larry evaluates)
+[2026-03-12T12:51:59Z]   [194c6e9d84e6eb24] edwardw@roadid.com | Good news: we saved everything in your cart.
+[2026-03-12T12:52:00Z]     has_attachment: False
+[2026-03-12T12:52:00Z]     => pending, fetching full body...
+[2026-03-12T12:52:00Z]     => pending (Larry evaluates)
+[2026-03-12T12:52:00Z]   [194c6ccb821b5bfb] edwardw@roadid.com | Welcome to peace of mind with ROAD iD!
+[2026-03-12T12:52:00Z]     has_attachment: False
+[2026-03-12T12:52:00Z]     => pending, fetching full body...
+[2026-03-12T12:52:01Z]     => pending (Larry evaluates)
+[2026-03-12T12:52:01Z]   [194be8c031ab13c9] Hyatt@express.medallia.com | Your recent stay at Hyatt Regency Reston - a brief survey
+[2026-03-12T12:52:01Z]     has_attachment: False
+[2026-03-12T12:52:01Z]     => pending, fetching full body...
+[2026-03-12T12:52:01Z]     => KEEP (confirmation number in body)
+[2026-03-12T12:52:01Z]   [194bbf0ba3043a6d] info@email.meetup.com | Last chance: 2 events tomorrow
+[2026-03-12T12:52:02Z]     has_attachment: False
+[2026-03-12T12:52:02Z]     => label (meetup sender domain)
+[2026-03-12T12:52:02Z]   [194b7614f0a8cdf8] bikefoolery@gmail.com | 
+[2026-03-12T12:52:02Z]     WARNING: metadata fetch failed for 194b7614f0a8cdf8: Expecting value: line 1 column 1 (char 0)
+[2026-03-12T12:52:02Z]     => pending, fetching full body...
+[2026-03-12T12:52:02Z]     => WARNING: empty body response, leaving as pending
+[2026-03-12T12:52:02Z]   [194b2648eb23d73b]  | 
+[2026-03-12T12:52:03Z]     has_attachment: False
+[2026-03-12T12:52:03Z]     => pending, fetching full body...
+[2026-03-12T12:52:03Z]     => pending (Larry evaluates)
+[2026-03-12T12:52:03Z]   [194ae5eeb35946c9] info@mail.levi.com | The perfect time to find a new fit
+[2026-03-12T12:52:04Z]     has_attachment: False
+[2026-03-12T12:52:04Z]     => pending, fetching full body...
+[2026-03-12T12:52:04Z]     => pending (Larry evaluates)
+[2026-03-12T12:52:04Z]   [194adf9e3006b839] newsletter@news.geocaching.com | Celebrate 25 years of geocaching with a new Locationless cache 🥳
+[2026-03-12T12:52:04Z]     has_attachment: False
+[2026-03-12T12:52:04Z]     => pending, fetching full body...
+[2026-03-12T12:52:05Z]     => pending (Larry evaluates)
+[2026-03-12T12:52:05Z] Wrote 20 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-12 12:52:05Z] === fetch.sh complete ===
+[2026-03-12 12:52:05Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

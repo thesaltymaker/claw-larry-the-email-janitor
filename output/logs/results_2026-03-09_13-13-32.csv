@@ -1,0 +1,4 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+194d32f3c59f20e8,info@email.meetup.com,📅 Just scheduled: Woodshop Safety (Members Only),2025-02-04,review-for-delete,rule,meetup sender domain,FAILED
+194d3rr3c59f20e8,info@email.meetup.com,📅 Just scheduled: Metalshop Safety (Members Only),2025-02-03,review-for-delete,rule,meetup sender domain,FAILED
+19a79d07903261cd,help@jensonusa.narvar.com,Your package was delivered!,2025-11-12,keep,larry,body contains Order #7003309 — transactional record to keep,n/a

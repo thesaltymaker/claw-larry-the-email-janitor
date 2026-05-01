@@ -1,0 +1,42 @@
+[2026-03-09 19:17:38Z] === label.sh started ===
+[2026-03-09 19:17:38Z] Auth OK
+[2026-03-09 19:17:38Z] Sanitize: OK: no sanitization needed
+[2026-03-09 19:17:38Z] approved.json validation: OK total=23 label=23 keep=0
+[2026-03-09 19:17:38Z] To label: 23  |  To keep: 0
+[2026-03-09 19:17:38Z] Applying label Label_2751606050804256082 to 23 threads...
+[2026-03-09 19:17:39Z]   193a29c1d39b5694: Modified thread 193a29c1d39b5694
+[2026-03-09 19:17:40Z]   193a13bcae8624df: Modified thread 193a13bcae8624df
+[2026-03-09 19:17:40Z]   1939fb45f90c8210: Modified thread 1939fb45f90c8210
+[2026-03-09 19:17:41Z]   1939e70bc49021ec: Modified thread 1939e70bc49021ec
+[2026-03-09 19:17:41Z]   1939d78ecc41e6e4: Modified thread 1939d78ecc41e6e4
+[2026-03-09 19:17:42Z]   1939d09af61a2c58: Modified thread 1939d09af61a2c58
+[2026-03-09 19:17:42Z]   1939c90632aef8c8: Modified thread 1939c90632aef8c8
+[2026-03-09 19:17:43Z]   1939c18082115ed5: Modified thread 1939c18082115ed5
+[2026-03-09 19:17:43Z]   193994b9b76c4835: Modified thread 193994b9b76c4835
+[2026-03-09 19:17:44Z]   1939944b4228c461: Modified thread 1939944b4228c461
+[2026-03-09 19:17:44Z]   1939727846a3cdad: Modified thread 1939727846a3cdad
+[2026-03-09 19:17:45Z]   19396f068ce8d121: Modified thread 19396f068ce8d121
+[2026-03-09 19:17:46Z]   1939429deb26215a: Modified thread 1939429deb26215a
+[2026-03-09 19:17:46Z]   1939329ee16fd044: Modified thread 1939329ee16fd044
+[2026-03-09 19:17:47Z]   1939318f9e11c1bd: Modified thread 1939318f9e11c1bd
+[2026-03-09 19:17:47Z]   19392c956d4406b4: Modified thread 19392c956d4406b4
+[2026-03-09 19:17:48Z]   19392153905ec6a8: Modified thread 19392153905ec6a8
+[2026-03-09 19:17:48Z]   19391cbc8d3df152: Modified thread 19391cbc8d3df152
+[2026-03-09 19:17:49Z]   1938f32c18bbe6d4: Modified thread 1938f32c18bbe6d4
+[2026-03-09 19:17:49Z]   1938eff9381b8c6d: Modified thread 1938eff9381b8c6d
+[2026-03-09 19:17:50Z]   1938ef94d437e3fd: Modified thread 1938ef94d437e3fd
+[2026-03-09 19:17:50Z]   1938ea92403157a0: Google API error (404 notFound): Requested entity was not found.
+[2026-03-09 19:17:50Z] WARNING: possible failure for 1938ea92403157a0
+[2026-03-09 19:17:51Z]   1938e8c8603157a0: Modified thread 1938e8c8603157a0
+[2026-03-09 19:17:51Z] WARNING: 1 threads may have failed:
+[2026-03-09 19:17:51Z]   - 1938ea92403157a0
+[2026-03-09 19:17:51Z] CSV written: /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-09_15-17-38.csv
+[2026-03-09 19:17:51Z] Updated evaluated_emails.log (+23 entries)
+[2026-03-09 19:17:51Z] Updated last_processed_date.txt: 2024/12/03 (earliest email in batch)
+[2026-03-09 19:17:51Z] === label.sh complete ===
+[2026-03-09 19:17:51Z]   Total evaluated:      23
+[2026-03-09 19:17:51Z]   Labeled:              23
+[2026-03-09 19:17:51Z]   Kept:                 0
+[2026-03-09 19:17:51Z]   Label failures:       1
+[2026-03-09 19:17:51Z]   CSV:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-09_15-17-38.csv
+[2026-03-09 19:17:51Z]   Log:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/label_2026-03-09_15-17-38.log

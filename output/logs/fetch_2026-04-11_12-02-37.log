@@ -1,0 +1,89 @@
+[2026-04-11 16:02:37Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-11 16:02:37Z] Using last_processed_email: 2025/07/23
+[2026-04-11 16:02:37Z] Cutoff date (normalised): 2025/07/23
+[2026-04-11 16:02:37Z] Searching Gmail: before:2025/07/23 --max 20
+[2026-04-11 16:02:38Z] Parsed 20 new emails to evaluate
+[2026-04-11 16:02:38Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-11T16:02:38Z]   [1983460514dc2907] competitivecyclist@b.competitivecyclist.com | New bike alert! Aluminum Ripmo & Ripley from Ibis
+[2026-04-11T16:02:39Z]     has_attachment: False
+[2026-04-11T16:02:39Z]     => pending, fetching full body...
+[2026-04-11T16:02:39Z]     => pending (Larry evaluates)
+[2026-04-11T16:02:39Z]   [1983372eabad03fe] no-reply@email.alltrails.com | Explore a new trail near Tampa
+[2026-04-11T16:02:39Z]     has_attachment: False
+[2026-04-11T16:02:39Z]     => pending, fetching full body...
+[2026-04-11T16:02:40Z]     => pending (Larry evaluates)
+[2026-04-11T16:02:40Z]   [19832b864ea2d042] sales@silca.cc | If it doesn't solve a problem we wouldn't do it.
+[2026-04-11T16:02:40Z]     has_attachment: False
+[2026-04-11T16:02:40Z]     => pending, fetching full body...
+[2026-04-11T16:02:41Z]     => pending (Larry evaluates)
+[2026-04-11T16:02:41Z]   [1983264d852a2816] membership@outside.plus | Top 5 Reads: Why Chihuahuas Might Just Be the Best Hiking Buddies
+[2026-04-11T16:02:41Z]     has_attachment: False
+[2026-04-11T16:02:41Z]     => pending, fetching full body...
+[2026-04-11T16:02:41Z]     => pending (Larry evaluates)
+[2026-04-11T16:02:41Z]   [19832331dda9fec5] microcenter@email.microcenter.com | MSI Codex Z2 Gaming PC $999...PowerSpec RTX 5080 $2699
+[2026-04-11T16:02:42Z]     has_attachment: False
+[2026-04-11T16:02:42Z]     => pending, fetching full body...
+[2026-04-11T16:02:42Z]     => pending (Larry evaluates)
+[2026-04-11T16:02:42Z]   [1982f97ad3f962a4] Hyatt@em.hyatt.com | Explore Limited-Time, Member-Only Savings and Offers
+[2026-04-11T16:02:43Z]     has_attachment: False
+[2026-04-11T16:02:43Z]     => pending, fetching full body...
+[2026-04-11T16:02:43Z]     => pending (Larry evaluates)
+[2026-04-11T16:02:43Z]   [1982d14a2820c11b] info@evocsports.us | Getting Into Bike Commuting? 🚴‍♀️
+[2026-04-11T16:02:43Z]     has_attachment: False
+[2026-04-11T16:02:43Z]     => pending, fetching full body...
+[2026-04-11T16:02:44Z]     => pending (Larry evaluates)
+[2026-04-11T16:02:44Z]   [1982cdc7bacbab34] edwardw@roadid.com | The Kidsafe ID: back-to-school safety that goes the distance.
+[2026-04-11T16:02:44Z]     has_attachment: False
+[2026-04-11T16:02:44Z]     => pending, fetching full body...
+[2026-04-11T16:02:44Z]     => pending (Larry evaluates)
+[2026-04-11T16:02:44Z]   [19829022c6278aa4] info@mail.levi.com | All the ways you do denim
+[2026-04-11T16:02:45Z]     has_attachment: False
+[2026-04-11T16:02:45Z]     => pending, fetching full body...
+[2026-04-11T16:02:45Z]     => pending (Larry evaluates)
+[2026-04-11T16:02:45Z]   [19828c919c5fcbb7] no-reply@marketing.lyftmail.com | You have an offer. It's ready to claim.
+[2026-04-11T16:02:45Z]     has_attachment: False
+[2026-04-11T16:02:45Z]     => pending, fetching full body...
+[2026-04-11T16:02:46Z]     => pending (Larry evaluates)
+[2026-04-11T16:02:46Z]   [198286a59e08bb76] sales@silca.cc | Fix It. Seal It. Wear It.
+[2026-04-11T16:02:46Z]     has_attachment: False
+[2026-04-11T16:02:46Z]     => pending, fetching full body...
+[2026-04-11T16:02:47Z]     => pending (Larry evaluates)
+[2026-04-11T16:02:47Z]   [19828312641ec8b9] Hyatt@em.hyatt.com | You've Reached Discoverist Status
+[2026-04-11T16:02:47Z]     has_attachment: False
+[2026-04-11T16:02:47Z]     => pending, fetching full body...
+[2026-04-11T16:02:47Z]     => pending (Larry evaluates)
+[2026-04-11T16:02:47Z]   [19827b56fcf0d165] edwardw@roadid.com | Summer style meets sweat-proof comfort.
+[2026-04-11T16:02:48Z]     has_attachment: False
+[2026-04-11T16:02:48Z]     => pending, fetching full body...
+[2026-04-11T16:02:48Z]     => pending (Larry evaluates)
+[2026-04-11T16:02:48Z]   [19823617db260be8] hello@jensonusa.com | TRANSFORM YOUR BIKE FOR UNDER $100
+[2026-04-11T16:02:49Z]     has_attachment: False
+[2026-04-11T16:02:49Z]     => pending, fetching full body...
+[2026-04-11T16:02:49Z]     => pending (Larry evaluates)
+[2026-04-11T16:02:49Z]   [198230306f6c0156] competitivecyclist@b.competitivecyclist.com | Trend alert! Tour-tier kits, lids & shoes
+[2026-04-11T16:02:49Z]     has_attachment: False
+[2026-04-11T16:02:49Z]     => pending, fetching full body...
+[2026-04-11T16:02:50Z]     => pending (Larry evaluates)
+[2026-04-11T16:02:50Z]   [19822feff0b2ab0a] noreply@trailforks.com | Add Trail Reports to Your Recent Mountain Bike Activity
+[2026-04-11T16:02:50Z]     has_attachment: False
+[2026-04-11T16:02:50Z]     => pending, fetching full body...
+[2026-04-11T16:02:50Z]     => pending (Larry evaluates)
+[2026-04-11T16:02:50Z]   [198228e5c32e6759] info@evocsports.us | Getting Into Bike Commuting? 🚴‍♀️
+[2026-04-11T16:02:51Z]     has_attachment: False
+[2026-04-11T16:02:51Z]     => pending, fetching full body...
+[2026-04-11T16:02:51Z]     => pending (Larry evaluates)
+[2026-04-11T16:02:51Z]   [1981f616c5da261c] competitivecyclist@b.competitivecyclist.com | Footwear from Fox Racing & D3O®
+[2026-04-11T16:02:52Z]     has_attachment: False
+[2026-04-11T16:02:52Z]     => pending, fetching full body...
+[2026-04-11T16:02:52Z]     => pending (Larry evaluates)
+[2026-04-11T16:02:52Z]   [1981ddbf51daa9ba] noreply@trailforks.com | Add Trail Reports to Your Recent Mountain Bike Activity
+[2026-04-11T16:02:52Z]     has_attachment: False
+[2026-04-11T16:02:52Z]     => pending, fetching full body...
+[2026-04-11T16:02:53Z]     => pending (Larry evaluates)
+[2026-04-11T16:02:53Z]   [19819e022c188a84] info@mail.levi.com | Built for baggy days
+[2026-04-11T16:02:53Z]     has_attachment: False
+[2026-04-11T16:02:53Z]     => pending, fetching full body...
+[2026-04-11T16:02:53Z]     => pending (Larry evaluates)
+[2026-04-11T16:02:53Z] Wrote 20 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-11 16:02:53Z] === fetch.sh complete ===
+[2026-04-11 16:02:53Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

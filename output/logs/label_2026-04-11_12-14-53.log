@@ -1,0 +1,38 @@
+[2026-04-11 16:14:53Z] === label.sh started ===
+[2026-04-11 16:14:53Z] Auth OK
+[2026-04-11 16:14:54Z] Sanitize: 
+[2026-04-11 16:14:54Z] DEBUG: validation raw result: 'OK total=20 label=19 keep=1'
+[2026-04-11 16:14:54Z] approved.json validation: OK total=20 label=19 keep=1
+[2026-04-11 16:14:54Z] To label: 19  |  To keep: 1
+[2026-04-11 16:14:54Z] Applying label Label_2751606050804256082 to 19 threads...
+[2026-04-11 16:14:54Z]   1981084b604a79ed: Modified thread 1981084b604a79ed
+[2026-04-11 16:14:55Z]   198105bcb20920eb: Modified thread 198105bcb20920eb
+[2026-04-11 16:14:55Z]   19810264dd32c867: Modified thread 19810264dd32c867
+[2026-04-11 16:14:56Z]   1980f3f7fc04a0ae: Modified thread 1980f3f7fc04a0ae
+[2026-04-11 16:14:56Z]   1980eaa93732124e: Modified thread 1980eaa93732124e
+[2026-04-11 16:14:57Z]   1980e9e25afd3fa1: Modified thread 1980e9e25afd3fa1
+[2026-04-11 16:14:57Z]   1980e205ac6a8ab4: Modified thread 1980e205ac6a8ab4
+[2026-04-11 16:14:58Z]   1980b65478964aa2: Modified thread 1980b65478964aa2
+[2026-04-11 16:14:58Z]   1980a106a7bceb78: Modified thread 1980a106a7bceb78
+[2026-04-11 16:14:59Z]   198095881f2ab403: Modified thread 198095881f2ab403
+[2026-04-11 16:14:59Z]   19808cfb1e49da66: Modified thread 19808cfb1e49da66
+[2026-04-11 16:15:00Z]   19806074739e8f68: Modified thread 19806074739e8f68
+[2026-04-11 16:15:01Z]   1980605670b4e561: Modified thread 1980605670b4e561
+[2026-04-11 16:15:01Z]   198051fcdf70b38b: Modified thread 198051fcdf70b38b
+[2026-04-11 16:15:02Z]   198045633c146dbf: Modified thread 198045633c146dbf
+[2026-04-11 16:15:02Z]   19804263a32a9087: Modified thread 19804263a32a9087
+[2026-04-11 16:15:03Z]   197ffd3e9c4aaaa8: Modified thread 197ffd3e9c4aaaa8
+[2026-04-11 16:15:03Z]   197fc41070afa312: Modified thread 197fc41070afa312
+[2026-04-11 16:15:04Z]   197fbf42528d10aa: Modified thread 197fbf42528d10aa
+[2026-04-11 16:15:04Z] All labels applied successfully.
+[2026-04-11 16:15:04Z] CSV written: /home/thesa/.openclaw/workspace/larry-the-email-janitor/output/logs/results_2026-04-11_12-14-53.csv
+[2026-04-11 16:15:04Z] Updated evaluated_emails.log (+20 entries)
+[2026-04-11 16:15:04Z] Updated last_processed_email.txt: 2025/07/12 (earliest email in batch)
+[2026-04-11 16:15:04Z] Post-label recount — labeled: 19, kept: 1, label_failures: 0
+[2026-04-11 16:15:04Z] === label.sh complete ===
+[2026-04-11 16:15:04Z]   Total evaluated:      20
+[2026-04-11 16:15:04Z]   Labeled:              19
+[2026-04-11 16:15:04Z]   Kept:                 1
+[2026-04-11 16:15:04Z]   Label failures:       0
+[2026-04-11 16:15:04Z]   CSV:                  /home/thesa/.openclaw/workspace/larry-the-email-janitor/output/logs/results_2026-04-11_12-14-53.csv
+[2026-04-11 16:15:04Z]   Log:                  /home/thesa/.openclaw/workspace/larry-the-email-janitor/output/logs/label_2026-04-11_12-14-53.log

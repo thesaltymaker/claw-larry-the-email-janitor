@@ -1,0 +1,11 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+19d0d3034a009b4f,hello@jensonusa.com,SPECIALIZED ON SALE Up to 40% Off for a Limited Time,2026-03-20,review-for-delete,rule,promotional subject,ok
+19d0cee3479ea231,no-reply@marketing.lyftmail.com,Unlock more with Lyft and DashPass,2026-03-20,review-for-delete,larry,Lyft promotional email (not a ride receipt) with no transactional content,ok
+19d0bf505fe8ed7c,no_reply@communications.paypal.com,We're making some changes to our PayPal legal agreements,2026-03-20,review-for-delete,larry,Service notification from PayPal with no specific transaction data,ok
+19d075f86bf9c361,info@elevatecycling.com,This one won't wait.,2026-03-19,review-for-delete,larry,Promotional product email with no transactional content,ok
+19d074f3e99632fc,sales@kaliprotectives.com,Buy a Maya Full Face Child Helmet; Get Free Laguna Youth Glove*,2026-03-19,review-for-delete,larry,Promotional product email with no transactional content,ok
+19d06e962806947e,hello@jensonusa.com,Gear up for Sea Otter,2026-03-19,review-for-delete,larry,Promotional product email with no transactional content,ok
+19d0665ba8cfa4ac,info@email.meetup.com,Just scheduled: Woodshop Router (Members Only),2026-03-19,review-for-delete,rule,meetup sender domain,ok
+19d06373b7288c4c,info@email.meetup.com,Just scheduled: Workday - Make a Better Space!,2026-03-19,review-for-delete,rule,meetup sender domain,ok
+19d061d1f48cc90f,microcenter@email.microcenter.com,HyperX Cloud III Gaming Headset $69...12 Outlet Power Strip $39,2026-03-19,review-for-delete,larry,Promotional product email with no transactional content,ok
+19d0339084113d1f,worldofhyatt@loyalty.hyatt.com,Earn up to 60;000 Bonus Points Toward Future Stays,2026-03-18,review-for-delete,larry,Promotional loyalty program email with no transactional content,ok

@@ -1,0 +1,40 @@
+[2026-03-09 12:49:43Z] === label.sh started ===
+[2026-03-09 12:49:43Z] Auth OK
+[2026-03-09 12:49:43Z] Sanitize: SANITIZED: repaired approved.json (invalid escapes and/or unescaped quotes)
+[2026-03-09 12:49:43Z] approved.json validation: OK total=24 label=21 keep=3
+[2026-03-09 12:49:43Z] To label: 21  |  To keep: 3
+[2026-03-09 12:49:43Z] Applying label Label_2751606050804256082 to 21 threads...
+[2026-03-09 12:49:44Z]   16f3e71a90d7cc3c: Modified thread 16f3e71a90d7cc3c
+[2026-03-09 12:49:44Z]   16f2baef931f7175: Modified thread 16f2baef931f7175
+[2026-03-09 12:49:45Z]   16f2b0636565eccb: Modified thread 16f2b0636565eccb
+[2026-03-09 12:49:45Z]   16f2998bfe630e42: Modified thread 16f2998bfe630e42
+[2026-03-09 12:49:46Z]   16f28d39affae58b: Modified thread 16f28d39affae58b
+[2026-03-09 12:49:46Z]   16f261c46f23c077: Modified thread 16f261c46f23c077
+[2026-03-09 12:49:47Z]   16f235a0eaf55dc6: Modified thread 16f235a0eaf55dc6
+[2026-03-09 12:49:48Z]   16f231d7b6226a16: Modified thread 16f231d7b6226a16
+[2026-03-09 12:49:48Z]   16f1f3e14238c5aa: Modified thread 16f1f3e14238c5aa
+[2026-03-09 12:49:49Z]   16f1c228d8766942: Modified thread 16f1c228d8766942
+[2026-03-09 12:49:49Z]   16f1a6ecd7e5f110: Modified thread 16f1a6ecd7e5f110
+[2026-03-09 12:49:50Z]   16f1a335c11128d7: Modified thread 16f1a335c11128d7
+[2026-03-09 12:49:50Z]   16f18bb6ffc93317: Modified thread 16f18bb6ffc93317
+[2026-03-09 12:49:51Z]   16f16a318847c9d6: Modified thread 16f16a318847c9d6
+[2026-03-09 12:49:51Z]   16f168a912cfd1f9: Modified thread 16f168a912cfd1f9
+[2026-03-09 12:49:52Z]   16f148cee63ae0f5: Modified thread 16f148cee63ae0f5
+[2026-03-09 12:49:52Z]   16f12382e865747f: Modified thread 16f12382e865747f
+[2026-03-09 12:49:53Z]   16f1215f285e6631: Modified thread 16f1215f285e6631
+[2026-03-09 12:49:53Z]   16f11f4772f65c81: Modified thread 16f11f4772f65c81
+[2026-03-09 12:49:54Z]   16f113fabd4a7ed4: Modified thread 16f113fabd4a7ed4
+[2026-03-09 12:49:54Z]   16f103fabd4a7ed4: Google API error (404 notFound): Requested entity was not found.
+[2026-03-09 12:49:54Z] WARNING: possible failure for 16f103fabd4a7ed4
+[2026-03-09 12:49:54Z] WARNING: 1 threads may have failed:
+[2026-03-09 12:49:54Z]   - 16f103fabd4a7ed4
+[2026-03-09 12:49:54Z] CSV written: /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-09_08-49-43.csv
+[2026-03-09 12:49:54Z] Updated evaluated_emails.log (+24 entries)
+[2026-03-09 12:49:54Z] Updated last_processed_date.txt: 2019/12/16 (earliest email in batch)
+[2026-03-09 12:49:54Z] === label.sh complete ===
+[2026-03-09 12:49:54Z]   Total evaluated:      24
+[2026-03-09 12:49:54Z]   Labeled:              21
+[2026-03-09 12:49:54Z]   Kept:                 3
+[2026-03-09 12:49:54Z]   Label failures:       1
+[2026-03-09 12:49:54Z]   CSV:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-09_08-49-43.csv
+[2026-03-09 12:49:54Z]   Log:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/label_2026-03-09_08-49-43.log

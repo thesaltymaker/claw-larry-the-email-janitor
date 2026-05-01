@@ -1,0 +1,27 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+18c884a5b3a53d2d,larry,promotional email with no transactional content,,review-for-delete,,,ok
+18c881888bb32335,larry,promotional email with no transactional content,,review-for-delete,,,ok
+18c87f85252b11b4,larry,promotional email with no transactional content,,review-for-delete,,,ok
+18c87f5468ec63a7,larry,promotional email with no transactional content,,review-for-delete,,,ok
+18c8449ee5392e40,pre_filter,soundcloud sender,,review-for-delete,,,ok
+18c82ed489403b1b,larry,promotional email with no transactional content,,review-for-delete,,,ok
+18c7e21d25fc9e5a,larry,promotional email with no transactional content,,review-for-delete,,,ok
+18c7dd5292d67069,pre_filter,meetup sender,,review-for-delete,,,ok
+18c7de3c1e7ce58c,larry,promotional email with no transactional content,,review-for-delete,,,ok
+18c7dd5292d67069,pre_filter,meetup sender,,review-for-delete,,,ok
+18c7d4ae1112257f,larry,promotional email with no transactional content,,review-for-delete,,,ok
+18c7a6234a3e2f5a,larry,promotional email with no transactional content,,review-for-delete,,,ok
+18c78cfe31d3c933,pre_filter,meetup sender,,review-for-delete,,,ok
+18c7323009783919,larry,promotional email with no transactional content,,review-for-delete,,,ok
+18c702db3599d1ee,pre_filter,meetup sender,,review-for-delete,,,ok
+18c6ec94d8486477,larry,promotional email with no transactional content,,review-for-delete,,,ok
+18c6b0a0239b9d53,pre_filter,meetup sender,,review-for-delete,,,ok
+18c6991db3c876d5,larry,promotional email with no transactional content,,review-for-delete,,,ok
+18c6957e48d871d4,larry,promotional email with no transactional content,,review-for-delete,,,ok
+18c690d11a6991fd,larry,promotional email with no transactional content,,review-for-delete,,,ok
+18c65c63ea830167,pre_filter,meetup sender,,review-for-delete,,,ok
+18c651a1cc9059b9,pre_filter,meetup event subject,,review-for-delete,,,ok
+18c64d77b46ffa3c,pre_filter,promotional subject,,review-for-delete,,,ok
+18c876ca979788a6,pre_filter,personal category label,,keep,,,n/a
+18c73ef437578085,pre_filter,order in subject,,keep,,,n/a
+18c644b9c6bbdc58,pre_filter,confirmation/booking number found in body,,keep,,,n/a

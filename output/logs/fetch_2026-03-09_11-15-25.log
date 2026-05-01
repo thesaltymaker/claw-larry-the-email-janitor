@@ -1,0 +1,93 @@
+[2026-03-09 15:15:25Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-09 15:15:25Z] Using last_processed_date: 2025/12/16
+[2026-03-09 15:15:25Z] Cutoff date (normalised): 2025/12/16
+[2026-03-09 15:15:25Z] Searching Gmail: before:2025/12/16 --max 25
+[2026-03-09 15:15:26Z] Parsed 25 new emails to evaluate
+[2026-03-09 15:15:26Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-09T15:15:26Z]   [19b15b93907f984d] info@email.meetup.com | 📅 Just scheduled: Family Open Make Day
+[2026-03-09T15:15:27Z]     has_attachment: False
+[2026-03-09T15:15:27Z]     => label (meetup sender)
+[2026-03-09T15:15:27Z]   [19afeef6e77e8f3e] info@email.meetup.com | 📅 Just scheduled: Make a Wooden Kumiko Christmas Ornament (Members Onl
+[2026-03-09T15:15:27Z]     has_attachment: False
+[2026-03-09T15:15:27Z]     => label (meetup sender)
+[2026-03-09T15:15:27Z]   [19afedf7501849a8] info@email.meetup.com | 📅 Just scheduled: Woodshop Safety (Members Only)
+[2026-03-09T15:15:28Z]     has_attachment: False
+[2026-03-09T15:15:28Z]     => label (meetup sender)
+[2026-03-09T15:15:28Z]   [19af48aa927c80cd] info@email.meetup.com | 📅 Just scheduled: Machine Shop Lathe 101 (Members Only)
+[2026-03-09T15:15:28Z]     has_attachment: False
+[2026-03-09T15:15:28Z]     => label (meetup sender)
+[2026-03-09T15:15:28Z]   [19af43f979f0717e] no-reply@twitch.tv | Your Twitch Account - Successful Log-in
+[2026-03-09T15:15:28Z]     has_attachment: False
+[2026-03-09T15:15:28Z]     => keep (personal category label)
+[2026-03-09T15:15:28Z]   [19aee2d6533a6cba] info@email.meetup.com | 📅 Just scheduled: Feb 2026 Homebrew Hillsborough: Rapid7
+[2026-03-09T15:15:29Z]     has_attachment: False
+[2026-03-09T15:15:29Z]     => label (meetup sender)
+[2026-03-09T15:15:29Z]   [19ae9bdb04d9e080] info@email.meetup.com | 📅 Just scheduled: Woodshop Tool Sign Off-Jointer, Planer, & Bandsaw (M
+[2026-03-09T15:15:29Z]     has_attachment: False
+[2026-03-09T15:15:29Z]     => label (meetup sender)
+[2026-03-09T15:15:29Z]   [19ad1cc4d0476bfd] thesaltymaker@gmail.com | Cutting Board 101 Class 11-29-2025 Payment Request
+[2026-03-09T15:15:29Z]     has_attachment: False
+[2026-03-09T15:15:29Z]     => keep (personal category label)
+[2026-03-09T15:15:29Z]   [19ad1c76d0d0177a] thesaltymaker@gmail.com | Led sign class 11-22-2025 Payment Request
+[2026-03-09T15:15:30Z]     has_attachment: False
+[2026-03-09T15:15:30Z]     => keep (personal category label)
+[2026-03-09T15:15:30Z]   [19ad1bdc8032e04e] thesaltymaker@gmail.com | BJP class 11 13 2025
+[2026-03-09T15:15:30Z]     has_attachment: False
+[2026-03-09T15:15:30Z]     => keep (personal category label)
+[2026-03-09T15:15:30Z]   [19a94b24ae3a2c67] no-reply@marketing.lyftmail.com | Life hack: Low-stress airport rides
+[2026-03-09T15:15:31Z]     has_attachment: False
+[2026-03-09T15:15:31Z]     => pending, fetching full body...
+[2026-03-09T15:15:31Z]     => pending (Larry evaluates)
+[2026-03-09T15:15:31Z]   [19a93b16790aad3e] info@mail.levi.com | Something big is coming
+[2026-03-09T15:15:31Z]     has_attachment: False
+[2026-03-09T15:15:31Z]     => pending, fetching full body...
+[2026-03-09T15:15:32Z]     => pending (Larry evaluates)
+[2026-03-09T15:15:32Z]   [19a91e980eea36a5] info@evocsports.us | Chill Out & Save: 20% Off All Winter Gear!
+[2026-03-09T15:15:32Z]     has_attachment: False
+[2026-03-09T15:15:32Z]     => label (promotional subject)
+[2026-03-09T15:15:32Z]   [19a8f559934002fc] edwardw@roadid.com | The Clock’s Ticking: 50% OFF Ends at 10PM!
+[2026-03-09T15:15:33Z]     has_attachment: False
+[2026-03-09T15:15:33Z]     => label (promotional subject)
+[2026-03-09T15:15:33Z]   [19a8f0307dd46876] hello@jensonusa.com | NEW BLACK FRIDAY BRAND SALES JUST DROPPED
+[2026-03-09T15:15:33Z]     has_attachment: False
+[2026-03-09T15:15:33Z]     => pending, fetching full body...
+[2026-03-09T15:15:33Z]     => pending (Larry evaluates)
+[2026-03-09T15:15:33Z]   [19a8e79182047b1f] edwardw@roadid.com | 🚨 Our BIGGEST Offer of the Season is LIVE
+[2026-03-09T15:15:34Z]     has_attachment: False
+[2026-03-09T15:15:34Z]     => pending, fetching full body...
+[2026-03-09T15:15:34Z]     => pending (Larry evaluates)
+[2026-03-09T15:15:34Z]   [19a8da8069ca9241] no-reply@email.alltrails.com | Pssst 👀 Want 30% off?
+[2026-03-09T15:15:34Z]     has_attachment: False
+[2026-03-09T15:15:34Z]     => label (promotional subject)
+[2026-03-09T15:15:34Z]   [19a8d96b13955785] worldofhyatt@loyalty.hyatt.com | Turn Limited-Time Cyber Savings Into Worldwide Adventure
+[2026-03-09T15:15:35Z]     has_attachment: False
+[2026-03-09T15:15:35Z]     => pending, fetching full body...
+[2026-03-09T15:15:35Z]     => pending (Larry evaluates)
+[2026-03-09T15:15:35Z]   [19a88f114dd1706b] info@mail.levi.com | Make your move
+[2026-03-09T15:15:36Z]     has_attachment: False
+[2026-03-09T15:15:36Z]     => pending, fetching full body...
+[2026-03-09T15:15:36Z]     => pending (Larry evaluates)
+[2026-03-09T15:15:36Z]   [19a8877bea3bd7d3] hello@jensonusa.com | You're the best! 🚴
+[2026-03-09T15:15:36Z]     has_attachment: False
+[2026-03-09T15:15:36Z]     => pending, fetching full body...
+[2026-03-09T15:15:37Z]     => pending (Larry evaluates)
+[2026-03-09T15:15:37Z]   [19a84c45227e852e] worldofhyatt@loyalty.hyatt.com | Last Chance to Earn 2X Tier-Qualifying Night Credits + up to 60,000 Bo
+[2026-03-09T15:15:37Z]     has_attachment: False
+[2026-03-09T15:15:37Z]     => label (promotional subject)
+[2026-03-09T15:15:37Z]   [19a82e7700023190] microcenter@email.microcenter.com | Early Black Friday Deals 11/14-11/16!
+[2026-03-09T15:15:37Z]     has_attachment: False
+[2026-03-09T15:15:37Z]     => pending, fetching full body...
+[2026-03-09T15:15:38Z]     => pending (Larry evaluates)
+[2026-03-09T15:15:38Z]   [19a82753affe4dc6] edwardw@roadid.com | Clear your schedule. Seriously.
+[2026-03-09T15:15:38Z]     has_attachment: False
+[2026-03-09T15:15:38Z]     => pending, fetching full body...
+[2026-03-09T15:15:39Z]     => pending (Larry evaluates)
+[2026-03-09T15:15:39Z]   [19a8235a0749ef57] no-reply@cc.yahoo.com | Passkey created for your Yahoo account
+[2026-03-09T15:15:39Z]     has_attachment: False
+[2026-03-09T15:15:39Z]     => keep (personal category label)
+[2026-03-09T15:15:39Z]   [19a7fe06cef27aa5] sales@kaliprotectives.com | Still thinking about that helmet? It’s 30% off for Black Friday.
+[2026-03-09T15:15:40Z]     has_attachment: False
+[2026-03-09T15:15:40Z]     => label (promotional subject)
+[2026-03-09T15:15:40Z] Wrote 25 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-09 15:15:40Z] === fetch.sh complete ===
+[2026-03-09 15:15:40Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

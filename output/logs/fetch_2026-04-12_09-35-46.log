@@ -1,0 +1,78 @@
+[2026-04-12 13:35:46Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-12 13:35:46Z] Using last_processed_email: 2026/04/05
+[2026-04-12 13:35:46Z] Cutoff date (normalised): 2026/04/05
+[2026-04-12 13:35:46Z] Searching Gmail: before:2026/04/05 --max 50
+[2026-04-12 13:35:48Z] Parsed 19 new emails to evaluate
+[2026-04-12 13:35:48Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-12T13:35:48Z]   [19d560d38032b338] info@mail.levi.com | Tees & sweatshirts from the archives
+[2026-04-12T13:35:48Z]     has_attachment: False
+[2026-04-12T13:35:48Z]     => pending, fetching full body...
+[2026-04-12T13:35:48Z]     => pending (Larry evaluates)
+[2026-04-12T13:35:48Z]   [19d4dea49eb1de61] info@email.meetup.com | 📅 Just scheduled: Apr 2026 Homebrew Hillsborough: Pikmykid
+[2026-04-12T13:35:49Z]     has_attachment: False
+[2026-04-12T13:35:49Z]     => label (meetup sender domain)
+[2026-04-12T13:35:49Z]   [19d4d5a21a61993c] worldofhyatt@loyalty.hyatt.com | Your Account Summary—Go Off the Beaten Path With World of Hyatt
+[2026-04-12T13:35:49Z]     has_attachment: False
+[2026-04-12T13:35:49Z]     => pending, fetching full body...
+[2026-04-12T13:35:49Z]     => pending (Larry evaluates)
+[2026-04-12T13:35:49Z]   [19d4bf55df8fd566] info@mail.levi.com | Levi’s® Workwear gets lighter
+[2026-04-12T13:35:50Z]     has_attachment: False
+[2026-04-12T13:35:50Z]     => pending, fetching full body...
+[2026-04-12T13:35:50Z]     => pending (Larry evaluates)
+[2026-04-12T13:35:50Z]   [19d4ba5384d60da3] alerts@notifications.soundcloud.com | New Release 🔥
+[2026-04-12T13:35:51Z]     has_attachment: False
+[2026-04-12T13:35:51Z]     => label (soundcloud sender domain)
+[2026-04-12T13:35:51Z]   [19d2b240dc8aae59] hello@jensonusa.com | Gravity Has a New Boss — Fox Drops the new 38 & 40
+[2026-04-12T13:35:51Z]     has_attachment: False
+[2026-04-12T13:35:51Z]     => pending, fetching full body...
+[2026-04-12T13:35:51Z]     => pending (Larry evaluates)
+[2026-04-12T13:35:51Z]   [19d2aec157d2e7c2] no-reply@email.alltrails.com | Showing trail managers some love 💚
+[2026-04-12T13:35:52Z]     has_attachment: False
+[2026-04-12T13:35:52Z]     => pending, fetching full body...
+[2026-04-12T13:35:52Z]     => pending (Larry evaluates)
+[2026-04-12T13:35:52Z]   [19d2a2ac2ed769d9] microcenter@email.microcenter.com | WD Elements 2TB Portable Hard Drive $89...Logitech MK270 Keyboard & Mo
+[2026-04-12T13:35:52Z]     has_attachment: False
+[2026-04-12T13:35:52Z]     => pending, fetching full body...
+[2026-04-12T13:35:53Z]     => pending (Larry evaluates)
+[2026-04-12T13:35:53Z]   [19d10cf9439eab30] info@email.meetup.com | 📅 Just scheduled: Intro to 3D Modeling with FreeCAD (Members only)
+[2026-04-12T13:35:53Z]     has_attachment: False
+[2026-04-12T13:35:53Z]     => label (meetup sender domain)
+[2026-04-12T13:35:53Z]   [19d0dd401d5c02af] info@email.meetup.com | 📅 Just scheduled: Let's Learn to Turn Pens!
+[2026-04-12T13:35:53Z]     has_attachment: False
+[2026-04-12T13:35:53Z]     => label (meetup sender domain)
+[2026-04-12T13:35:53Z]   [19d01fe075a764dd] no-reply@email.alltrails.com | We’re headed to Canada
+[2026-04-12T13:35:54Z]     has_attachment: False
+[2026-04-12T13:35:54Z]     => pending, fetching full body...
+[2026-04-12T13:35:54Z]     => pending (Larry evaluates)
+[2026-04-12T13:35:54Z]   [19d01fc35215b2c4] sales@kaliprotectives.com | See More. Ride Better. 🥽
+[2026-04-12T13:35:55Z]     has_attachment: False
+[2026-04-12T13:35:55Z]     => pending, fetching full body...
+[2026-04-12T13:35:55Z]     => pending (Larry evaluates)
+[2026-04-12T13:35:55Z]   [19cfe91eed33dc7a] bikefoolery@gmail.com | 
+[2026-04-12T13:35:55Z]     WARNING: metadata fetch failed for 19cfe91eed33dc7a: Expecting value: line 1 column 1 (char 0)
+[2026-04-12T13:35:55Z]     => pending, fetching full body...
+[2026-04-12T13:35:56Z]     => WARNING: empty body response, leaving as pending
+[2026-04-12T13:35:56Z]   [19cf2ff7c6bd4c10] info@mail.levi.com | Ends tomorrow! 30% off + free shipping
+[2026-04-12T13:35:56Z]     has_attachment: False
+[2026-04-12T13:35:56Z]     => label (promotional subject)
+[2026-04-12T13:35:56Z]   [19cf24e4524863dd] hello@jensonusa.com | NEW Cannondale CAAD14: Pure Alloy Speed
+[2026-04-12T13:35:56Z]     has_attachment: False
+[2026-04-12T13:35:56Z]     => pending, fetching full body...
+[2026-04-12T13:35:57Z]     => pending (Larry evaluates)
+[2026-04-12T13:35:57Z]   [19cf11d19bf025a6] no-reply@lyftmail.com | Your ride with Yunior on March 15
+[2026-04-12T13:35:57Z]     has_attachment: False
+[2026-04-12T13:35:57Z]     => keep (ride receipt)
+[2026-04-12T13:35:57Z]   [19cd438c1cd110ec] hello@jensonusa.com | Spring forward into savings with more hours to ride. 🚵
+[2026-04-12T13:35:57Z]     has_attachment: False
+[2026-04-12T13:35:57Z]     => pending, fetching full body...
+[2026-04-12T13:35:58Z]     => pending (Larry evaluates)
+[2026-04-12T13:35:58Z]   [19cd3c9402c37283] info@mail.levi.com | Shop the sale before everyone else
+[2026-04-12T13:35:58Z]     has_attachment: False
+[2026-04-12T13:35:58Z]     => pending, fetching full body...
+[2026-04-12T13:35:58Z]     => pending (Larry evaluates)
+[2026-04-12T13:35:58Z]   [19cd39daf484d074] info@email.meetup.com | 📅 Just scheduled: Woodshop Router (Members Only)
+[2026-04-12T13:35:59Z]     has_attachment: False
+[2026-04-12T13:35:59Z]     => label (meetup sender domain)
+[2026-04-12T13:35:59Z] Wrote 19 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-12 13:35:59Z] === fetch.sh complete ===
+[2026-04-12 13:35:59Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

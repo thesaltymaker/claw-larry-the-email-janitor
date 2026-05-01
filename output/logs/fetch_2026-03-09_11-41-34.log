@@ -1,0 +1,100 @@
+[2026-03-09 15:41:34Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-09 15:41:34Z] Using last_processed_date: 2025/11/04
+[2026-03-09 15:41:34Z] Cutoff date (normalised): 2025/11/04
+[2026-03-09 15:41:34Z] Searching Gmail: before:2025/11/04 --max 25
+[2026-03-09 15:41:35Z] Parsed 25 new emails to evaluate
+[2026-03-09 15:41:35Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-09T15:41:35Z]   [19a4bbad2b58faf6] no-reply@lyftmail.com | Your ride with Barekzai on November 3
+[2026-03-09T15:41:35Z]     has_attachment: False
+[2026-03-09T15:41:35Z]     => keep (ride receipt)
+[2026-03-09T15:41:35Z]   [19a4a26e36e867a0] info@mail.levi.com | Sign Up, Scratch Off, Save 🤑
+[2026-03-09T15:41:36Z]     has_attachment: False
+[2026-03-09T15:41:36Z]     => pending, fetching full body...
+[2026-03-09T15:41:36Z]     => pending (Larry evaluates)
+[2026-03-09T15:41:36Z]   [19a49ce9eea7f60c] edwardw@roadid.com | Your fall favorites are fading fast.
+[2026-03-09T15:41:37Z]     has_attachment: False
+[2026-03-09T15:41:37Z]     => pending, fetching full body...
+[2026-03-09T15:41:37Z]     => pending (Larry evaluates)
+[2026-03-09T15:41:37Z]   [19a45ee0edcb8254] info@mail.levi.com | Don't forget a jacket
+[2026-03-09T15:41:37Z]     has_attachment: False
+[2026-03-09T15:41:37Z]     => pending, fetching full body...
+[2026-03-09T15:41:38Z]     => pending (Larry evaluates)
+[2026-03-09T15:41:38Z]   [19a458c1af1b1ce7] no-reply@email.alltrails.com | New! AllTrails × Stio fall trailwear is here
+[2026-03-09T15:41:38Z]     has_attachment: False
+[2026-03-09T15:41:38Z]     => pending, fetching full body...
+[2026-03-09T15:41:38Z]     => pending (Larry evaluates)
+[2026-03-09T15:41:38Z]   [19a44ff635900cf4] 18136932404.12345012686.T6rHKQrFrx@txt.voice.google.com | New text message from (234) 501-2686
+[2026-03-09T15:41:39Z]     has_attachment: False
+[2026-03-09T15:41:39Z]     => keep (SMS carrier gateway sender)
+[2026-03-09T15:41:39Z]   [19a44a9596362f33] edwardw@roadid.com | Final hours: 31% OFF disappears at midnight.
+[2026-03-09T15:41:39Z]     has_attachment: False
+[2026-03-09T15:41:39Z]     => label (promotional subject)
+[2026-03-09T15:41:39Z]   [19a43eeb4ea8b247] news@specialized.com | Your Monthly Ride Activity Is Here
+[2026-03-09T15:41:40Z]     has_attachment: False
+[2026-03-09T15:41:40Z]     => pending, fetching full body...
+[2026-03-09T15:41:40Z]     => pending (Larry evaluates)
+[2026-03-09T15:41:40Z]   [19a409456f4cf374] info@mail.levi.com | Layers on layers
+[2026-03-09T15:41:40Z]     has_attachment: False
+[2026-03-09T15:41:40Z]     => pending, fetching full body...
+[2026-03-09T15:41:41Z]     => pending (Larry evaluates)
+[2026-03-09T15:41:41Z]   [19a3f4cffc011758] edwardw@roadid.com | Something wicked (and 31% OFF) this way comes.
+[2026-03-09T15:41:41Z]     has_attachment: False
+[2026-03-09T15:41:41Z]     => label (promotional subject)
+[2026-03-09T15:41:41Z]   [19a3e3bc0586f0b5] sales@kaliprotectives.com | Black Friday - 30% Off Sitewide Until Cyber Monday
+[2026-03-09T15:41:42Z]     has_attachment: False
+[2026-03-09T15:41:42Z]     => label (promotional subject)
+[2026-03-09T15:41:42Z]   [19a3cb8b73975620] edwardw@roadid.com | BOO! 31% OFF is here 👻
+[2026-03-09T15:41:42Z]     has_attachment: False
+[2026-03-09T15:41:42Z]     => label (promotional subject)
+[2026-03-09T15:41:42Z]   [19a3c36e243fc84c] hello@jensonusa.com | NEW ARRIVALS: Camp Chef & Pedals by Wolf Tooth & Look
+[2026-03-09T15:41:42Z]     has_attachment: False
+[2026-03-09T15:41:42Z]     => pending, fetching full body...
+[2026-03-09T15:41:43Z]     => pending (Larry evaluates)
+[2026-03-09T15:41:43Z]   [19a3b710db284c1f] info@mail.levi.com | Layers on layers
+[2026-03-09T15:41:43Z]     has_attachment: False
+[2026-03-09T15:41:43Z]     => pending, fetching full body...
+[2026-03-09T15:41:44Z]     => pending (Larry evaluates)
+[2026-03-09T15:41:44Z]   [19a3a26fc4216a77] edwardw@roadid.com | Enter if you dare: 31% OFF is live 👻
+[2026-03-09T15:41:44Z]     has_attachment: False
+[2026-03-09T15:41:44Z]     => label (promotional subject)
+[2026-03-09T15:41:44Z]   [19a3a25ebfae4629] info@evocsports.us | Protect What You Ride – with the New EVOC Bike Travel Essentials
+[2026-03-09T15:41:44Z]     has_attachment: False
+[2026-03-09T15:41:44Z]     => pending, fetching full body...
+[2026-03-09T15:41:45Z]     => pending (Larry evaluates)
+[2026-03-09T15:41:45Z]   [19a36efd6615f568] hello@jensonusa.com | POC On Sale — Up to 50% Off Performance and Protection
+[2026-03-09T15:41:45Z]     has_attachment: False
+[2026-03-09T15:41:45Z]     => label (promotional subject)
+[2026-03-09T15:41:45Z]   [19a35f534acdb965] info@elevatecycling.com | Trick’s on you if you wait 🎃
+[2026-03-09T15:41:45Z]     has_attachment: False
+[2026-03-09T15:41:45Z]     => pending, fetching full body...
+[2026-03-09T15:41:46Z]     => pending (Larry evaluates)
+[2026-03-09T15:41:46Z]   [19a356f4c677f090] microcenter@email.microcenter.com | SanDisk Creator Phone 2TB USB SSD $155 with Member Pricing
+[2026-03-09T15:41:46Z]     has_attachment: False
+[2026-03-09T15:41:46Z]     => pending, fetching full body...
+[2026-03-09T15:41:47Z]     => pending (Larry evaluates)
+[2026-03-09T15:41:47Z]   [19a35011b372d3df] edwardw@roadid.com | Do NOT shop today. The haunt begins tomorrow.
+[2026-03-09T15:41:47Z]     has_attachment: False
+[2026-03-09T15:41:47Z]     => pending, fetching full body...
+[2026-03-09T15:41:47Z]     => pending (Larry evaluates)
+[2026-03-09T15:41:47Z]   [19a3196f9b0810fb] worldofhyatt@loyalty.hyatt.com | Your Account Summary—From Business to Beach, Maximize Every Stay
+[2026-03-09T15:41:48Z]     has_attachment: False
+[2026-03-09T15:41:48Z]     => pending, fetching full body...
+[2026-03-09T15:41:48Z]     => pending (Larry evaluates)
+[2026-03-09T15:41:48Z]   [19a3057392694e22] team@dndbeyond.com | Updates to our Terms of Service and Privacy Notice
+[2026-03-09T15:41:48Z]     has_attachment: False
+[2026-03-09T15:41:48Z]     => pending, fetching full body...
+[2026-03-09T15:41:49Z]     => pending (Larry evaluates)
+[2026-03-09T15:41:49Z]   [19a2dc0c0d7ab2a6] worldofhyatt@loyalty.hyatt.com | Save 20% on Points—and Enjoy Free Nights Sooner
+[2026-03-09T15:41:49Z]     has_attachment: False
+[2026-03-09T15:41:49Z]     => pending, fetching full body...
+[2026-03-09T15:41:50Z]     => pending (Larry evaluates)
+[2026-03-09T15:41:50Z]   [19a2d0088efb5722] info@announcements.soundcloud.com | Weekly Download: Spooky Season Essentials, Plus Get to Know Ascending 
+[2026-03-09T15:41:50Z]     has_attachment: False
+[2026-03-09T15:41:50Z]     => label (soundcloud sender)
+[2026-03-09T15:41:50Z]   [19a2c8ec2ee9ec20] no-reply@email.alltrails.com | AllTrails x Momofuku: Trail-ready noodles for your next hike
+[2026-03-09T15:41:50Z]     has_attachment: False
+[2026-03-09T15:41:50Z]     => pending, fetching full body...
+[2026-03-09T15:41:51Z]     => pending (Larry evaluates)
+[2026-03-09T15:41:51Z] Wrote 25 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-09 15:41:51Z] === fetch.sh complete ===
+[2026-03-09 15:41:51Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

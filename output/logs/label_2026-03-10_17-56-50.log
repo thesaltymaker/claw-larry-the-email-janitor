@@ -1,0 +1,3 @@
+[2026-03-10 21:56:50Z] === label.sh started ===
+[2026-03-10 21:56:51Z] Auth OK
+[2026-03-10 21:56:51Z] ERROR: approved.json could not be repaired: Expecting property name enclosed in double quotes: line 58 column 6 (char 1988)

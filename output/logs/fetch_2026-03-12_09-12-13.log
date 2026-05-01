@@ -1,0 +1,74 @@
+[2026-03-12 13:12:13Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-12 13:12:13Z] Using last_processed_email: 2025/01/08
+[2026-03-12 13:12:13Z] Cutoff date (normalised): 2025/01/08
+[2026-03-12 13:12:13Z] Searching Gmail: before:2025/01/08 --max 20
+[2026-03-12 13:12:14Z] Parsed 20 new emails to evaluate
+[2026-03-12 13:12:14Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-12T13:12:14Z]   [1944213df3735535] Mary.Metry@hyatt.com | Greetings from Hyatt Regency Reston
+[2026-03-12T13:12:14Z]     has_attachment: False
+[2026-03-12T13:12:14Z]     => keep (personal category label)
+[2026-03-12T13:12:14Z]   [19437b3e43487a70] alssportinggoods@pr.alssportinggoods.emailpowerreviews.com | Review your purchase from Als.com
+[2026-03-12T13:12:14Z]     has_attachment: False
+[2026-03-12T13:12:14Z]     => keep (order in subject)
+[2026-03-12T13:12:14Z]   [1942de5b32432895] thesaltymaker@gmail.com | Shady bench tactics while mortising
+[2026-03-12T13:12:15Z]     has_attachment: False
+[2026-03-12T13:12:15Z]     => keep (personal category label)
+[2026-03-12T13:12:15Z]   [1942907e9cd1c438] thesaltymaker@gmail.com | Sawstop brake cartridge
+[2026-03-12T13:12:15Z]     has_attachment: False
+[2026-03-12T13:12:15Z]     => keep (personal category label)
+[2026-03-12T13:12:15Z]   [1942902a6cc685b1] thesaltymaker@gmail.com | Sawstop intermittent red light
+[2026-03-12T13:12:15Z]     has_attachment: False
+[2026-03-12T13:12:15Z]     => keep (personal category label)
+[2026-03-12T13:12:15Z]   [194235c1aa428de7] info@mail.levi.com | Styles to go with your resolutions
+[2026-03-12T13:12:16Z]     has_attachment: False
+[2026-03-12T13:12:16Z]     => pending, fetching full body...
+[2026-03-12T13:12:16Z]     => pending (Larry evaluates)
+[2026-03-12T13:12:16Z]   [1941e1c12a71e1e8] alssportinggoods@pr.alssportinggoods.emailpowerreviews.com | Review your purchase from Als.com
+[2026-03-12T13:12:17Z]     has_attachment: False
+[2026-03-12T13:12:17Z]     => keep (order in subject)
+[2026-03-12T13:12:17Z]   [1941dcc7837ada9b] newsletter@news.geocaching.com | Confirmed souvenir moments in 2025
+[2026-03-12T13:12:17Z]     has_attachment: False
+[2026-03-12T13:12:17Z]     => keep (confirmation keyword in subject)
+[2026-03-12T13:12:17Z]   [1941cef40be5036a] competitivecyclist@b.competitivecyclist.com | New Year’s cheers! Up to 50% off sale
+[2026-03-12T13:12:17Z]     has_attachment: False
+[2026-03-12T13:12:17Z]     => label (promotional subject)
+[2026-03-12T13:12:17Z]   [1941a08d96480a0e] competitivecyclist@b.competitivecyclist.com | The little things that keep the heat
+[2026-03-12T13:12:18Z]     has_attachment: False
+[2026-03-12T13:12:18Z]     => pending, fetching full body...
+[2026-03-12T13:12:18Z]     => pending (Larry evaluates)
+[2026-03-12T13:12:18Z]   [194190db811f524d] info@mail.levi.com | 2024’s greatest hits
+[2026-03-12T13:12:18Z]     has_attachment: False
+[2026-03-12T13:12:18Z]     => pending, fetching full body...
+[2026-03-12T13:12:19Z]     => pending (Larry evaluates)
+[2026-03-12T13:12:19Z]   [194059ffcec09243] no-reply@twitch.tv | Your Twitch Account - Successful Log-in
+[2026-03-12T13:12:19Z]     has_attachment: False
+[2026-03-12T13:12:19Z]     => keep (personal category label)
+[2026-03-12T13:12:19Z]   [194050f09141a571] no-reply@marketing.lyftmail.com | Oh, heyyy. Here's 30% off 1 ride 🤩
+[2026-03-12T13:12:19Z]     has_attachment: False
+[2026-03-12T13:12:19Z]     => label (promotional subject)
+[2026-03-12T13:12:20Z]   [19403a4cb0fc55a9] no-reply@marketing.lyftmail.com | Claim 30% off your next ride before it's gone
+[2026-03-12T13:12:20Z]     has_attachment: False
+[2026-03-12T13:12:20Z]     => label (promotional subject)
+[2026-03-12T13:12:20Z]   [1940330c89881e8a] neopro@neoprocycling.com | 🎁Boxing Day Sale is LIVE!
+[2026-03-12T13:12:20Z]     has_attachment: False
+[2026-03-12T13:12:20Z]     => pending, fetching full body...
+[2026-03-12T13:12:21Z]     => pending (Larry evaluates)
+[2026-03-12T13:12:21Z]   [194031731e2f6870] competitivecyclist@b.competitivecyclist.com | ❗Today only: 20% off Lake❗
+[2026-03-12T13:12:21Z]     has_attachment: False
+[2026-03-12T13:12:21Z]     => label (promotional subject)
+[2026-03-12T13:12:21Z]   [193f03f191ab23e9] thesaltymaker@gmail.com | DnD group day two
+[2026-03-12T13:12:21Z]     has_attachment: False
+[2026-03-12T13:12:21Z]     => keep (personal category label)
+[2026-03-12T13:12:21Z]   [193ebfa6e59782a1] no-reply@twitch.tv | Your Twitch Account - Successful Log-in
+[2026-03-12T13:12:22Z]     has_attachment: False
+[2026-03-12T13:12:22Z]     => keep (personal category label)
+[2026-03-12T13:12:22Z]   [193ebb1d7b6c37fa] competitivecyclist@b.competitivecyclist.com | Gift Certificates ranging from $25 to $3,000
+[2026-03-12T13:12:22Z]     has_attachment: False
+[2026-03-12T13:12:22Z]     => pending, fetching full body...
+[2026-03-12T13:12:22Z]     => pending (Larry evaluates)
+[2026-03-12T13:12:22Z]   [193eb2431753b9fd] thesaltymaker@gmail.com | DnD characters are born
+[2026-03-12T13:12:23Z]     has_attachment: False
+[2026-03-12T13:12:23Z]     => keep (personal category label)
+[2026-03-12T13:12:23Z] Wrote 20 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-12 13:12:23Z] === fetch.sh complete ===
+[2026-03-12 13:12:23Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

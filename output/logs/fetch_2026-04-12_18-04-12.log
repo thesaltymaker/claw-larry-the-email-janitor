@@ -1,0 +1,205 @@
+[2026-04-12 22:04:12Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-12 22:04:12Z] Using last_processed_email: 2022/05/05
+[2026-04-12 22:04:12Z] Cutoff date (normalised): 2022/05/05
+[2026-04-12 22:04:12Z] Searching Gmail: before:2022/05/05 --max 50
+[2026-04-12 22:04:13Z] Parsed 50 new emails to evaluate
+[2026-04-12 22:04:13Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-12T22:04:13Z]   [18090e48d92d4e9e] no-reply@twitch.tv | HammysHangout is live: Cooking Strim !
+[2026-04-12T22:04:13Z]     has_attachment: False
+[2026-04-12T22:04:13Z]     => pending, fetching full body...
+[2026-04-12T22:04:14Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:14Z]   [1808fd23098a4148] no-reply@twitch.tv | WBPL76 is live: WBPL-76 is on the air!
+[2026-04-12T22:04:14Z]     has_attachment: False
+[2026-04-12T22:04:14Z]     => pending, fetching full body...
+[2026-04-12T22:04:14Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:14Z]   [1808c753526204a8] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Wrestling!
+[2026-04-12T22:04:15Z]     has_attachment: False
+[2026-04-12T22:04:15Z]     => pending, fetching full body...
+[2026-04-12T22:04:15Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:15Z]   [1808c5f1b4caa7d8] no-reply@twitch.tv | WBPL76 is live: WBPL-76 is on the air!
+[2026-04-12T22:04:15Z]     has_attachment: False
+[2026-04-12T22:04:15Z]     => pending, fetching full body...
+[2026-04-12T22:04:16Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:16Z]   [1808bd54145f40ab] info@meetup.com | See you at: Make a WiFi Valet using Near Field Communications (NFC) Te
+[2026-04-12T22:04:16Z]     has_attachment: False
+[2026-04-12T22:04:16Z]     => label (meetup sender domain)
+[2026-04-12T22:04:16Z]   [18087f68a7ca1d04] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming WWE 2K22!
+[2026-04-12T22:04:17Z]     has_attachment: False
+[2026-04-12T22:04:17Z]     => pending, fetching full body...
+[2026-04-12T22:04:17Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:17Z]   [1808640c93ac97b5] no-reply@twitch.tv | WBPL76 is live: WBPL-76 is on the air!
+[2026-04-12T22:04:17Z]     has_attachment: False
+[2026-04-12T22:04:17Z]     => pending, fetching full body...
+[2026-04-12T22:04:18Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:18Z]   [18086087c162750b] hft@em.harborfreight.com | GIANT LIQUIDATION - Making Room for New Items - One Week Only
+[2026-04-12T22:04:18Z]     has_attachment: False
+[2026-04-12T22:04:18Z]     => pending, fetching full body...
+[2026-04-12T22:04:18Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:18Z]   [180822c994571de7] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming WWE 2K22!
+[2026-04-12T22:04:19Z]     has_attachment: False
+[2026-04-12T22:04:19Z]     => pending, fetching full body...
+[2026-04-12T22:04:19Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:19Z]   [180821084614261c] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-12T22:04:19Z]     has_attachment: False
+[2026-04-12T22:04:19Z]     => pending, fetching full body...
+[2026-04-12T22:04:20Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:20Z]   [180809b497b35018] no-reply@twitch.tv | WBPL76 is live: WBPL-76 is on the air!
+[2026-04-12T22:04:20Z]     has_attachment: False
+[2026-04-12T22:04:20Z]     => pending, fetching full body...
+[2026-04-12T22:04:20Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:20Z]   [1807cd6b98094482] no-reply@twitch.tv | WBPL76 is live: WBPL-76 is on the air!
+[2026-04-12T22:04:21Z]     has_attachment: False
+[2026-04-12T22:04:21Z]     => pending, fetching full body...
+[2026-04-12T22:04:21Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:21Z]   [1807cc53a2e98d99] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Wrestling!
+[2026-04-12T22:04:21Z]     has_attachment: False
+[2026-04-12T22:04:21Z]     => pending, fetching full body...
+[2026-04-12T22:04:22Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:22Z]   [1807a07464201ef8] no-reply@twitch.tv | WBPL76 is live: WBPL-76 is on the air!
+[2026-04-12T22:04:22Z]     has_attachment: False
+[2026-04-12T22:04:22Z]     => pending, fetching full body...
+[2026-04-12T22:04:22Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:22Z]   [180788a56bfd598a] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming WWE 2K22!
+[2026-04-12T22:04:23Z]     has_attachment: False
+[2026-04-12T22:04:23Z]     => pending, fetching full body...
+[2026-04-12T22:04:23Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:23Z]   [180775d8440f7a2b] no-reply@twitch.tv | WBPL76 is live: WBPL-76 is on the air!
+[2026-04-12T22:04:24Z]     has_attachment: False
+[2026-04-12T22:04:24Z]     => pending, fetching full body...
+[2026-04-12T22:04:24Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:24Z]   [1807726923b7a834] hyatt@em.hyatt.com | Expect More and Get More from a World of Hyatt Credit Card
+[2026-04-12T22:04:24Z]     has_attachment: False
+[2026-04-12T22:04:24Z]     => pending, fetching full body...
+[2026-04-12T22:04:25Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:25Z]   [180767d7fe172248] hft@em.harborfreight.com | COUPONS ARE HERE - Up to 25% Off This Weekend
+[2026-04-12T22:04:25Z]     has_attachment: False
+[2026-04-12T22:04:25Z]     => label (promotional subject)
+[2026-04-12T22:04:25Z]   [18075b1caa1b6bd9] no-reply@info.prodigygame.com | Missed out on the Prodigy English early access?
+[2026-04-12T22:04:25Z]     has_attachment: False
+[2026-04-12T22:04:25Z]     => pending, fetching full body...
+[2026-04-12T22:04:26Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:26Z]   [18072b4f5c9cd945] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Wrestling!
+[2026-04-12T22:04:26Z]     has_attachment: False
+[2026-04-12T22:04:26Z]     => pending, fetching full body...
+[2026-04-12T22:04:26Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:26Z]   [18072a8538da83fb] no-reply@twitch.tv | lucasgvariety is live: BAND OF BLADES: THE IMMORTALS | Episode #20 “Re
+[2026-04-12T22:04:27Z]     has_attachment: False
+[2026-04-12T22:04:27Z]     => pending, fetching full body...
+[2026-04-12T22:04:27Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:27Z]   [18072151c7698f74] no-reply@twitch.tv | WBPL76 is live: WBPL-76 is on the air!
+[2026-04-12T22:04:27Z]     has_attachment: False
+[2026-04-12T22:04:27Z]     => pending, fetching full body...
+[2026-04-12T22:04:28Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:28Z]   [180718dbff8cccce] team@dndbeyond.com | Change of D&D Beyond ownership notification
+[2026-04-12T22:04:28Z]     has_attachment: False
+[2026-04-12T22:04:28Z]     => pending, fetching full body...
+[2026-04-12T22:04:29Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:29Z]   [1806d7bb912cd8b8] no-reply@twitch.tv | WBPL76 is live: WBPL-76 is on the air!
+[2026-04-12T22:04:29Z]     has_attachment: False
+[2026-04-12T22:04:29Z]     => pending, fetching full body...
+[2026-04-12T22:04:29Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:29Z]   [1806cb7fa2e2d370] Hyatt@em.hyatt.com | Your Account Summary—Unlimited Travel Experiences Await
+[2026-04-12T22:04:30Z]     has_attachment: False
+[2026-04-12T22:04:30Z]     => pending, fetching full body...
+[2026-04-12T22:04:30Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:30Z]   [1806b8f352284f4a] no-reply@twitch.tv | TwitchCon Amsterdam Tickets are On Sale Now!
+[2026-04-12T22:04:30Z]     has_attachment: False
+[2026-04-12T22:04:30Z]     => pending, fetching full body...
+[2026-04-12T22:04:31Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:31Z]   [1806864a7652c889] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Wrestling!
+[2026-04-12T22:04:31Z]     has_attachment: False
+[2026-04-12T22:04:31Z]     => pending, fetching full body...
+[2026-04-12T22:04:31Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:31Z]   [180685fe29d08f88] no-reply@twitch.tv | lucasgvariety is live: D&D 5E - The Yawning Portal Campaign | Chapter 
+[2026-04-12T22:04:32Z]     has_attachment: False
+[2026-04-12T22:04:32Z]     => pending, fetching full body...
+[2026-04-12T22:04:32Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:32Z]   [180673e2acf5654e] no-reply@twitch.tv | WBPL76 is live: WBPL-76 is on the air!
+[2026-04-12T22:04:33Z]     has_attachment: False
+[2026-04-12T22:04:33Z]     => pending, fetching full body...
+[2026-04-12T22:04:33Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:33Z]   [18066d56e8e29f93] Geocaching@communication.geocaching.com | New souvenir: Blue Switch Day 2022!
+[2026-04-12T22:04:33Z]     has_attachment: False
+[2026-04-12T22:04:33Z]     => pending, fetching full body...
+[2026-04-12T22:04:34Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:34Z]   [180663ea7f524b60] no-reply@info.prodigygame.com | Their all-new English adventure is waiting! 🌎
+[2026-04-12T22:04:34Z]     has_attachment: False
+[2026-04-12T22:04:34Z]     => pending, fetching full body...
+[2026-04-12T22:04:34Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:34Z]   [18063f50dbddb7c5] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Sea of Thieves!
+[2026-04-12T22:04:35Z]     has_attachment: False
+[2026-04-12T22:04:35Z]     => pending, fetching full body...
+[2026-04-12T22:04:35Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:35Z]   [180624f350584f25] no-reply@twitch.tv | WBPL76 is live: WBPL-76 is on the air!
+[2026-04-12T22:04:35Z]     has_attachment: False
+[2026-04-12T22:04:35Z]     => pending, fetching full body...
+[2026-04-12T22:04:36Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:36Z]   [1805e2a01a98f84e] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Sea of Thieves!
+[2026-04-12T22:04:36Z]     has_attachment: False
+[2026-04-12T22:04:36Z]     => pending, fetching full body...
+[2026-04-12T22:04:37Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:37Z]   [1805dff2feb7a216] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-12T22:04:37Z]     has_attachment: False
+[2026-04-12T22:04:37Z]     => pending, fetching full body...
+[2026-04-12T22:04:37Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:37Z]   [1805cee2395f620b] no-reply@twitch.tv | lucasgvariety is live: D&D 5E - The Yawning Portal Campaign | Chapter 
+[2026-04-12T22:04:38Z]     has_attachment: False
+[2026-04-12T22:04:38Z]     => pending, fetching full body...
+[2026-04-12T22:04:38Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:38Z]   [1805c857304fc265] no-reply@twitch.tv | WBPL76 is live: WBPL-76 is on the air!
+[2026-04-12T22:04:38Z]     has_attachment: False
+[2026-04-12T22:04:38Z]     => pending, fetching full body...
+[2026-04-12T22:04:39Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:39Z]   [18058ee0cc0ea043] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Wrestling!
+[2026-04-12T22:04:39Z]     has_attachment: False
+[2026-04-12T22:04:39Z]     => pending, fetching full body...
+[2026-04-12T22:04:39Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:39Z]   [18058ed882d0d631] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-12T22:04:40Z]     has_attachment: False
+[2026-04-12T22:04:40Z]     => pending, fetching full body...
+[2026-04-12T22:04:40Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:40Z]   [1805897a6b6b6a89] thesaltymaker@gmail.com | Pen2
+[2026-04-12T22:04:40Z]     has_attachment: False
+[2026-04-12T22:04:40Z]     => keep (personal category label)
+[2026-04-12T22:04:40Z]   [180589553857a247] thesaltymaker@gmail.com | Pen
+[2026-04-12T22:04:41Z]     has_attachment: False
+[2026-04-12T22:04:41Z]     => keep (personal category label)
+[2026-04-12T22:04:41Z]   [180575ecdd4d4c9a] no-reply@twitch.tv | WBPL76 is live: WBPL-76 is on the air!
+[2026-04-12T22:04:41Z]     has_attachment: False
+[2026-04-12T22:04:41Z]     => pending, fetching full body...
+[2026-04-12T22:04:42Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:42Z]   [180567a437c7d89a] hft@em.harborfreight.com | 5 Gallons of FREE: Get Your Free Bucket with Purchase!
+[2026-04-12T22:04:42Z]     has_attachment: False
+[2026-04-12T22:04:42Z]     => pending, fetching full body...
+[2026-04-12T22:04:42Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:42Z]   [180546a4647dcd4b] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Sea of Thieves!
+[2026-04-12T22:04:43Z]     has_attachment: False
+[2026-04-12T22:04:43Z]     => pending, fetching full body...
+[2026-04-12T22:04:43Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:43Z]   [180534c7875dc123] no-reply@twitch.tv | WBPL76 is live: WBPL-76 is on the air!
+[2026-04-12T22:04:43Z]     has_attachment: False
+[2026-04-12T22:04:43Z]     => pending, fetching full body...
+[2026-04-12T22:04:44Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:44Z]   [1804eab0993296fc] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Wrestling!
+[2026-04-12T22:04:44Z]     has_attachment: False
+[2026-04-12T22:04:44Z]     => pending, fetching full body...
+[2026-04-12T22:04:44Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:44Z]   [1804ea1eaeaa4d4c] no-reply@twitch.tv | lucasgvariety is live: D&D 5E - The Yawning Portal Campaign | Chapter 
+[2026-04-12T22:04:45Z]     has_attachment: False
+[2026-04-12T22:04:45Z]     => pending, fetching full body...
+[2026-04-12T22:04:45Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:45Z]   [1804e474610d0bfc] no-reply@twitch.tv | HammysHangout is live: #Hellofresh Cooking!
+[2026-04-12T22:04:45Z]     has_attachment: False
+[2026-04-12T22:04:45Z]     => pending, fetching full body...
+[2026-04-12T22:04:46Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:46Z]   [1804e0917ca02e58] no-reply@twitch.tv | WBPL76 is live: WBPL-76 is on the air!
+[2026-04-12T22:04:46Z]     has_attachment: False
+[2026-04-12T22:04:46Z]     => pending, fetching full body...
+[2026-04-12T22:04:46Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:46Z]   [1804dad0fff3f0af] no-reply@google.com | ✅ Josh, finish setting up your Apple iPhone with the latest Google app
+[2026-04-12T22:04:47Z]     has_attachment: False
+[2026-04-12T22:04:47Z]     => pending, fetching full body...
+[2026-04-12T22:04:47Z]     => pending (Larry evaluates)
+[2026-04-12T22:04:47Z] Wrote 50 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-12 22:04:47Z] === fetch.sh complete ===
+[2026-04-12 22:04:47Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

@@ -1,0 +1,5 @@
+[2026-04-11 17:08:36Z] === label.sh started ===
+[2026-04-11 17:08:36Z] Auth OK
+[2026-04-11 17:08:36Z] Sanitize: 
+[2026-04-11 17:08:36Z] DEBUG: validation raw result: 'ERROR: approved.json is not valid JSON: Expecting ',' delimiter: line 307 column 38 (char 10535)'
+[2026-04-11 17:08:36Z] ERROR: approved.json is not valid JSON: Expecting ',' delimiter: line 307 column 38 (char 10535)

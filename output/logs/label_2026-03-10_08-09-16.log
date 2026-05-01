@@ -1,0 +1,60 @@
+[2026-03-10 12:09:16Z] === label.sh started ===
+[2026-03-10 12:09:16Z] Auth OK
+[2026-03-10 12:09:16Z] Sanitize: SANITIZED: repaired approved.json (invalid escapes/quotes)
+[2026-03-10 12:09:16Z] DEBUG: validation raw result: 'OK total=16 label=14 keep=0'
+[2026-03-10 12:09:16Z] approved.json validation: OK total=16 label=14 keep=0
+[2026-03-10 12:09:16Z] To label: 14  |  To keep: 0
+[2026-03-10 12:09:16Z] Applying label Label_2751606050804256082 to 14 threads...
+[2026-03-10 12:09:17Z]   18c914b1572e5085: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 12:09:17Z] WARNING: possible failure for 18c914b1572e5085
+[2026-03-10 12:09:17Z]   18c8f7c3d0c5d435: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 12:09:17Z] WARNING: possible failure for 18c8f7c3d0c5d435
+[2026-03-10 12:09:18Z]   18c8f704423c62c4: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 12:09:18Z] WARNING: possible failure for 18c8f704423c62c4
+[2026-03-10 12:09:18Z]   18c8f432292d6232: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 12:09:18Z] WARNING: possible failure for 18c8f432292d6232
+[2026-03-10 12:09:19Z]   18c8f3e23b84b742: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 12:09:19Z] WARNING: possible failure for 18c8f3e23b84b742
+[2026-03-10 12:09:19Z]   18c8f24e0e2b561f: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 12:09:19Z] WARNING: possible failure for 18c8f24e0e2b561f
+[2026-03-10 12:09:20Z]   18c8f1a9d8b11c2b: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 12:09:20Z] WARNING: possible failure for 18c8f1a9d8b11c2b
+[2026-03-10 12:09:20Z]   18c8f11f98c115c7: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 12:09:20Z] WARNING: possible failure for 18c8f11f98c115c7
+[2026-03-10 12:09:21Z]   18c8f065a567828c: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 12:09:21Z] WARNING: possible failure for 18c8f065a567828c
+[2026-03-10 12:09:21Z]   18c8f0280f8c7d4b: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 12:09:21Z] WARNING: possible failure for 18c8f0280f8c7d4b
+[2026-03-10 12:09:22Z]   18c8f0041f2810d4: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 12:09:22Z] WARNING: possible failure for 18c8f0041f2810d4
+[2026-03-10 12:09:23Z]   18c8ed8e580f0a60: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 12:09:23Z] WARNING: possible failure for 18c8ed8e580f0a60
+[2026-03-10 12:09:23Z]   18c8ecf9c8a9d252: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 12:09:23Z] WARNING: possible failure for 18c8ecf9c8a9d252
+[2026-03-10 12:09:24Z]   18c8ec616c6365c8: Google API error (404 notFound): Requested entity was not found.
+[2026-03-10 12:09:24Z] WARNING: possible failure for 18c8ec616c6365c8
+[2026-03-10 12:09:24Z] WARNING: 14 threads may have failed:
+[2026-03-10 12:09:24Z]   - 18c914b1572e5085
+[2026-03-10 12:09:24Z]   - 18c8f7c3d0c5d435
+[2026-03-10 12:09:24Z]   - 18c8f704423c62c4
+[2026-03-10 12:09:24Z]   - 18c8f432292d6232
+[2026-03-10 12:09:24Z]   - 18c8f3e23b84b742
+[2026-03-10 12:09:24Z]   - 18c8f24e0e2b561f
+[2026-03-10 12:09:24Z]   - 18c8f1a9d8b11c2b
+[2026-03-10 12:09:24Z]   - 18c8f11f98c115c7
+[2026-03-10 12:09:24Z]   - 18c8f065a567828c
+[2026-03-10 12:09:24Z]   - 18c8f0280f8c7d4b
+[2026-03-10 12:09:24Z]   - 18c8f0041f2810d4
+[2026-03-10 12:09:24Z]   - 18c8ed8e580f0a60
+[2026-03-10 12:09:24Z]   - 18c8ecf9c8a9d252
+[2026-03-10 12:09:24Z]   - 18c8ec616c6365c8
+[2026-03-10 12:09:24Z] CSV written: /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-10_08-09-16.csv
+[2026-03-10 12:09:24Z] Updated evaluated_emails.log (+14 entries)
+[2026-03-10 12:09:24Z] Updated last_processed_date.txt: 2023/12/21 (earliest email in batch)
+[2026-03-10 12:09:24Z] === label.sh complete ===
+[2026-03-10 12:09:24Z]   Total evaluated:      14
+[2026-03-10 12:09:24Z]   Labeled:              14
+[2026-03-10 12:09:24Z]   Kept:                 0
+[2026-03-10 12:09:24Z]   Label failures:       14
+[2026-03-10 12:09:24Z]   CSV:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-10_08-09-16.csv
+[2026-03-10 12:09:24Z]   Log:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/label_2026-03-10_08-09-16.log

@@ -1,0 +1,100 @@
+[2026-03-09 15:29:53Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-09 15:29:53Z] Using last_processed_date: 2025/11/07
+[2026-03-09 15:29:53Z] Cutoff date (normalised): 2025/11/07
+[2026-03-09 15:29:53Z] Searching Gmail: before:2025/11/07 --max 25
+[2026-03-09 15:29:55Z] Parsed 25 new emails to evaluate
+[2026-03-09 15:29:55Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-09T15:29:55Z]   [19a5b39861c20a2a] no-reply@marketing.lyftmail.com | Lyft and United: It's all new, it's all miles
+[2026-03-09T15:29:55Z]     has_attachment: False
+[2026-03-09T15:29:55Z]     => pending, fetching full body...
+[2026-03-09T15:29:56Z]     => pending (Larry evaluates)
+[2026-03-09T15:29:56Z]   [19a5adf232ec85bc] info@mail.levi.com | Limited time: 30% off sitewide
+[2026-03-09T15:29:56Z]     has_attachment: False
+[2026-03-09T15:29:56Z]     => label (promotional subject)
+[2026-03-09T15:29:56Z]   [19a5a386d04c6071] info@elevatecycling.com | Thursday Gear Drop: precision gear for serious riders ⚙️
+[2026-03-09T15:29:57Z]     has_attachment: False
+[2026-03-09T15:29:57Z]     => pending, fetching full body...
+[2026-03-09T15:29:57Z]     => pending (Larry evaluates)
+[2026-03-09T15:29:57Z]   [19a59e621f7b4ffe] sales@silca.cc | Shop Early. Save Big. Guaranteed.
+[2026-03-09T15:29:57Z]     has_attachment: False
+[2026-03-09T15:29:57Z]     => pending, fetching full body...
+[2026-03-09T15:29:58Z]     => pending (Larry evaluates)
+[2026-03-09T15:29:58Z]   [19a596dff2d7eb45] microcenter@email.microcenter.com | Inland PD 30W Travel Charger $14...Power Strip Surge Protector $24
+[2026-03-09T15:29:58Z]     has_attachment: False
+[2026-03-09T15:29:58Z]     => pending, fetching full body...
+[2026-03-09T15:29:58Z]     => pending (Larry evaluates)
+[2026-03-09T15:29:58Z]   [19a59451c616119b] edwardw@roadid.com | 30% Off Starts NOW 🎉
+[2026-03-09T15:29:59Z]     has_attachment: False
+[2026-03-09T15:29:59Z]     => label (promotional subject)
+[2026-03-09T15:29:59Z]   [19a568de02d6230e] hello@jensonusa.com | See and Be Seen - Bike & Camp Lighting at Jenson
+[2026-03-09T15:29:59Z]     has_attachment: False
+[2026-03-09T15:29:59Z]     => pending, fetching full body...
+[2026-03-09T15:29:59Z]     => pending (Larry evaluates)
+[2026-03-09T15:29:59Z]   [19a541b299880ab1] edwardw@roadid.com | Heads up, overachievers: 30% Off starts TOMORROW. 🐦
+[2026-03-09T15:30:00Z]     has_attachment: False
+[2026-03-09T15:30:00Z]     => label (promotional subject)
+[2026-03-09T15:30:00Z]   [19a50ff0ebd1d0ec] no-reply@marketing.lyftmail.com | We upgraded you to an Extra Comfort car.
+[2026-03-09T15:30:00Z]     has_attachment: False
+[2026-03-09T15:30:00Z]     => pending, fetching full body...
+[2026-03-09T15:30:01Z]     => pending (Larry evaluates)
+[2026-03-09T15:30:01Z]   [19a502514d7f585a] hello@jensonusa.com | Pssst! Early Black Friday Deals Just Landed
+[2026-03-09T15:30:01Z]     has_attachment: False
+[2026-03-09T15:30:01Z]     => pending, fetching full body...
+[2026-03-09T15:30:01Z]     => pending (Larry evaluates)
+[2026-03-09T15:30:01Z]   [19a4f2c2b0059f9d] microcenter@email.microcenter.com | ASUS ROG Strix 16" Gaming Laptop $1799...MSI Codex Z2 Gaming PC $1499
+[2026-03-09T15:30:02Z]     has_attachment: False
+[2026-03-09T15:30:02Z]     => pending, fetching full body...
+[2026-03-09T15:30:02Z]     => pending (Larry evaluates)
+[2026-03-09T15:30:02Z]   [19a4c60ce78c098f] sales@kaliprotectives.com | Back on Pinkbike and better than ever ⚡
+[2026-03-09T15:30:03Z]     has_attachment: False
+[2026-03-09T15:30:03Z]     => pending, fetching full body...
+[2026-03-09T15:30:03Z]     => pending (Larry evaluates)
+[2026-03-09T15:30:03Z]   [19a4bbad2b58faf6] no-reply@lyftmail.com | Your ride with Barekzai on November 3
+[2026-03-09T15:30:04Z]     has_attachment: False
+[2026-03-09T15:30:04Z]     => keep (ride receipt)
+[2026-03-09T15:30:04Z]   [19a4a26e36e867a0] info@mail.levi.com | Sign Up, Scratch Off, Save 🤑
+[2026-03-09T15:30:04Z]     has_attachment: False
+[2026-03-09T15:30:04Z]     => pending, fetching full body...
+[2026-03-09T15:30:04Z]     => pending (Larry evaluates)
+[2026-03-09T15:30:04Z]   [19a49ce9eea7f60c] edwardw@roadid.com | Your fall favorites are fading fast.
+[2026-03-09T15:30:05Z]     has_attachment: False
+[2026-03-09T15:30:05Z]     => pending, fetching full body...
+[2026-03-09T15:30:05Z]     => pending (Larry evaluates)
+[2026-03-09T15:30:05Z]   [19a45ee0edcb8254] info@mail.levi.com | Don't forget a jacket
+[2026-03-09T15:30:06Z]     has_attachment: False
+[2026-03-09T15:30:06Z]     => pending, fetching full body...
+[2026-03-09T15:30:06Z]     => pending (Larry evaluates)
+[2026-03-09T15:30:06Z]   [19a458c1af1b1ce7] no-reply@email.alltrails.com | New! AllTrails × Stio fall trailwear is here
+[2026-03-09T15:30:07Z]     has_attachment: False
+[2026-03-09T15:30:07Z]     => pending, fetching full body...
+[2026-03-09T15:30:07Z]     => pending (Larry evaluates)
+[2026-03-09T15:30:07Z]   [19a44ff635900cf4] 18136932404.12345012686.T6rHKQrFrx@txt.voice.google.com | New text message from (234) 501-2686
+[2026-03-09T15:30:07Z]     has_attachment: False
+[2026-03-09T15:30:07Z]     => keep (SMS carrier gateway sender)
+[2026-03-09T15:30:07Z]   [19a44a9596362f33] edwardw@roadid.com | Final hours: 31% OFF disappears at midnight.
+[2026-03-09T15:30:08Z]     has_attachment: False
+[2026-03-09T15:30:08Z]     => label (promotional subject)
+[2026-03-09T15:30:08Z]   [19a43eeb4ea8b247] news@specialized.com | Your Monthly Ride Activity Is Here
+[2026-03-09T15:30:08Z]     has_attachment: False
+[2026-03-09T15:30:08Z]     => pending, fetching full body...
+[2026-03-09T15:30:09Z]     => pending (Larry evaluates)
+[2026-03-09T15:30:09Z]   [19a409456f4cf374] info@mail.levi.com | Layers on layers
+[2026-03-09T15:30:09Z]     has_attachment: False
+[2026-03-09T15:30:09Z]     => pending, fetching full body...
+[2026-03-09T15:30:09Z]     => pending (Larry evaluates)
+[2026-03-09T15:30:09Z]   [19a3f4cffc011758] edwardw@roadid.com | Something wicked (and 31% OFF) this way comes.
+[2026-03-09T15:30:10Z]     has_attachment: False
+[2026-03-09T15:30:10Z]     => label (promotional subject)
+[2026-03-09T15:30:10Z]   [19a3e3bc0586f0b5] sales@kaliprotectives.com | Black Friday - 30% Off Sitewide Until Cyber Monday
+[2026-03-09T15:30:10Z]     has_attachment: False
+[2026-03-09T15:30:10Z]     => label (promotional subject)
+[2026-03-09T15:30:10Z]   [19a3cb8b73975620] edwardw@roadid.com | BOO! 31% OFF is here 👻
+[2026-03-09T15:30:10Z]     has_attachment: False
+[2026-03-09T15:30:10Z]     => label (promotional subject)
+[2026-03-09T15:30:10Z]   [19a3c36e243fc84c] hello@jensonusa.com | NEW ARRIVALS: Camp Chef & Pedals by Wolf Tooth & Look
+[2026-03-09T15:30:11Z]     has_attachment: False
+[2026-03-09T15:30:11Z]     => pending, fetching full body...
+[2026-03-09T15:30:11Z]     => pending (Larry evaluates)
+[2026-03-09T15:30:11Z] Wrote 25 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-09 15:30:11Z] === fetch.sh complete ===
+[2026-03-09 15:30:11Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

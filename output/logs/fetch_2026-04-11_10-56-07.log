@@ -1,0 +1,75 @@
+[2026-04-11 14:56:07Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-11 14:56:07Z] Using last_processed_email: 2025/12/18
+[2026-04-11 14:56:07Z] Cutoff date (normalised): 2025/12/18
+[2026-04-11 14:56:07Z] Searching Gmail: before:2025/12/18 --max 20
+[2026-04-11 14:56:09Z] Parsed 20 new emails to evaluate
+[2026-04-11 14:56:09Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-11T14:56:09Z]   [19b29e753a9f0752] info@email.meetup.com | 📅 Just scheduled: Intro to the Babylock Embroidery Machine (Members On
+[2026-04-11T14:56:09Z]     has_attachment: False
+[2026-04-11T14:56:09Z]     => label (meetup sender domain)
+[2026-04-11T14:56:09Z]   [19b291eb375fd4ea] info@email.meetup.com | 📅 Just scheduled: New Year's Eve at Tampa Hackerspace
+[2026-04-11T14:56:10Z]     has_attachment: False
+[2026-04-11T14:56:10Z]     => label (meetup sender domain)
+[2026-04-11T14:56:10Z]   [19b28fe761f9e262] info@email.meetup.com | 📅 Just scheduled: Tampa Hackerspace Board Game Night
+[2026-04-11T14:56:10Z]     has_attachment: False
+[2026-04-11T14:56:10Z]     => label (meetup sender domain)
+[2026-04-11T14:56:10Z]   [19afedf7501849a8] info@email.meetup.com | 📅 Just scheduled: Woodshop Safety (Members Only)
+[2026-04-11T14:56:10Z]     has_attachment: False
+[2026-04-11T14:56:10Z]     => label (meetup sender domain)
+[2026-04-11T14:56:10Z]   [19af43f979f0717e] no-reply@twitch.tv | Your Twitch Account - Successful Log-in
+[2026-04-11T14:56:11Z]     has_attachment: False
+[2026-04-11T14:56:11Z]     => keep (personal category label)
+[2026-04-11T14:56:11Z]   [19aee2d6533a6cba] info@email.meetup.com | 📅 Just scheduled: Feb 2026 Homebrew Hillsborough: Rapid7
+[2026-04-11T14:56:11Z]     has_attachment: False
+[2026-04-11T14:56:11Z]     => label (meetup sender domain)
+[2026-04-11T14:56:11Z]   [19ad1cc4d0476bfd] thesaltymaker@gmail.com | Cutting Board 101 Class 11-29-2025 Payment Request
+[2026-04-11T14:56:11Z]     has_attachment: False
+[2026-04-11T14:56:11Z]     => keep (personal category label)
+[2026-04-11T14:56:11Z]   [19ad1c76d0d0177a] thesaltymaker@gmail.com | Led sign class 11-22-2025 Payment Request
+[2026-04-11T14:56:12Z]     has_attachment: False
+[2026-04-11T14:56:12Z]     => keep (personal category label)
+[2026-04-11T14:56:12Z]   [19ad1bdc8032e04e] thesaltymaker@gmail.com | BJP class 11 13 2025
+[2026-04-11T14:56:12Z]     has_attachment: False
+[2026-04-11T14:56:12Z]     => keep (personal category label)
+[2026-04-11T14:56:12Z]   [19a8235a0749ef57] no-reply@cc.yahoo.com | Passkey created for your Yahoo account
+[2026-04-11T14:56:13Z]     has_attachment: False
+[2026-04-11T14:56:13Z]     => keep (personal category label)
+[2026-04-11T14:56:13Z]   [19a7fe06cef27aa5] sales@kaliprotectives.com | Still thinking about that helmet? It’s 30% off for Black Friday.
+[2026-04-11T14:56:13Z]     has_attachment: False
+[2026-04-11T14:56:13Z]     => label (promotional subject)
+[2026-04-11T14:56:13Z]   [19a7e47a41be1b60] info@elevatecycling.com | Thursday Gear Drop: last rides of the season deserve better gear 🚴‍♂️
+[2026-04-11T14:56:13Z]     has_attachment: False
+[2026-04-11T14:56:13Z]     => pending, fetching full body...
+[2026-04-11T14:56:14Z]     => pending (Larry evaluates)
+[2026-04-11T14:56:14Z]   [19a7e4184ca098fc] help@jensonusa.narvar.com | Your package was delivered!
+[2026-04-11T14:56:14Z]     has_attachment: False
+[2026-04-11T14:56:14Z]     => keep (shipping/delivery in subject)
+[2026-04-11T14:56:14Z]   [19a7e3005fc0ad26] no-reply@email.alltrails.com | Monday is National Hiking Day!
+[2026-04-11T14:56:14Z]     has_attachment: False
+[2026-04-11T14:56:14Z]     => pending, fetching full body...
+[2026-04-11T14:56:15Z]     => pending (Larry evaluates)
+[2026-04-11T14:56:15Z]   [19a7e2bcfb27340f] hello@jensonusa.com | Up to 30% Off THULE, ROAM, POC, ADIDAS TERREX, KAKADU & MORE
+[2026-04-11T14:56:15Z]     has_attachment: False
+[2026-04-11T14:56:15Z]     => label (promotional subject)
+[2026-04-11T14:56:15Z]   [19a7e0275d82caf7] info@yakimavalleyhops.com | 2025 Mosaic: T90 and Whole Cones
+[2026-04-11T14:56:15Z]     has_attachment: False
+[2026-04-11T14:56:15Z]     => pending, fetching full body...
+[2026-04-11T14:56:16Z]     => pending (Larry evaluates)
+[2026-04-11T14:56:16Z]   [19a7df3e4e8b719e] info@evocsports.us | Time to Save Big - Limited Time Offer!
+[2026-04-11T14:56:16Z]     has_attachment: False
+[2026-04-11T14:56:16Z]     => pending, fetching full body...
+[2026-04-11T14:56:17Z]     => pending (Larry evaluates)
+[2026-04-11T14:56:17Z]   [19a7d75129d4d63d] microcenter@email.microcenter.com | Nelko Portable Bluetooth Label Printer $19! 64GB Flash Drive 5-Pack $2
+[2026-04-11T14:56:17Z]     has_attachment: False
+[2026-04-11T14:56:17Z]     => pending, fetching full body...
+[2026-04-11T14:56:17Z]     => pending (Larry evaluates)
+[2026-04-11T14:56:17Z]   [19a7d65060ce60fc] info@mail.levi.com | Don't forget to sign up, scratch off, & save 🤑
+[2026-04-11T14:56:18Z]     has_attachment: False
+[2026-04-11T14:56:18Z]     => pending, fetching full body...
+[2026-04-11T14:56:18Z]     => pending (Larry evaluates)
+[2026-04-11T14:56:18Z]   [19a7c00583feb03b] help@jensonusa.narvar.com | Your package is scheduled for delivery!
+[2026-04-11T14:56:18Z]     has_attachment: False
+[2026-04-11T14:56:18Z]     => keep (shipping/delivery in subject)
+[2026-04-11T14:56:18Z] Wrote 20 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-11 14:56:18Z] === fetch.sh complete ===
+[2026-04-11 14:56:18Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

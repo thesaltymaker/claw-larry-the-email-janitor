@@ -1,0 +1,99 @@
+[2026-03-09 14:06:58Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-09 14:06:58Z] Using last_processed_date: 2024/12/16
+[2026-03-09 14:06:58Z] Cutoff date (normalised): 2024/12/16
+[2026-03-09 14:06:58Z] Searching Gmail: before:2024/12/16 --max 25
+[2026-03-09 14:07:00Z] Parsed 25 new emails to evaluate
+[2026-03-09 14:07:00Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-09T14:07:00Z]   [193cc265911dc1c3] thesaltymaker@gmail.com | Platform bed 2
+[2026-03-09T14:07:00Z]     has_attachment: False
+[2026-03-09T14:07:00Z]     => keep (personal category label)
+[2026-03-09T14:07:00Z]   [193cc2324e0b8d0f] thesaltymaker@gmail.com | LoftedBed platform 1
+[2026-03-09T14:07:01Z]     has_attachment: False
+[2026-03-09T14:07:01Z]     => keep (personal category label)
+[2026-03-09T14:07:01Z]   [193cbcf87d7484cf] info@mail.levi.com | Up to 40% off ends tonight
+[2026-03-09T14:07:01Z]     has_attachment: False
+[2026-03-09T14:07:01Z]     => label (promotional subject)
+[2026-03-09T14:07:01Z]   [193ca6e6c4999403] competitivecyclist@b.competitivecyclist.com | 20% off 1 full-price item! Think of the possibilities 🤔
+[2026-03-09T14:07:01Z]     has_attachment: False
+[2026-03-09T14:07:01Z]     => label (promotional subject)
+[2026-03-09T14:07:01Z]   [193c7a3a5b0d6ce3] competitivecyclist@b.competitivecyclist.com | FINAL HOURS! Up to 50% off jerseys
+[2026-03-09T14:07:02Z]     has_attachment: False
+[2026-03-09T14:07:02Z]     => label (promotional subject)
+[2026-03-09T14:07:02Z]   [193c76c7248674a0] info@mail.levi.com | A little breathing room
+[2026-03-09T14:07:02Z]     has_attachment: False
+[2026-03-09T14:07:02Z]     => pending, fetching full body...
+[2026-03-09T14:07:03Z]     => pending (Larry evaluates)
+[2026-03-09T14:07:03Z]   [193c54846af056fe] competitivecyclist@b.competitivecyclist.com | LAST DAY! 12 Days Of Deals ends soon
+[2026-03-09T14:07:03Z]     has_attachment: False
+[2026-03-09T14:07:03Z]     => pending, fetching full body...
+[2026-03-09T14:07:03Z]     => pending (Larry evaluates)
+[2026-03-09T14:07:03Z]   [193c27bcc41ead35] competitivecyclist@b.competitivecyclist.com | Up to 40% off bars, gearing, saddles & more
+[2026-03-09T14:07:04Z]     has_attachment: False
+[2026-03-09T14:07:04Z]     => label (promotional subject)
+[2026-03-09T14:07:04Z]   [193c139d709d8e55] info@mail.levi.com | ‘Tis the season to save BIG!
+[2026-03-09T14:07:04Z]     has_attachment: False
+[2026-03-09T14:07:04Z]     => pending, fetching full body...
+[2026-03-09T14:07:05Z]     => pending (Larry evaluates)
+[2026-03-09T14:07:05Z]   [193c0243e4da91da] competitivecyclist@b.competitivecyclist.com | Day 11 deals on components & cockpit upgrades ☝️
+[2026-03-09T14:07:05Z]     has_attachment: False
+[2026-03-09T14:07:05Z]     => pending, fetching full body...
+[2026-03-09T14:07:05Z]     => pending (Larry evaluates)
+[2026-03-09T14:07:05Z]   [193bf0aa9af45c67] sales@kaliprotectives.com | FREE SHIPPING Friday
+[2026-03-09T14:07:06Z]     has_attachment: False
+[2026-03-09T14:07:06Z]     => pending, fetching full body...
+[2026-03-09T14:07:06Z]     => pending (Larry evaluates)
+[2026-03-09T14:07:06Z]   [193bd58192e69493] competitivecyclist@b.competitivecyclist.com | Day 10 ends soon! Up to 50% off bibs
+[2026-03-09T14:07:07Z]     has_attachment: False
+[2026-03-09T14:07:07Z]     => label (promotional subject)
+[2026-03-09T14:07:07Z]   [193bc5b556b2d88d] info@mail.levi.com | Gifts for everyone on the “nice” list this year!
+[2026-03-09T14:07:07Z]     has_attachment: False
+[2026-03-09T14:07:07Z]     => pending, fetching full body...
+[2026-03-09T14:07:07Z]     => pending (Larry evaluates)
+[2026-03-09T14:07:07Z]   [193bb88ced943fb5] no-reply@info.prodigygame.com | Joshua, have you heard the news? 👂
+[2026-03-09T14:07:08Z]     has_attachment: False
+[2026-03-09T14:07:08Z]     => pending, fetching full body...
+[2026-03-09T14:07:08Z]     => pending (Larry evaluates)
+[2026-03-09T14:07:08Z]   [193bb85104512621] no-reply@info.prodigygame.com | New update to keep your child's learning going this holiday!
+[2026-03-09T14:07:09Z]     has_attachment: False
+[2026-03-09T14:07:09Z]     => pending, fetching full body...
+[2026-03-09T14:07:09Z]     => pending (Larry evaluates)
+[2026-03-09T14:07:09Z]   [193bafff4bd2f2cd] competitivecyclist@b.competitivecyclist.com | Day 10 Q: “How old is your oldest pair of bibs?”
+[2026-03-09T14:07:09Z]     has_attachment: False
+[2026-03-09T14:07:09Z]     => pending, fetching full body...
+[2026-03-09T14:07:10Z]     => pending (Larry evaluates)
+[2026-03-09T14:07:10Z]   [193b8306aa825954] competitivecyclist@b.competitivecyclist.com | Cycling essentials 20% off or more!
+[2026-03-09T14:07:10Z]     has_attachment: False
+[2026-03-09T14:07:10Z]     => label (promotional subject)
+[2026-03-09T14:07:10Z]   [193b756c173a7069] voice-noreply@google.com | New voicemail from (800) 463-3339
+[2026-03-09T14:07:10Z]     has_attachment: False
+[2026-03-09T14:07:10Z]     => pending, fetching full body...
+[2026-03-09T14:07:11Z]     => pending (Larry evaluates)
+[2026-03-09T14:07:11Z]   [193b736c3fb41d9b] info@mail.levi.com | ⭐ ⭐ ⭐ ⭐ ⭐
+[2026-03-09T14:07:11Z]     has_attachment: False
+[2026-03-09T14:07:11Z]     => pending, fetching full body...
+[2026-03-09T14:07:12Z]     => pending (Larry evaluates)
+[2026-03-09T14:07:12Z]   [193b727f63dcfea8] info@announcements.soundcloud.com | Tracks for Hip Holidaze, Plus an Exclusive Interview With House Music 
+[2026-03-09T14:07:12Z]     has_attachment: False
+[2026-03-09T14:07:12Z]     => label (soundcloud sender)
+[2026-03-09T14:07:12Z]   [193b719adba328dd] thesaltymaker@gmail.com | Staves
+[2026-03-09T14:07:12Z]     has_attachment: False
+[2026-03-09T14:07:12Z]     => keep (personal category label)
+[2026-03-09T14:07:12Z]   [193b63f86723169f] sales@myotcstore.com | Shop & Save – Huge Discounts Await!
+[2026-03-09T14:07:13Z]     has_attachment: False
+[2026-03-09T14:07:13Z]     => pending, fetching full body...
+[2026-03-09T14:07:13Z]     => pending (Larry evaluates)
+[2026-03-09T14:07:13Z]   [193b63cf34e18dee] festool-us@communication.festool.com | Give the Gift of Power - Festool Cordless Drills
+[2026-03-09T14:07:14Z]     has_attachment: False
+[2026-03-09T14:07:14Z]     => pending, fetching full body...
+[2026-03-09T14:07:14Z]     => pending (Larry evaluates)
+[2026-03-09T14:07:14Z]   [193b5d5c0533e114] competitivecyclist@b.competitivecyclist.com | Day 9! 20% or more off cycling essentials
+[2026-03-09T14:07:14Z]     has_attachment: False
+[2026-03-09T14:07:14Z]     => pending, fetching full body...
+[2026-03-09T14:07:15Z]     => pending (Larry evaluates)
+[2026-03-09T14:07:15Z]   [193b3520c0904814] info@mail.levi.com | Switch up your fave denim fit
+[2026-03-09T14:07:15Z]     has_attachment: False
+[2026-03-09T14:07:15Z]     => pending, fetching full body...
+[2026-03-09T14:07:15Z]     => pending (Larry evaluates)
+[2026-03-09T14:07:15Z] Wrote 25 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-09 14:07:15Z] === fetch.sh complete ===
+[2026-03-09 14:07:15Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

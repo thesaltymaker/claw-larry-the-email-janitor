@@ -1,0 +1,78 @@
+[2026-04-11 14:51:05Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-11 14:51:05Z] Using last_processed_email: 2026/03/09
+[2026-04-11 14:51:05Z] Cutoff date (normalised): 2026/03/09
+[2026-04-11 14:51:05Z] Searching Gmail: before:2026/03/09 --max 20
+[2026-04-11 14:51:06Z] Parsed 20 new emails to evaluate
+[2026-04-11 14:51:06Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-11T14:51:06Z]   [19cce8917278244f] no-reply@twitch.tv | Your Twitch Account - Successful Log-in
+[2026-04-11T14:51:06Z]     has_attachment: False
+[2026-04-11T14:51:06Z]     => keep (personal category label)
+[2026-04-11T14:51:06Z]   [19cce12a24cf4a1c] no-reply@accounts.google.com | Security alert
+[2026-04-11T14:51:07Z]     has_attachment: False
+[2026-04-11T14:51:07Z]     => keep (google security sender)
+[2026-04-11T14:51:07Z]   [19cca8cbd2cb822f] drive-shares-dm-noreply@google.com | Share request for "IMG_5158.mov"
+[2026-04-11T14:51:07Z]     has_attachment: False
+[2026-04-11T14:51:07Z]     => pending, fetching full body...
+[2026-04-11T14:51:08Z]     => pending (Larry evaluates)
+[2026-04-11T14:51:08Z]   [19cca8c9f2034ad6] drive-shares-dm-noreply@google.com | Share request for "IMG_7512.jpeg"
+[2026-04-11T14:51:08Z]     has_attachment: False
+[2026-04-11T14:51:08Z]     => pending, fetching full body...
+[2026-04-11T14:51:08Z]     => pending (Larry evaluates)
+[2026-04-11T14:51:08Z]   [19cca83f4677e1b2] bikefoolery@gmail.com | 
+[2026-04-11T14:51:09Z]     WARNING: metadata fetch failed for 19cca83f4677e1b2: Expecting value: line 1 column 1 (char 0)
+[2026-04-11T14:51:09Z]     => pending, fetching full body...
+[2026-04-11T14:51:09Z]     => WARNING: empty body response, leaving as pending
+[2026-04-11T14:51:09Z]   [19cc8011b288b36a] no-reply@accounts.google.com | Your Google Account was recovered successfully
+[2026-04-11T14:51:09Z]     has_attachment: False
+[2026-04-11T14:51:09Z]     => keep (google security sender)
+[2026-04-11T14:51:09Z]   [19cc800cc26dc069] noreply@google.com | Google Verification Code
+[2026-04-11T14:51:10Z]     has_attachment: False
+[2026-04-11T14:51:10Z]     => pending, fetching full body...
+[2026-04-11T14:51:10Z]     => pending (Larry evaluates)
+[2026-04-11T14:51:10Z]   [19cc638c9f421e7d] email@update.geocaching.com | Updates to our Terms of Use and Privacy Policy
+[2026-04-11T14:51:10Z]     has_attachment: False
+[2026-04-11T14:51:11Z]     => pending, fetching full body...
+[2026-04-11T14:51:11Z]     => pending (Larry evaluates)
+[2026-04-11T14:51:11Z]   [19cc3ba75ccfccb3] info@email.meetup.com | 📅 Just scheduled: Steel MIG Welding Safety and Basic Usage (Members On
+[2026-04-11T14:51:11Z]     has_attachment: False
+[2026-04-11T14:51:11Z]     => label (meetup sender domain)
+[2026-04-11T14:51:11Z]   [19cb9a48e2114c89] info@email.meetup.com | 📅 Just scheduled: Woodshop Safety (Members Only)
+[2026-04-11T14:51:12Z]     has_attachment: False
+[2026-04-11T14:51:12Z]     => label (meetup sender domain)
+[2026-04-11T14:51:12Z]   [19ca5e79e03c8a24] thesaltymaker@gmail.com | perms
+[2026-04-11T14:51:12Z]     has_attachment: False
+[2026-04-11T14:51:12Z]     => keep (personal category label)
+[2026-04-11T14:51:12Z]   [19ca5cb9acc0223e] no-reply@accounts.google.com | Your Google Account was recovered successfully
+[2026-04-11T14:51:12Z]     has_attachment: False
+[2026-04-11T14:51:12Z]     => keep (google security sender)
+[2026-04-11T14:51:12Z]   [19ca5cb99e24c350] no-reply@accounts.google.com | Security alert
+[2026-04-11T14:51:13Z]     has_attachment: False
+[2026-04-11T14:51:13Z]     => keep (google security sender)
+[2026-04-11T14:51:13Z]   [19bea7f9afd8b50f] no-reply@lyftmail.com | Your ride with Timothy on January 23
+[2026-04-11T14:51:13Z]     has_attachment: False
+[2026-04-11T14:51:13Z]     => keep (ride receipt)
+[2026-04-11T14:51:13Z]   [19bea6d84d32557b]  | 
+[2026-04-11T14:51:13Z]     has_attachment: False
+[2026-04-11T14:51:13Z]     => pending, fetching full body...
+[2026-04-11T14:51:14Z]     => pending (Larry evaluates)
+[2026-04-11T14:51:14Z]   [19bb600826c4794a] info@newharmonyinn.com | We would love to welcome you back to New Harmony Inn Resort and Confer
+[2026-04-11T14:51:14Z]     has_attachment: False
+[2026-04-11T14:51:14Z]     => keep (personal category label)
+[2026-04-11T14:51:14Z]   [19ba8839e250b7ba] voice-noreply@google.com | New text message from 59629
+[2026-04-11T14:51:15Z]     has_attachment: False
+[2026-04-11T14:51:15Z]     => pending, fetching full body...
+[2026-04-11T14:51:15Z]     => KEEP (order number in body)
+[2026-04-11T14:51:15Z]   [19b6c3c14e02fe66] support@crankbrothers.zendesk.com | [Request received] I broke a blue spring on my Candy C black body peda
+[2026-04-11T14:51:15Z]     has_attachment: False
+[2026-04-11T14:51:15Z]     => keep (personal category label)
+[2026-04-11T14:51:15Z]   [19b47ca7b4fa98bf] mail@update.strava.com | Dani Kritter gave you kudos!
+[2026-04-11T14:51:16Z]     has_attachment: False
+[2026-04-11T14:51:16Z]     => pending, fetching full body...
+[2026-04-11T14:51:16Z]     => pending (Larry evaluates)
+[2026-04-11T14:51:16Z]   [19b334e525b7adc7] no-reply@lyftmail.com | Lyft ride features make the season bright
+[2026-04-11T14:51:16Z]     has_attachment: False
+[2026-04-11T14:51:16Z]     => pending, fetching full body...
+[2026-04-11T14:51:17Z]     => pending (Larry evaluates)
+[2026-04-11T14:51:17Z] Wrote 20 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-11 14:51:17Z] === fetch.sh complete ===
+[2026-04-11 14:51:17Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

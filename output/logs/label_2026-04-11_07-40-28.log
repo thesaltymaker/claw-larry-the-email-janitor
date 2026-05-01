@@ -1,0 +1,28 @@
+[2026-04-11 11:40:28Z] === label.sh started ===
+[2026-04-11 11:40:28Z] Auth OK
+[2026-04-11 11:40:28Z] Sanitize: 
+[2026-04-11 11:40:28Z] DEBUG: validation raw result: 'OK total=10 label=9 keep=1'
+[2026-04-11 11:40:28Z] approved.json validation: OK total=10 label=9 keep=1
+[2026-04-11 11:40:28Z] To label: 9  |  To keep: 1
+[2026-04-11 11:40:28Z] Applying label Label_2751606050804256082 to 9 threads...
+[2026-04-11 11:40:28Z]   19cfd4b47e2a9506: Modified thread 19cfd4b47e2a9506
+[2026-04-11 11:40:29Z]   19cfced9d511c541: Modified thread 19cfced9d511c541
+[2026-04-11 11:40:30Z]   19cfc9bf28b74a8e: Modified thread 19cfc9bf28b74a8e
+[2026-04-11 11:40:31Z]   19cfc99bac668bfc: Modified thread 19cfc99bac668bfc
+[2026-04-11 11:40:32Z]   19cfbdf38182f6c0: Modified thread 19cfbdf38182f6c0
+[2026-04-11 11:40:33Z]   19cf89b52aafb355: Modified thread 19cf89b52aafb355
+[2026-04-11 11:40:33Z]   19cf6c1c0b3324d4: Modified thread 19cf6c1c0b3324d4
+[2026-04-11 11:40:34Z]   19cf63e300b117bb: Modified thread 19cf63e300b117bb
+[2026-04-11 11:40:34Z]   19cf3872b8edbe4f: Modified thread 19cf3872b8edbe4f
+[2026-04-11 11:40:34Z] All labels applied successfully.
+[2026-04-11 11:40:34Z] CSV written: /home/thesa/.openclaw/workspace/larry-the-email-janitor/output/logs/results_2026-04-11_07-40-28.csv
+[2026-04-11 11:40:34Z] Updated evaluated_emails.log (+10 entries)
+[2026-04-11 11:40:34Z] Updated last_processed_email.txt: 2026/03/15 (earliest email in batch)
+[2026-04-11 11:40:34Z] Post-label recount — labeled: 9, kept: 1, label_failures: 0
+[2026-04-11 11:40:34Z] === label.sh complete ===
+[2026-04-11 11:40:34Z]   Total evaluated:      10
+[2026-04-11 11:40:34Z]   Labeled:              9
+[2026-04-11 11:40:34Z]   Kept:                 1
+[2026-04-11 11:40:34Z]   Label failures:       0
+[2026-04-11 11:40:34Z]   CSV:                  /home/thesa/.openclaw/workspace/larry-the-email-janitor/output/logs/results_2026-04-11_07-40-28.csv
+[2026-04-11 11:40:34Z]   Log:                  /home/thesa/.openclaw/workspace/larry-the-email-janitor/output/logs/label_2026-04-11_07-40-28.log

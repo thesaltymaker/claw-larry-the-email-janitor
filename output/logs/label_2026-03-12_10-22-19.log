@@ -1,0 +1,43 @@
+[2026-03-12 14:22:19Z] === label.sh started ===
+[2026-03-12 14:22:19Z] Auth OK
+[2026-03-12 14:22:19Z] Sanitize: OK: no sanitization needed
+[2026-03-12 14:22:19Z] DEBUG: validation raw result: 'OK total=14 label=8 keep=6'
+[2026-03-12 14:22:19Z] approved.json validation: OK total=14 label=8 keep=6
+[2026-03-12 14:22:19Z] To label: 8  |  To keep: 6
+[2026-03-12 14:22:19Z] Applying label Label_2751606050804256082 to 8 threads...
+[2026-03-12 14:22:20Z]   194235c1aa428de7: Google API error (404 notFound): Requested entity was not found.
+[2026-03-12 14:22:20Z] WARNING: possible failure for 194235c1aa428de7
+[2026-03-12 14:22:20Z]   1941cef40be5036a: Google API error (404 notFound): Requested entity was not found.
+[2026-03-12 14:22:20Z] WARNING: possible failure for 1941cef40be5036a
+[2026-03-12 14:22:21Z]   1941a08d96480a0e: Google API error (404 notFound): Requested entity was not found.
+[2026-03-12 14:22:21Z] WARNING: possible failure for 1941a08d96480a0e
+[2026-03-12 14:22:21Z]   194190db811f524d: Google API error (404 notFound): Requested entity was not found.
+[2026-03-12 14:22:21Z] WARNING: possible failure for 194190db811f524d
+[2026-03-12 14:22:22Z]   194050f09141a571: Google API error (404 notFound): Requested entity was not found.
+[2026-03-12 14:22:22Z] WARNING: possible failure for 194050f09141a571
+[2026-03-12 14:22:22Z]   19403a4cb0fc55a9: Google API error (404 notFound): Requested entity was not found.
+[2026-03-12 14:22:22Z] WARNING: possible failure for 19403a4cb0fc55a9
+[2026-03-12 14:22:23Z]   1940330c89881e8a: Google API error (404 notFound): Requested entity was not found.
+[2026-03-12 14:22:23Z] WARNING: possible failure for 1940330c89881e8a
+[2026-03-12 14:22:23Z]   194031731e2f6870: Google API error (404 notFound): Requested entity was not found.
+[2026-03-12 14:22:23Z] WARNING: possible failure for 194031731e2f6870
+[2026-03-12 14:22:23Z] WARNING: 8 threads may have failed:
+[2026-03-12 14:22:23Z]   - 194235c1aa428de7
+[2026-03-12 14:22:23Z]   - 1941cef40be5036a
+[2026-03-12 14:22:23Z]   - 1941a08d96480a0e
+[2026-03-12 14:22:23Z]   - 194190db811f524d
+[2026-03-12 14:22:23Z]   - 194050f09141a571
+[2026-03-12 14:22:23Z]   - 19403a4cb0fc55a9
+[2026-03-12 14:22:23Z]   - 1940330c89881e8a
+[2026-03-12 14:22:23Z]   - 194031731e2f6870
+[2026-03-12 14:22:24Z] CSV written: /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-12_10-22-19.csv
+[2026-03-12 14:22:24Z] Updated evaluated_emails.log (+14 entries)
+[2026-03-12 14:22:24Z] Updated last_processed_email.txt: 2024/12/21 (earliest email in batch)
+[2026-03-12 14:22:24Z] Post-label recount — labeled: 8, kept: 6, label_failures: 8
+[2026-03-12 14:22:24Z] === label.sh complete ===
+[2026-03-12 14:22:24Z]   Total evaluated:      14
+[2026-03-12 14:22:24Z]   Labeled:              8
+[2026-03-12 14:22:24Z]   Kept:                 6
+[2026-03-12 14:22:24Z]   Label failures:       8
+[2026-03-12 14:22:24Z]   CSV:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-12_10-22-19.csv
+[2026-03-12 14:22:24Z]   Log:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/label_2026-03-12_10-22-19.log

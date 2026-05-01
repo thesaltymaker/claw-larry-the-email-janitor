@@ -1,0 +1,27 @@
+[2026-03-14 16:48:25Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-14 16:48:25Z] Using last_processed_email: 2023/02/04
+[2026-03-14 16:48:25Z] Cutoff date (normalised): 2023/02/04
+[2026-03-14 16:48:25Z] Searching Gmail: before:2023/02/04 --max 5
+[2026-03-14 16:48:26Z] Parsed 5 new emails to evaluate
+[2026-03-14 16:48:26Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-14T16:48:26Z]   [186163aa996f1d3f] noreply@youtube.com | New reply to a comment on "The GREAT PYRAMID Power Plant Hypothesis | 
+[2026-03-14T16:48:26Z]     has_attachment: False
+[2026-03-14T16:48:26Z]     => pending, fetching full body...
+[2026-03-14T16:48:27Z]     => pending (Larry evaluates)
+[2026-03-14T16:48:27Z]   [186134b4d031de3e] info@email.meetup.com | 📅 Just scheduled: Wood Shop Router Table 101 (Members Only)
+[2026-03-14T16:48:27Z]     has_attachment: False
+[2026-03-14T16:48:27Z]     => label (meetup sender domain)
+[2026-03-14T16:48:27Z]   [18612e9d45894563] info@yakimavalleyhops.com | Holy ship! Free Shipping Flash Sale!
+[2026-03-14T16:48:27Z]     has_attachment: False
+[2026-03-14T16:48:27Z]     => pending, fetching full body...
+[2026-03-14T16:48:28Z]     => pending (Larry evaluates)
+[2026-03-14T16:48:28Z]   [186124817523bf88] no-reply@info.prodigygame.com | February's Mythical Math Challenge — Are you in?
+[2026-03-14T16:48:28Z]     has_attachment: False
+[2026-03-14T16:48:28Z]     => pending, fetching full body...
+[2026-03-14T16:48:29Z]     => pending (Larry evaluates)
+[2026-03-14T16:48:29Z]   [1860e6cbd3603258] thesaltymaker@gmail.com | Gimme da loot 2
+[2026-03-14T16:48:29Z]     has_attachment: False
+[2026-03-14T16:48:29Z]     => keep (personal category label)
+[2026-03-14T16:48:29Z] Wrote 5 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-14 16:48:29Z] === fetch.sh complete ===
+[2026-03-14 16:48:29Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

@@ -1,0 +1,11 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+19d5530d3b6eca5f,worldofhyatt@loyalty.hyatt.com,Ends Soon: Save 20% on Your Next Points Purchase,2026-04-03,review-for-delete,larry,promotional email with no transactional data,ok
+19d54e4d50d14662,hello@wyze.com,Customize Your Home Security System,2026-04-03,review-for-delete,larry,promotional email with discount code but no order number,ok
+19d542622e939a14,no-reply@email.alltrails.com,Get 50% off Plus,2026-04-03,review-for-delete,rule,promotional subject,ok
+19d53e4b943a20af,info@mail.levi.com,Shop The Spring Event in stores,2026-04-03,review-for-delete,larry,promotional email with sale details but no order numbers,ok
+19d501df129140cc,info@mail.levi.com,Styles starting at $18,2026-04-02,review-for-delete,larry,promotional email with pricing but no order numbers,ok
+19d4fbf0243f800a,hello@wyze.com,Welcome to Wyze Here's 10% off your first order.,2026-04-02,review-for-delete,rule,promotional subject,ok
+19d4ed1490f91c9c,info@elevatecycling.com,We don't restock.,2026-04-02,review-for-delete,larry,promotional email about bike sales,ok
+19d5427619491f06,hello@jensonusa.com,Can you stop on a dime? New Magura at Jenson,2026-04-03,keep,larry,body contains promotional content but may have transactional context - keeping as safe default,n/a
+19d4eff260bdfd37,info@yakimavalleyhops.com,Upcoming Account Upgrades,2026-04-02,keep,larry,account update email - may contain important service information,n/a
+19d4e62ad8f7c5de,microcenter@email.microcenter.com,Keychron K10 Max Wireless Keyboard $99...FiFine A6T USB Condenser Mic Kit $49,2026-04-02,keep,larry,product promotion email but keeping as safe default due to potential transactional context,n/a

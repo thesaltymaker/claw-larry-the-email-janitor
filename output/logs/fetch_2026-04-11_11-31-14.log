@@ -1,0 +1,82 @@
+[2026-04-11 15:31:14Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-11 15:31:14Z] Using last_processed_email: 2025/10/08
+[2026-04-11 15:31:14Z] Cutoff date (normalised): 2025/10/08
+[2026-04-11 15:31:14Z] Searching Gmail: before:2025/10/08 --max 20
+[2026-04-11 15:31:15Z] Parsed 20 new emails to evaluate
+[2026-04-11 15:31:15Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-11T15:31:15Z]   [199c11d950311dfa] info@announcements.soundcloud.com | Weekly Download: New Black British Music, Plus Exclusive Playlists Cur
+[2026-04-11T15:31:15Z]     has_attachment: False
+[2026-04-11T15:31:15Z]     => label (soundcloud sender domain)
+[2026-04-11T15:31:15Z]   [199bfa27b710eb6f] hello@jensonusa.com | Prime Conditions: Trail Days Just Dropped.
+[2026-04-11T15:31:16Z]     has_attachment: False
+[2026-04-11T15:31:16Z]     => pending, fetching full body...
+[2026-04-11T15:31:16Z]     => pending (Larry evaluates)
+[2026-04-11T15:31:16Z]   [199bf82c4b47a25f] info@elevatecycling.com | 🚴 No time to ride? Here’s how to stay motivated
+[2026-04-11T15:31:17Z]     has_attachment: False
+[2026-04-11T15:31:17Z]     => pending, fetching full body...
+[2026-04-11T15:31:17Z]     => pending (Larry evaluates)
+[2026-04-11T15:31:17Z]   [199bf1fb82b0cb6f] competitivecyclist@b.competitivecyclist.com | Up to 50% off Flash Sale just dropped
+[2026-04-11T15:31:17Z]     has_attachment: False
+[2026-04-11T15:31:17Z]     => label (promotional subject)
+[2026-04-11T15:31:17Z]   [199bf1f53373f826] microcenter@email.microcenter.com | TECH DAYS 2 DAYS ONLY! AMD Ryzen 7 9800X3D $399
+[2026-04-11T15:31:18Z]     has_attachment: False
+[2026-04-11T15:31:18Z]     => pending, fetching full body...
+[2026-04-11T15:31:18Z]     => pending (Larry evaluates)
+[2026-04-11T15:31:18Z]   [199bae34b23b42b3] hello@jensonusa.com | Welcome Patagonia to Jenson: A Partnership Forged on Shared Values
+[2026-04-11T15:31:18Z]     has_attachment: False
+[2026-04-11T15:31:18Z]     => pending, fetching full body...
+[2026-04-11T15:31:19Z]     => pending (Larry evaluates)
+[2026-04-11T15:31:19Z]   [199b9670db6b00f9] edwardw@roadid.com | Meg Eckert is rewriting the limits of endurance.
+[2026-04-11T15:31:19Z]     has_attachment: False
+[2026-04-11T15:31:19Z]     => pending, fetching full body...
+[2026-04-11T15:31:20Z]     => pending (Larry evaluates)
+[2026-04-11T15:31:20Z]   [199b73c50819e9c6] info@mail.levi.com | All-time soft denim
+[2026-04-11T15:31:20Z]     has_attachment: False
+[2026-04-11T15:31:20Z]     => pending, fetching full body...
+[2026-04-11T15:31:20Z]     => pending (Larry evaluates)
+[2026-04-11T15:31:20Z]   [199b440d8737c7e8] edwardw@roadid.com | Cape Fear is calling…
+[2026-04-11T15:31:21Z]     has_attachment: False
+[2026-04-11T15:31:21Z]     => pending, fetching full body...
+[2026-04-11T15:31:21Z]     => pending (Larry evaluates)
+[2026-04-11T15:31:21Z]   [199b0d6413e3f8bb] info@mail.levi.com | 5-star favorites jeans
+[2026-04-11T15:31:21Z]     has_attachment: False
+[2026-04-11T15:31:21Z]     => pending, fetching full body...
+[2026-04-11T15:31:22Z]     => pending (Larry evaluates)
+[2026-04-11T15:31:22Z]   [199a1f17f30b4180] info@mail.levi.com | These jeans move with you
+[2026-04-11T15:31:22Z]     has_attachment: False
+[2026-04-11T15:31:22Z]     => pending, fetching full body...
+[2026-04-11T15:31:23Z]     => pending (Larry evaluates)
+[2026-04-11T15:31:23Z]   [199a10578974874b] info@mail.levi.com | Final hours on 30-50% off + free shipping & 2x points
+[2026-04-11T15:31:23Z]     has_attachment: False
+[2026-04-11T15:31:23Z]     => label (promotional subject)
+[2026-04-11T15:31:23Z]   [199a0f198ce65917] worldofhyatt@loyalty.hyatt.com | It’s Your Last Chance to Enjoy 20% off Points
+[2026-04-11T15:31:23Z]     has_attachment: False
+[2026-04-11T15:31:23Z]     => label (promotional subject)
+[2026-04-11T15:31:23Z]   [199a0a7dc79b03f0] hello@jensonusa.com | UP TO 25% OFF SELECT SCOTT ROAD & GRAVEL BIKES
+[2026-04-11T15:31:24Z]     has_attachment: False
+[2026-04-11T15:31:24Z]     => label (promotional subject)
+[2026-04-11T15:31:24Z]   [1999fa56df54823d] edwardw@roadid.com | The Spirit of Cape Fear. Now on your wrist.
+[2026-04-11T15:31:24Z]     has_attachment: False
+[2026-04-11T15:31:24Z]     => pending, fetching full body...
+[2026-04-11T15:31:24Z]     => pending (Larry evaluates)
+[2026-04-11T15:31:24Z]   [1999d15b3c8f2ee1] newsletter@news.geocaching.com | Celebrate International EarthCache Day 2025!
+[2026-04-11T15:31:25Z]     has_attachment: False
+[2026-04-11T15:31:25Z]     => pending, fetching full body...
+[2026-04-11T15:31:25Z]     => pending (Larry evaluates)
+[2026-04-11T15:31:25Z]   [1999bedacf431aad] info@mail.levi.com | Almost over! 30% off jeans + 2X points
+[2026-04-11T15:31:26Z]     has_attachment: False
+[2026-04-11T15:31:26Z]     => label (promotional subject)
+[2026-04-11T15:31:26Z]   [1999b781338a10e4] info@elevatecycling.com | How Pogacar won Worlds (and what you can copy)
+[2026-04-11T15:31:26Z]     has_attachment: False
+[2026-04-11T15:31:26Z]     => pending, fetching full body...
+[2026-04-11T15:31:26Z]     => pending (Larry evaluates)
+[2026-04-11T15:31:26Z]   [1999b72c69e41de3] hello@jensonusa.com | 20% Off Continues! Use Your Coupon Now.
+[2026-04-11T15:31:27Z]     has_attachment: False
+[2026-04-11T15:31:27Z]     => label (promotional subject)
+[2026-04-11T15:31:27Z]   [1999ae6ebeaf3ef4] microcenter@email.microcenter.com | Alienware 5090 Gaming Laptop $3199...ASUS 5070 Ti Gaming Laptop $1999
+[2026-04-11T15:31:27Z]     has_attachment: False
+[2026-04-11T15:31:27Z]     => pending, fetching full body...
+[2026-04-11T15:31:27Z]     => pending (Larry evaluates)
+[2026-04-11T15:31:27Z] Wrote 20 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-11 15:31:27Z] === fetch.sh complete ===
+[2026-04-11 15:31:27Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

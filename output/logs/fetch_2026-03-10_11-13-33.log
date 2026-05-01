@@ -1,0 +1,103 @@
+[2026-03-10 15:13:33Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-10 15:13:33Z] Using last_processed_date: 2025/07/31
+[2026-03-10 15:13:33Z] Cutoff date (normalised): 2025/07/31
+[2026-03-10 15:13:33Z] Searching Gmail: before:2025/07/31 --max 25
+[2026-03-10 15:13:34Z] Parsed 25 new emails to evaluate
+[2026-03-10 15:13:34Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-10T15:13:34Z]   [1985c0a1e38299f8] competitivecyclist@b.competitivecyclist.com | Shop the Rapha sale while you can...
+[2026-03-10T15:13:34Z]     has_attachment: False
+[2026-03-10T15:13:34Z]     => pending, fetching full body...
+[2026-03-10T15:13:35Z]     => pending (Larry evaluates)
+[2026-03-10T15:13:35Z]   [198595dacd9c31e4] newsletter@news.geocaching.com | Introducing Virtual Rewards 5.0 👻
+[2026-03-10T15:13:35Z]     has_attachment: False
+[2026-03-10T15:13:35Z]     => pending, fetching full body...
+[2026-03-10T15:13:36Z]     => pending (Larry evaluates)
+[2026-03-10T15:13:36Z]   [1985845ead7e9e39] info@announcements.soundcloud.com | Weekly Download: Essential Tracks for a Chicago Festival Weekend, Plus
+[2026-03-10T15:13:36Z]     has_attachment: False
+[2026-03-10T15:13:36Z]     => label (soundcloud sender)
+[2026-03-10T15:13:36Z]   [198580514763e344] hello@jensonusa.com | Hydrate to Ride Great
+[2026-03-10T15:13:36Z]     has_attachment: False
+[2026-03-10T15:13:36Z]     => pending, fetching full body...
+[2026-03-10T15:13:37Z]     => pending (Larry evaluates)
+[2026-03-10T15:13:37Z]   [19857910e5bf84ce] no-reply@email.alltrails.com | Let’s get you out there, Josh!
+[2026-03-10T15:13:37Z]     has_attachment: False
+[2026-03-10T15:13:37Z]     => pending, fetching full body...
+[2026-03-10T15:13:37Z]     => pending (Larry evaluates)
+[2026-03-10T15:13:37Z]   [1985702b41e4b62f] no-reply@marketing.lyftmail.com | You have an offer. It's ready to claim.
+[2026-03-10T15:13:38Z]     has_attachment: False
+[2026-03-10T15:13:38Z]     => pending, fetching full body...
+[2026-03-10T15:13:38Z]     => pending (Larry evaluates)
+[2026-03-10T15:13:38Z]   [198563734e3a396b] microcenter@email.microcenter.com | HP OMEN 16" Gaming Laptop $1299...Alienware 18" Gaming Laptop $3199
+[2026-03-10T15:13:39Z]     has_attachment: False
+[2026-03-10T15:13:39Z]     => pending, fetching full body...
+[2026-03-10T15:13:39Z]     => pending (Larry evaluates)
+[2026-03-10T15:13:39Z]   [198560e864b129a1] edwardw@roadid.com | Special Edition Badwater 135 IDs are almost gone.
+[2026-03-10T15:13:39Z]     has_attachment: False
+[2026-03-10T15:13:39Z]     => pending, fetching full body...
+[2026-03-10T15:13:40Z]     => pending (Larry evaluates)
+[2026-03-10T15:13:40Z]   [198560e85c8c082a] info@evocsports.us | How to Carry Stuff on Your Bike?
+[2026-03-10T15:13:40Z]     has_attachment: False
+[2026-03-10T15:13:40Z]     => pending, fetching full body...
+[2026-03-10T15:13:41Z]     => pending (Larry evaluates)
+[2026-03-10T15:13:41Z]   [19852376b7fcbe0d] info@mail.levi.com | Consider us influenced
+[2026-03-10T15:13:41Z]     has_attachment: False
+[2026-03-10T15:13:41Z]     => pending, fetching full body...
+[2026-03-10T15:13:41Z]     => pending (Larry evaluates)
+[2026-03-10T15:13:41Z]   [1984e58eafe9f3b5] Support@sweatgutr.com | GUTR: Order Shipped #216918
+[2026-03-10T15:13:42Z]     has_attachment: False
+[2026-03-10T15:13:42Z]     => keep (shipping/delivery in subject)
+[2026-03-10T15:13:42Z]   [1984cc63d4e82763] no-reply@email.alltrails.com | Find your perfect pack with new AllTrails × Topo Designs gear
+[2026-03-10T15:13:42Z]     has_attachment: False
+[2026-03-10T15:13:42Z]     => pending, fetching full body...
+[2026-03-10T15:13:43Z]     => pending (Larry evaluates)
+[2026-03-10T15:13:43Z]   [1984c704e5d1e59d] sales@silca.cc | 24 Hours Left on Sale Pricing
+[2026-03-10T15:13:43Z]     has_attachment: False
+[2026-03-10T15:13:43Z]     => pending, fetching full body...
+[2026-03-10T15:13:43Z]     => pending (Larry evaluates)
+[2026-03-10T15:13:43Z]   [19848bdd7786b572] info@mail.levi.com | Choose your jeans’ stretch level
+[2026-03-10T15:13:44Z]     has_attachment: False
+[2026-03-10T15:13:44Z]     => pending, fetching full body...
+[2026-03-10T15:13:44Z]     => pending (Larry evaluates)
+[2026-03-10T15:13:44Z]   [19847e0853362f7b] no-reply@m1.hpe-esp.hyatt.com | Your Account Summary – Where Off-the-Beaten-Path Leads To More
+[2026-03-10T15:13:44Z]     has_attachment: False
+[2026-03-10T15:13:44Z]     => pending, fetching full body...
+[2026-03-10T15:13:45Z]     => pending (Larry evaluates)
+[2026-03-10T15:13:45Z]   [198476986ce47de6] Support@sweatgutr.com | GUTR: Order Confirmed #216918
+[2026-03-10T15:13:45Z]     has_attachment: False
+[2026-03-10T15:13:45Z]     => keep (confirmation keyword in subject)
+[2026-03-10T15:13:45Z]   [198474afdccf41ec] sales@silca.cc | SILCA END OF TOUR SALE
+[2026-03-10T15:13:46Z]     has_attachment: False
+[2026-03-10T15:13:46Z]     => pending, fetching full body...
+[2026-03-10T15:13:46Z]     => pending (Larry evaluates)
+[2026-03-10T15:13:46Z]   [198471bcc41a2502] competitivecyclist@b.competitivecyclist.com | FINAL LAP: 20% off ends soon
+[2026-03-10T15:13:46Z]     has_attachment: False
+[2026-03-10T15:13:46Z]     => label (promotional subject)
+[2026-03-10T15:13:46Z]   [1984322ded74ac79] hello@jensonusa.com | NEW! VITTORIA TERRENO BRINGS CONFIDENCE IN EVERY CORNER
+[2026-03-10T15:13:47Z]     has_attachment: False
+[2026-03-10T15:13:47Z]     => pending, fetching full body...
+[2026-03-10T15:13:47Z]     => pending (Larry evaluates)
+[2026-03-10T15:13:47Z]   [1983de038a70b5bc] Hyatt@em.hyatt.com | Offer Extension: Get 20% More Points Before July 26
+[2026-03-10T15:13:47Z]     has_attachment: False
+[2026-03-10T15:13:47Z]     => pending, fetching full body...
+[2026-03-10T15:13:48Z]     => pending (Larry evaluates)
+[2026-03-10T15:13:48Z]   [1983da110d4478fb] competitivecyclist@b.competitivecyclist.com | 20% off coupon code just went live!
+[2026-03-10T15:13:48Z]     has_attachment: False
+[2026-03-10T15:13:48Z]     => label (promotional subject)
+[2026-03-10T15:13:48Z]   [1983d4d658702d20] no-reply@marketing.lyftmail.com | Go out on the town with 10% off 🤩
+[2026-03-10T15:13:49Z]     has_attachment: False
+[2026-03-10T15:13:49Z]     => label (promotional subject)
+[2026-03-10T15:13:49Z]   [1983d055deefb5fc] sales@silca.cc | SILCA END OF TOUR SALE
+[2026-03-10T15:13:49Z]     has_attachment: False
+[2026-03-10T15:13:49Z]     => pending, fetching full body...
+[2026-03-10T15:13:49Z]     => pending (Larry evaluates)
+[2026-03-10T15:13:49Z]   [1983c8a94789331b] microcenter@email.microcenter.com | CyberPower Standby UPS $54...HyperX Cloud III Gaming Headset $79
+[2026-03-10T15:13:50Z]     has_attachment: False
+[2026-03-10T15:13:50Z]     => pending, fetching full body...
+[2026-03-10T15:13:50Z]     => pending (Larry evaluates)
+[2026-03-10T15:13:50Z]   [1983c4f1eb6d221e] edwardw@roadid.com | Meet the Kidsafe ID.
+[2026-03-10T15:13:51Z]     has_attachment: False
+[2026-03-10T15:13:51Z]     => pending, fetching full body...
+[2026-03-10T15:13:51Z]     => pending (Larry evaluates)
+[2026-03-10T15:13:51Z] Wrote 25 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-10 15:13:51Z] === fetch.sh complete ===
+[2026-03-10 15:13:51Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

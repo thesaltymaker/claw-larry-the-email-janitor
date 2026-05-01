@@ -1,0 +1,46 @@
+[2026-04-11 11:24:00Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-11 11:24:00Z] Using last_processed_email: 2026/03/26
+[2026-04-11 11:24:00Z] Cutoff date (normalised): 2026/03/26
+[2026-04-11 11:24:00Z] Searching Gmail: before:2026/03/26 --max 10
+[2026-04-11 11:24:01Z] Parsed 10 new emails to evaluate
+[2026-04-11 11:24:01Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-11T11:24:01Z]   [19d2547317c723f1] info@email.meetup.com | 📅 Just scheduled: Intro to Fiber Laser
+[2026-04-11T11:24:02Z]     has_attachment: False
+[2026-04-11T11:24:02Z]     => label (meetup sender domain)
+[2026-04-11T11:24:02Z]   [19d215b59d97cf3a] info@mail.levi.com | Spring staples from $19.99
+[2026-04-11T11:24:02Z]     has_attachment: False
+[2026-04-11T11:24:02Z]     => pending, fetching full body...
+[2026-04-11T11:24:03Z]     => pending (Larry evaluates)
+[2026-04-11T11:24:03Z]   [19d2106f6af5e09f] newsletter@news.geocaching.com | Small icons, big impact: why geocaching attributes matter
+[2026-04-11T11:24:03Z]     has_attachment: False
+[2026-04-11T11:24:03Z]     => pending, fetching full body...
+[2026-04-11T11:24:04Z]     => pending (Larry evaluates)
+[2026-04-11T11:24:04Z]   [19d1ff465b71966f] microcenter@email.microcenter.com | Dell Alienware Aurora Gaming PC $2199! PowerSpec G760 Gaming PC $1999
+[2026-04-11T11:24:04Z]     has_attachment: False
+[2026-04-11T11:24:04Z]     => pending, fetching full body...
+[2026-04-11T11:24:05Z]     => pending (Larry evaluates)
+[2026-04-11T11:24:05Z]   [19d1bbb1fcb82a65] hello@jensonusa.com | Just Dropped: Patagonia Capilene® Cool at Jenson USA 🌿
+[2026-04-11T11:24:05Z]     has_attachment: False
+[2026-04-11T11:24:05Z]     => pending, fetching full body...
+[2026-04-11T11:24:06Z]     => pending (Larry evaluates)
+[2026-04-11T11:24:06Z]   [19d1b5083c588df1] info@yakimavalleyhops.com | 2025 Mosaic Flash Sale 🫐
+[2026-04-11T11:24:06Z]     has_attachment: False
+[2026-04-11T11:24:06Z]     => pending, fetching full body...
+[2026-04-11T11:24:06Z]     => pending (Larry evaluates)
+[2026-04-11T11:24:06Z]   [19d17d915a49e13b] info@mail.levi.com | A pair of 501® jeans for everyone
+[2026-04-11T11:24:07Z]     has_attachment: False
+[2026-04-11T11:24:07Z]     => pending, fetching full body...
+[2026-04-11T11:24:07Z]     => pending (Larry evaluates)
+[2026-04-11T11:24:07Z]   [19d130253cf39b2a] info@email.meetup.com | 📅 Just scheduled: Machine Shop Milling 101 (Members Only)
+[2026-04-11T11:24:08Z]     has_attachment: False
+[2026-04-11T11:24:08Z]     => label (meetup sender domain)
+[2026-04-11T11:24:08Z]   [19d11e91e008e2cd] info@mail.levi.com | 30% off select jeans, shorts and tops
+[2026-04-11T11:24:09Z]     has_attachment: False
+[2026-04-11T11:24:09Z]     => label (promotional subject)
+[2026-04-11T11:24:09Z]   [19d115925adc30c2] noreply@trailforks.com | Add Trail Reports to Your Recent Mountain Bike Activity
+[2026-04-11T11:24:09Z]     has_attachment: False
+[2026-04-11T11:24:09Z]     => pending, fetching full body...
+[2026-04-11T11:24:10Z]     => pending (Larry evaluates)
+[2026-04-11T11:24:10Z] Wrote 10 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-11 11:24:10Z] === fetch.sh complete ===
+[2026-04-11 11:24:10Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

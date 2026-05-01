@@ -1,0 +1,375 @@
+[2026-03-09 11:41:23Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-09 11:41:23Z] Using last_processed_date: 2019/12/22
+[2026-03-09 11:41:23Z] Cutoff date (normalised): 2019/12/22
+[2026-03-09 11:41:23Z] Searching Gmail: before:2019/12/22 --max 100
+[2026-03-09 11:41:25Z] Parsed 100 new emails to evaluate
+[2026-03-09 11:41:25Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-09T11:41:25Z]   [16f2998bfe630e42] info@meetup.com | Tomorrow: Join 6 Hackers at "Learn to Sew: Tribbles!"
+[2026-03-09T11:41:25Z]     has_attachment: False
+[2026-03-09T11:41:25Z]     => label (meetup event subject)
+[2026-03-09T11:41:25Z]   [16f28d39affae58b] hft@em.harborfreight.com | DON'T FORGET • Friends & Family 25% off Extended Through Sunday
+[2026-03-09T11:41:25Z]     has_attachment: False
+[2026-03-09T11:41:25Z]     => label (promotional subject)
+[2026-03-09T11:41:25Z]   [16f264ff57d3fa01] thesaltymaker@gmail.com | Weekend cottage
+[2026-03-09T11:41:26Z]     has_attachment: False
+[2026-03-09T11:41:26Z]     => keep (personal category label)
+[2026-03-09T11:41:26Z]   [16f261c46f23c077] info@meetup.com | Thursday: Can you make "3D Printing Guild"?
+[2026-03-09T11:41:26Z]     has_attachment: False
+[2026-03-09T11:41:26Z]     => pending, fetching full body...
+[2026-03-09T11:41:26Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:26Z]   [16f235a0eaf55dc6] info@meetup.com | Tomorrow: Join 22 Hackers at "Tampa Hackerspace Holiday Board Gaming a
+[2026-03-09T11:41:27Z]     has_attachment: False
+[2026-03-09T11:41:27Z]     => label (meetup event subject)
+[2026-03-09T11:41:27Z]   [16f231d7b6226a16] news@fujispray.com | Stay up to date with Fuji - December 2019
+[2026-03-09T11:41:27Z]     has_attachment: False
+[2026-03-09T11:41:27Z]     => pending, fetching full body...
+[2026-03-09T11:41:27Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:27Z]   [16f1f6007a5162b5] thesaltymaker@gmail.com | Jewelry stand
+[2026-03-09T11:41:28Z]     has_attachment: False
+[2026-03-09T11:41:28Z]     => keep (personal category label)
+[2026-03-09T11:41:28Z]   [16f1f3e14238c5aa] info@e.hyatt.com | Your Account Summary—Coming Soon: Off-Peak and Peak Point Redemption
+[2026-03-09T11:41:28Z]     has_attachment: False
+[2026-03-09T11:41:28Z]     => pending, fetching full body...
+[2026-03-09T11:41:29Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:29Z]   [16f1c228d8766942] hft@em.harborfreight.com | ALERT: 25% OFF EXTENDED • 4 Days Only
+[2026-03-09T11:41:29Z]     has_attachment: False
+[2026-03-09T11:41:29Z]     => label (promotional subject)
+[2026-03-09T11:41:29Z]   [16f1a6ecd7e5f110] info@meetup.com | Tomorrow: Join 4 Hackers at "3D Printer Deltamaker Orientation (member
+[2026-03-09T11:41:29Z]     has_attachment: False
+[2026-03-09T11:41:29Z]     => label (meetup event subject)
+[2026-03-09T11:41:29Z]   [16f1a335c11128d7] voice-noreply@google.com | New voicemail from (509) 376-1500
+[2026-03-09T11:41:30Z]     has_attachment: False
+[2026-03-09T11:41:30Z]     => pending, fetching full body...
+[2026-03-09T11:41:30Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:30Z]   [16f18bb6ffc93317] noreply@marketing.lyftmail.com | 10% off rides through December 24
+[2026-03-09T11:41:30Z]     has_attachment: False
+[2026-03-09T11:41:30Z]     => label (promotional subject)
+[2026-03-09T11:41:30Z]   [16f16a318847c9d6] twitch@sfmarketing.twitch.tv | Live Now. Fortnite. NFL Players. Streamer Bowl Showcase 2.
+[2026-03-09T11:41:31Z]     has_attachment: False
+[2026-03-09T11:41:31Z]     => pending, fetching full body...
+[2026-03-09T11:41:31Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:31Z]   [16f168a912cfd1f9] info@e.hyatt.com | Joshua, Here's Your Opportunity to Earn up to 50,000 Bonus Points + Fr
+[2026-03-09T11:41:31Z]     has_attachment: False
+[2026-03-09T11:41:31Z]     => pending, fetching full body...
+[2026-03-09T11:41:32Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:32Z]   [16f148cee63ae0f5] info@meetup.com | SKILL: Intro To Soldering on Monday, January 13
+[2026-03-09T11:41:32Z]     has_attachment: False
+[2026-03-09T11:41:32Z]     => pending, fetching full body...
+[2026-03-09T11:41:32Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:32Z]   [16f12382e865747f] hft@em.harborfreight.com | 🎁 12 Tools of Christmas • Your Choice Only $5 🎁
+[2026-03-09T11:41:33Z]     has_attachment: False
+[2026-03-09T11:41:33Z]     => pending, fetching full body...
+[2026-03-09T11:41:33Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:33Z]   [16f1215f285e6631] noreply@marketing.lyftmail.com | Last-minute shopping? Send a Lyft gift card
+[2026-03-09T11:41:33Z]     has_attachment: False
+[2026-03-09T11:41:33Z]     => pending, fetching full body...
+[2026-03-09T11:41:34Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:34Z]   [16f11f4772f65c81] twitch@sfmarketing.twitch.tv | Twitch Channel Points available today!
+[2026-03-09T11:41:34Z]     has_attachment: False
+[2026-03-09T11:41:34Z]     => pending, fetching full body...
+[2026-03-09T11:41:35Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:35Z]   [16f113fabd4a7ed4] info@meetup.com | Sunday: Join 5 Hackers at "Learn to Sew: Tribbles!"
+[2026-03-09T11:41:35Z]     has_attachment: False
+[2026-03-09T11:41:35Z]     => pending, fetching full body...
+[2026-03-09T11:41:35Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:35Z]   [16f0fd7bd2c42e35] info@meetup.com | Tomorrow: Can you make "Weekly Open Make Night"?
+[2026-03-09T11:41:36Z]     has_attachment: False
+[2026-03-09T11:41:36Z]     => pending, fetching full body...
+[2026-03-09T11:41:36Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:36Z]   [16f0b247e5461b35] info@meetup.com | Saturday: Join 15 Hackers at "Tampa Hackerspace Holiday Board Gaming a
+[2026-03-09T11:41:36Z]     has_attachment: False
+[2026-03-09T11:41:36Z]     => pending, fetching full body...
+[2026-03-09T11:41:37Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:37Z]   [16f0a412eea5808c] hft@em.harborfreight.com | FINAL DAY • Friends & Family Sale Ends Today
+[2026-03-09T11:41:37Z]     has_attachment: False
+[2026-03-09T11:41:37Z]     => pending, fetching full body...
+[2026-03-09T11:41:37Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:37Z]   [16f059970dd47bed] hft@em.harborfreight.com | HURRY: Your 25% off Friends and Family Coupon Expires Tomorrow!
+[2026-03-09T11:41:38Z]     has_attachment: False
+[2026-03-09T11:41:38Z]     => label (promotional subject)
+[2026-03-09T11:41:38Z]   [16f03edbff2606ef] info@meetup.com | Last chance: 3 events tomorrow
+[2026-03-09T11:41:38Z]     has_attachment: False
+[2026-03-09T11:41:38Z]     => label (promotional subject)
+[2026-03-09T11:41:38Z]   [16f0337b5fcec77a] no-reply@accounts.google.com | Help us protect you: Security advice from Google
+[2026-03-09T11:41:38Z]     has_attachment: False
+[2026-03-09T11:41:38Z]     => keep (personal category label)
+[2026-03-09T11:41:38Z]   [16f0201159663887] info@meetup.com | Thursday: Join 3 Hackers at "3D Printer Deltamaker Orientation (member
+[2026-03-09T11:41:39Z]     has_attachment: False
+[2026-03-09T11:41:39Z]     => pending, fetching full body...
+[2026-03-09T11:41:39Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:39Z]   [16eff8f1eb650f98] info@meetup.com | Tomorrow: Join 10 Hackers at "Laser Cutter Orientation"
+[2026-03-09T11:41:40Z]     has_attachment: False
+[2026-03-09T11:41:40Z]     => label (meetup event subject)
+[2026-03-09T11:41:40Z]   [16efd5f692c8dd63] hft@em.harborfreight.com | Don't Miss Out • Friends & Family Sale • Going on Now
+[2026-03-09T11:41:40Z]     has_attachment: False
+[2026-03-09T11:41:40Z]     => pending, fetching full body...
+[2026-03-09T11:41:40Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:40Z]   [16efcf02e706c956] info@meetup.com | Wednesday's Meetup: A waitlist is available for "Pen Turning Class (Da
+[2026-03-09T11:41:41Z]     has_attachment: False
+[2026-03-09T11:41:41Z]     => pending, fetching full body...
+[2026-03-09T11:41:41Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:41Z]   [16efccbb14d0c98f] thesaltymaker@gmail.com | Bench 1
+[2026-03-09T11:41:41Z]     has_attachment: False
+[2026-03-09T11:41:41Z]     => keep (personal category label)
+[2026-03-09T11:41:41Z]   [16efcca5063747ee] thesaltymaker@gmail.com | Bench 2
+[2026-03-09T11:41:42Z]     has_attachment: False
+[2026-03-09T11:41:42Z]     => keep (personal category label)
+[2026-03-09T11:41:42Z]   [16efa6efffd92111] thesaltymaker@gmail.com | Shapeoko sides
+[2026-03-09T11:41:42Z]     has_attachment: False
+[2026-03-09T11:41:42Z]     => keep (personal category label)
+[2026-03-09T11:41:42Z]   [16ef7b4afa440732] hft@em.harborfreight.com | Thank You
+[2026-03-09T11:41:42Z]     has_attachment: False
+[2026-03-09T11:41:42Z]     => pending, fetching full body...
+[2026-03-09T11:41:43Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:43Z]   [16ef78452a59b094] info@meetup.com | Tuesday: Can you make "Weekly Open Make Night"?
+[2026-03-09T11:41:43Z]     has_attachment: False
+[2026-03-09T11:41:43Z]     => pending, fetching full body...
+[2026-03-09T11:41:44Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:44Z]   [16ef66939c0f8c03] info@meetup.com | Tomorrow: Join 7 Hackers at "Introduction to 3D Printing with MatterCo
+[2026-03-09T11:41:44Z]     has_attachment: False
+[2026-03-09T11:41:44Z]     => label (meetup event subject)
+[2026-03-09T11:41:44Z]   [16ef64f4cfd24172] info@meetup.com | Learn to Sew: Tribbles! on Sunday, December 22
+[2026-03-09T11:41:44Z]     has_attachment: False
+[2026-03-09T11:41:44Z]     => pending, fetching full body...
+[2026-03-09T11:41:45Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:45Z]   [16ef2d26532b30f8] m379379@hotmail.com | Call
+[2026-03-09T11:41:45Z]     has_attachment: False
+[2026-03-09T11:41:45Z]     => keep (personal category label)
+[2026-03-09T11:41:45Z]   [16ef2c38fad7298d] bikefoolery@gmail.com | 
+[2026-03-09T11:41:45Z]     WARNING: metadata fetch failed for 16ef2c38fad7298d: Expecting value: line 1 column 1 (char 0)
+[2026-03-09T11:41:45Z]     => pending, fetching full body...
+[2026-03-09T11:41:46Z]     => WARNING: empty body response, leaving as pending
+[2026-03-09T11:41:46Z]   [16ef2bafa80a4181] info@meetup.com | Monday: Can you make "Pen Turning Class (Day 1 of 2)"?
+[2026-03-09T11:41:46Z]     has_attachment: False
+[2026-03-09T11:41:46Z]     => pending, fetching full body...
+[2026-03-09T11:41:46Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:46Z]   [16ef25e560049761] info@e.hyatt.com | Earn 3,000 Bonus Points For Each Paid Stay
+[2026-03-09T11:41:47Z]     has_attachment: False
+[2026-03-09T11:41:47Z]     => pending, fetching full body...
+[2026-03-09T11:41:47Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:47Z]   [16ef2587b8b2d690] thesaltymaker@gmail.com | Cork angels
+[2026-03-09T11:41:48Z]     has_attachment: False
+[2026-03-09T11:41:48Z]     => keep (personal category label)
+[2026-03-09T11:41:48Z]   [16ef1995f91f3ca4] twitch@sfmarketing.twitch.tv | LIVE NOW Twitch Rivals Highlight Stream w/ Juju Smith-Schuster, Nickeh
+[2026-03-09T11:41:48Z]     has_attachment: False
+[2026-03-09T11:41:48Z]     => pending, fetching full body...
+[2026-03-09T11:41:48Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:48Z]   [16ef0b5c2961a95e] voice-noreply@google.com | New voicemail from (512) 953-6037
+[2026-03-09T11:41:49Z]     has_attachment: False
+[2026-03-09T11:41:49Z]     => pending, fetching full body...
+[2026-03-09T11:41:49Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:49Z]   [16eef517ff282cc3] info@meetup.com | Last chance: 2 events tomorrow
+[2026-03-09T11:41:49Z]     has_attachment: False
+[2026-03-09T11:41:49Z]     => label (promotional subject)
+[2026-03-09T11:41:49Z]   [16eeeb58964d9ce4] hft@em.harborfreight.com | Tools Make Great Gifts
+[2026-03-09T11:41:50Z]     has_attachment: False
+[2026-03-09T11:41:50Z]     => pending, fetching full body...
+[2026-03-09T11:41:50Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:50Z]   [16eed01b35affb62] noreply@lyftmail.com | We're updating our Privacy Policy
+[2026-03-09T11:41:50Z]     has_attachment: False
+[2026-03-09T11:41:50Z]     => pending, fetching full body...
+[2026-03-09T11:41:51Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:51Z]   [16eec10330c59d0d] voice-noreply@google.com | New voicemail from (509) 438-1500
+[2026-03-09T11:41:51Z]     has_attachment: False
+[2026-03-09T11:41:51Z]     => pending, fetching full body...
+[2026-03-09T11:41:52Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:52Z]   [16eebac00e8f04ff] info@meetup.com | Don't forget: 3 events this Sunday
+[2026-03-09T11:41:52Z]     has_attachment: False
+[2026-03-09T11:41:52Z]     => pending, fetching full body...
+[2026-03-09T11:41:52Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:52Z]   [16eea28bd52bbcc2] info@meetup.com | Last chance: 3 events tomorrow
+[2026-03-09T11:41:53Z]     has_attachment: False
+[2026-03-09T11:41:53Z]     => label (promotional subject)
+[2026-03-09T11:41:53Z]   [16ee75b61abb49b5] info@meetup.com | Saturday: Join 11 Hackers at "Laser Cutter Orientation"
+[2026-03-09T11:41:53Z]     has_attachment: False
+[2026-03-09T11:41:53Z]     => pending, fetching full body...
+[2026-03-09T11:41:53Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:53Z]   [16ee7261f96321ae] info@meetup.com | Tomorrow: Join 11 Hackers at "Learn to Soldering Holiday Edition. Make
+[2026-03-09T11:41:54Z]     has_attachment: False
+[2026-03-09T11:41:54Z]     => label (meetup event subject)
+[2026-03-09T11:41:54Z]   [16ee6ea97e73abfe] noreply@mojang.com | Mojang email verification K9H2
+[2026-03-09T11:41:54Z]     has_attachment: False
+[2026-03-09T11:41:54Z]     => pending, fetching full body...
+[2026-03-09T11:41:55Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:55Z]   [16ee67cc72650563] hft@em.harborfreight.com | LAST CHANCE for Black Friday Prices • Sale Ends Today
+[2026-03-09T11:41:55Z]     has_attachment: False
+[2026-03-09T11:41:55Z]     => label (promotional subject)
+[2026-03-09T11:41:55Z]   [16ee29b8617b3a77] info@meetup.com | How was Make THS Better Workday?
+[2026-03-09T11:41:55Z]     has_attachment: False
+[2026-03-09T11:41:55Z]     => pending, fetching full body...
+[2026-03-09T11:41:56Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:56Z]   [16ee21a89c896068] hft@em.harborfreight.com | DON'T FORGET • Extended Black Friday Sale Ends Sunday
+[2026-03-09T11:41:56Z]     has_attachment: False
+[2026-03-09T11:41:56Z]     => pending, fetching full body...
+[2026-03-09T11:41:56Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:56Z]   [16ee0445d652934b] info@meetup.com | Aaron RSVPed to Woodshop Tool Sign Off-Jointer, Planer, & Bandsaw (Mem
+[2026-03-09T11:41:57Z]     has_attachment: False
+[2026-03-09T11:41:57Z]     => pending, fetching full body...
+[2026-03-09T11:41:57Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:57Z]   [16ede02e678133e2] info@meetup.com | Thursday: Join 8 Hackers at "Introduction to 3D Printing with MatterCo
+[2026-03-09T11:41:58Z]     has_attachment: False
+[2026-03-09T11:41:58Z]     => pending, fetching full body...
+[2026-03-09T11:41:58Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:58Z]   [16eddd5fbdf47e2e] noreply@marketing.lyftmail.com | You're invited to join Lyft Pink. ✨
+[2026-03-09T11:41:58Z]     has_attachment: False
+[2026-03-09T11:41:58Z]     => pending, fetching full body...
+[2026-03-09T11:41:59Z]     => pending (Larry evaluates)
+[2026-03-09T11:41:59Z]   [16edc1dafe5e4828] thesaltymaker@gmail.com | Vesa mounts
+[2026-03-09T11:41:59Z]     has_attachment: False
+[2026-03-09T11:41:59Z]     => keep (personal category label)
+[2026-03-09T11:41:59Z]   [16edbb4fcd170b53] twitch@sfmarketing.twitch.tv | daylaughter: Want to know what's live on Twitch? Open now!
+[2026-03-09T11:41:59Z]     has_attachment: False
+[2026-03-09T11:41:59Z]     => pending, fetching full body...
+[2026-03-09T11:42:00Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:00Z]   [16edb8e854b8dcc3] info@meetup.com | Make a Keepsake Box (STEM Class: READ DETAILS) on Sunday, December 15
+[2026-03-09T11:42:00Z]     has_attachment: False
+[2026-03-09T11:42:00Z]     => pending, fetching full body...
+[2026-03-09T11:42:00Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:00Z]   [16edb89cf2c7f5b5] info@meetup.com | Jan 2020 Homebrew Hillsborough: Workhouse on Friday, January 31
+[2026-03-09T11:42:01Z]     has_attachment: False
+[2026-03-09T11:42:01Z]     => pending, fetching full body...
+[2026-03-09T11:42:01Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:01Z]   [16eda4ade9a23c40] hft@em.harborfreight.com | BLACK FRIDAY SALE EXTENDED • 3 Days Only • Save up to 90%
+[2026-03-09T11:42:01Z]     has_attachment: False
+[2026-03-09T11:42:01Z]     => pending, fetching full body...
+[2026-03-09T11:42:02Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:02Z]   [16ed8ce1b7428809] noreply@marketing.lyftmail.com | Josh's November with Lyft
+[2026-03-09T11:42:02Z]     has_attachment: False
+[2026-03-09T11:42:02Z]     => pending, fetching full body...
+[2026-03-09T11:42:03Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:03Z]   [16ed71108ba2ca8f] info@meetup.com | Don't forget: 2 events this Wednesday
+[2026-03-09T11:42:03Z]     has_attachment: False
+[2026-03-09T11:42:03Z]     => pending, fetching full body...
+[2026-03-09T11:42:03Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:03Z]   [16ed63757c860429] info@meetup.com | See you at: Make THS Better Workday
+[2026-03-09T11:42:04Z]     has_attachment: False
+[2026-03-09T11:42:04Z]     => pending, fetching full body...
+[2026-03-09T11:42:04Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:04Z]   [16ed32da968d621f] info@e.hyatt.com | Coming Soon: Off-peak and Peak Point Redemption
+[2026-03-09T11:42:04Z]     has_attachment: False
+[2026-03-09T11:42:04Z]     => pending, fetching full body...
+[2026-03-09T11:42:05Z]     => KEEP (confirmation number in body)
+[2026-03-09T11:42:05Z]   [16ed1e4756d25063] info@meetup.com | Don't forget: 3 events this Tuesday
+[2026-03-09T11:42:05Z]     has_attachment: False
+[2026-03-09T11:42:05Z]     => pending, fetching full body...
+[2026-03-09T11:42:06Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:06Z]   [16ed0e364095c94e] hft@em.harborfreight.com | RED TAG SALE
+[2026-03-09T11:42:06Z]     has_attachment: False
+[2026-03-09T11:42:06Z]     => pending, fetching full body...
+[2026-03-09T11:42:06Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:06Z]   [16ed06692c433a14] info@meetup.com | Last chance: 2 events tomorrow
+[2026-03-09T11:42:07Z]     has_attachment: False
+[2026-03-09T11:42:07Z]     => label (promotional subject)
+[2026-03-09T11:42:07Z]   [16ecebabfb97a97c] info@meetup.com | Run Python Code in a Serverless Setting with Azure Functions  on Wedne
+[2026-03-09T11:42:07Z]     has_attachment: False
+[2026-03-09T11:42:07Z]     => pending, fetching full body...
+[2026-03-09T11:42:07Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:07Z]   [16ece9baeb09221a] info@meetup.com | Richard Hagen RSVPed to Woodshop Tool Sign Off-Jointer, Planer, & Band
+[2026-03-09T11:42:08Z]     has_attachment: False
+[2026-03-09T11:42:08Z]     => pending, fetching full body...
+[2026-03-09T11:42:08Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:08Z]   [16ece8b8155d6bbe] info@meetup.com | Monday: Join 11 Hackers at "Learn to Soldering Holiday Edition. Make a
+[2026-03-09T11:42:08Z]     has_attachment: False
+[2026-03-09T11:42:08Z]     => pending, fetching full body...
+[2026-03-09T11:42:09Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:09Z]   [16ecd5f5b8d51549] thesaltymaker@gmail.com | Space men 2
+[2026-03-09T11:42:09Z]     has_attachment: False
+[2026-03-09T11:42:09Z]     => keep (personal category label)
+[2026-03-09T11:42:09Z]   [16ecd5ccb94aed53] thesaltymaker@gmail.com | Space men
+[2026-03-09T11:42:09Z]     has_attachment: False
+[2026-03-09T11:42:09Z]     => keep (personal category label)
+[2026-03-09T11:42:09Z]   [16ecbc744bd0f57e] info@meetup.com | Events this week with Hackers
+[2026-03-09T11:42:10Z]     has_attachment: False
+[2026-03-09T11:42:10Z]     => pending, fetching full body...
+[2026-03-09T11:42:10Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:10Z]   [16ec7c878e4c14a1] info@meetup.com | Tomorrow: Join 6 Hackers at "THS Member Meeting"
+[2026-03-09T11:42:11Z]     has_attachment: False
+[2026-03-09T11:42:11Z]     => label (meetup event subject)
+[2026-03-09T11:42:11Z]   [16ec3943df2018a5] info@meetup.com | David Twyford RSVPed to Woodshop Tool Sign Off-Jointer, Planer, & Band
+[2026-03-09T11:42:11Z]     has_attachment: False
+[2026-03-09T11:42:11Z]     => pending, fetching full body...
+[2026-03-09T11:42:11Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:11Z]   [16ec350f5e565b58] noreply@youtube.com | New reply on "Forgot to comment and like, so I’m back. Thanks for shar
+[2026-03-09T11:42:12Z]     has_attachment: False
+[2026-03-09T11:42:12Z]     => pending, fetching full body...
+[2026-03-09T11:42:12Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:12Z]   [16ec34ef9838d790] noreply@youtube.com | Matt Lane loves your comment
+[2026-03-09T11:42:12Z]     has_attachment: False
+[2026-03-09T11:42:12Z]     => pending, fetching full body...
+[2026-03-09T11:42:13Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:13Z]   [16ec21830167317e] info@meetup.com | Saturday: Join 10 Hackers at "Make THS Better Workday"
+[2026-03-09T11:42:13Z]     has_attachment: False
+[2026-03-09T11:42:13Z]     => pending, fetching full body...
+[2026-03-09T11:42:13Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:13Z]   [16ebf3b12596756d] no-reply@twitch.tv | Update to your streamer notifications
+[2026-03-09T11:42:14Z]     has_attachment: False
+[2026-03-09T11:42:14Z]     => pending, fetching full body...
+[2026-03-09T11:42:14Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:14Z]   [16ebd67374b7df9f] info@meetup.com | Andres Martinez RSVPed to Woodshop Tool Sign Off-Jointer, Planer, & Ba
+[2026-03-09T11:42:14Z]     has_attachment: False
+[2026-03-09T11:42:14Z]     => pending, fetching full body...
+[2026-03-09T11:42:15Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:15Z]   [16ebbd1dea9736e0] info@meetup.com | Last chance: 3 events tomorrow
+[2026-03-09T11:42:15Z]     has_attachment: False
+[2026-03-09T11:42:15Z]     => label (promotional subject)
+[2026-03-09T11:42:15Z]   [16eb9fd466a818b6] noreply@marketing.lyftmail.com | Buy your Ride Pass before December 2
+[2026-03-09T11:42:16Z]     has_attachment: False
+[2026-03-09T11:42:16Z]     => pending, fetching full body...
+[2026-03-09T11:42:16Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:16Z]   [16eb8ced37b1fe9c] info@meetup.com | Milo RSVPed to Woodshop Tool Sign Off-Jointer, Planer, & Bandsaw (Memb
+[2026-03-09T11:42:16Z]     has_attachment: False
+[2026-03-09T11:42:16Z]     => pending, fetching full body...
+[2026-03-09T11:42:17Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:17Z]   [16eb824f2a31a311] info@meetup.com | Don't forget: 2 events this Thursday
+[2026-03-09T11:42:17Z]     has_attachment: False
+[2026-03-09T11:42:17Z]     => pending, fetching full body...
+[2026-03-09T11:42:17Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:17Z]   [16eb46347d67bb42] thesaltymaker@gmail.com | Today turkey
+[2026-03-09T11:42:18Z]     has_attachment: False
+[2026-03-09T11:42:18Z]     => keep (personal category label)
+[2026-03-09T11:42:18Z]   [16eb016a8f8c883a] no-reply@lyftmail.com | Your ride with Suhan on November 27
+[2026-03-09T11:42:18Z]     has_attachment: False
+[2026-03-09T11:42:18Z]     => keep (ride receipt)
+[2026-03-09T11:42:18Z]   [16eafc7599373f39] info@meetup.com | Pen Turning Class (Day 1 of 2) on Monday, December 16
+[2026-03-09T11:42:18Z]     has_attachment: False
+[2026-03-09T11:42:18Z]     => pending, fetching full body...
+[2026-03-09T11:42:19Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:19Z]   [16eaf5f9d54b1554] info@meetup.com | Tuesday: Join 4 Hackers at "THS Member Meeting"
+[2026-03-09T11:42:19Z]     has_attachment: False
+[2026-03-09T11:42:19Z]     => pending, fetching full body...
+[2026-03-09T11:42:20Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:20Z]   [16eaf3e5c54239cc] no-reply@lyftmail.com | Your ride with Idalmis on November 27
+[2026-03-09T11:42:20Z]     has_attachment: False
+[2026-03-09T11:42:20Z]     => keep (ride receipt)
+[2026-03-09T11:42:20Z]   [16eaa9b9db87d175] thesaltymaker@gmail.com | 3 phase vac
+[2026-03-09T11:42:20Z]     has_attachment: False
+[2026-03-09T11:42:20Z]     => keep (personal category label)
+[2026-03-09T11:42:20Z]   [16eaa9ad6e1ac9fe] thesaltymaker@gmail.com | VR fun
+[2026-03-09T11:42:21Z]     has_attachment: False
+[2026-03-09T11:42:21Z]     => keep (personal category label)
+[2026-03-09T11:42:21Z]   [16ea907e6c732c04] info@meetup.com | Tampa Hackerspace Holiday Board Gaming and Pot Luck on Saturday, Decem
+[2026-03-09T11:42:21Z]     has_attachment: False
+[2026-03-09T11:42:21Z]     => pending, fetching full body...
+[2026-03-09T11:42:22Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:22Z]   [16ea7c85683a2194] info@meetup.com | Events this week with Hackers or Suncoast Developers Guild Members
+[2026-03-09T11:42:22Z]     has_attachment: False
+[2026-03-09T11:42:22Z]     => pending, fetching full body...
+[2026-03-09T11:42:22Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:22Z]   [16ea3e8fb3bd8590] info@meetup.com | Pen Turning Class (Day 1 of 2) on Wednesday, December 11
+[2026-03-09T11:42:23Z]     has_attachment: False
+[2026-03-09T11:42:23Z]     => pending, fetching full body...
+[2026-03-09T11:42:23Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:23Z]   [16ea3bca7922bd5b] info@meetup.com | Tomorrow: Join 8 Hackers at "Weekly Open Make Night"
+[2026-03-09T11:42:23Z]     has_attachment: False
+[2026-03-09T11:42:23Z]     => label (meetup event subject)
+[2026-03-09T11:42:23Z]   [16ea38d7db77aee5] info@meetup.com | Don't forget: 3 events this Sunday
+[2026-03-09T11:42:24Z]     has_attachment: False
+[2026-03-09T11:42:24Z]     => pending, fetching full body...
+[2026-03-09T11:42:24Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:24Z]   [16e9417814fec45c] info@meetup.com | Learn to Soldering Holiday Edition. Make a Christmas Tree or Menorah o
+[2026-03-09T11:42:24Z]     has_attachment: False
+[2026-03-09T11:42:24Z]     => pending, fetching full body...
+[2026-03-09T11:42:25Z]     => pending (Larry evaluates)
+[2026-03-09T11:42:25Z] Wrote 100 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-09 11:42:25Z] === fetch.sh complete ===
+[2026-03-09 11:42:25Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

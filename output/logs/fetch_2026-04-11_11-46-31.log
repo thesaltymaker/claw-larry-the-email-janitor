@@ -1,0 +1,88 @@
+[2026-04-11 15:46:31Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-11 15:46:31Z] Using last_processed_email: 2025/09/23
+[2026-04-11 15:46:31Z] Cutoff date (normalised): 2025/09/23
+[2026-04-11 15:46:31Z] Searching Gmail: before:2025/09/23 --max 20
+[2026-04-11 15:46:32Z] Parsed 20 new emails to evaluate
+[2026-04-11 15:46:32Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-11T15:46:32Z]   [1997370ce0e50757] info@mail.levi.com | It’s officially fall
+[2026-04-11T15:46:33Z]     has_attachment: False
+[2026-04-11T15:46:33Z]     => pending, fetching full body...
+[2026-04-11T15:46:33Z]     => pending (Larry evaluates)
+[2026-04-11T15:46:33Z]   [19972ac9d6a9b4fd] Hyatt@em.hyatt.com | Earn up to 60,000 Bonus Points Toward Future Stays
+[2026-04-11T15:46:33Z]     has_attachment: False
+[2026-04-11T15:46:33Z]     => pending, fetching full body...
+[2026-04-11T15:46:34Z]     => pending (Larry evaluates)
+[2026-04-11T15:46:34Z]   [19972a8ee2c3ecae] info@mail.levi.com | 30% off sitewide + 2X points
+[2026-04-11T15:46:34Z]     has_attachment: False
+[2026-04-11T15:46:34Z]     => label (promotional subject)
+[2026-04-11T15:46:34Z]   [19972991a5681c86] worldofhyatt@loyalty.hyatt.com | Reminder: Earn up to 20K Bonus Points with an App-Exclusive Offer
+[2026-04-11T15:46:35Z]     has_attachment: False
+[2026-04-11T15:46:35Z]     => pending, fetching full body...
+[2026-04-11T15:46:35Z]     => pending (Larry evaluates)
+[2026-04-11T15:46:35Z]   [1996f1e3ce517e1d] hello@jensonusa.com | Fall Officially Starts Tomorrow. But the End of Summer Bike Sale Is St
+[2026-04-11T15:46:35Z]     has_attachment: False
+[2026-04-11T15:46:35Z]     => pending, fetching full body...
+[2026-04-11T15:46:36Z]     => pending (Larry evaluates)
+[2026-04-11T15:46:36Z]   [1996ccc1bbca3030] sales@silca.cc | A saddle bag built like the rest of your bike
+[2026-04-11T15:46:36Z]     has_attachment: False
+[2026-04-11T15:46:36Z]     => pending, fetching full body...
+[2026-04-11T15:46:37Z]     => pending (Larry evaluates)
+[2026-04-11T15:46:37Z]   [1996c2603714b9c5] edwardw@roadid.com | Tickled pink? Us too.
+[2026-04-11T15:46:37Z]     has_attachment: False
+[2026-04-11T15:46:37Z]     => pending, fetching full body...
+[2026-04-11T15:46:37Z]     => pending (Larry evaluates)
+[2026-04-11T15:46:37Z]   [19968f31b86eb3fb] competitivecyclist@b.competitivecyclist.com | Our bestselling apparel on sale now
+[2026-04-11T15:46:38Z]     has_attachment: False
+[2026-04-11T15:46:38Z]     => pending, fetching full body...
+[2026-04-11T15:46:38Z]     => pending (Larry evaluates)
+[2026-04-11T15:46:38Z]   [1996851b549b133b] info@mail.levi.com | The fit in all its forms
+[2026-04-11T15:46:38Z]     has_attachment: False
+[2026-04-11T15:46:38Z]     => pending, fetching full body...
+[2026-04-11T15:46:39Z]     => pending (Larry evaluates)
+[2026-04-11T15:46:39Z]   [1996774fa2fe6519] competitivecyclist@b.competitivecyclist.com | 💥Get 10% back on every purchase
+[2026-04-11T15:46:39Z]     has_attachment: False
+[2026-04-11T15:46:39Z]     => pending, fetching full body...
+[2026-04-11T15:46:39Z]     => pending (Larry evaluates)
+[2026-04-11T15:46:39Z]   [199637fb35ab86c2] hello@jensonusa.com | This is the way we pack our gear: camp organization, done right.
+[2026-04-11T15:46:40Z]     has_attachment: False
+[2026-04-11T15:46:40Z]     => pending, fetching full body...
+[2026-04-11T15:46:40Z]     => pending (Larry evaluates)
+[2026-04-11T15:46:40Z]   [19962ba9e669aa8b] info@evocsports.us | Meet EVOC’s Multicolor Collection
+[2026-04-11T15:46:41Z]     has_attachment: False
+[2026-04-11T15:46:41Z]     => pending, fetching full body...
+[2026-04-11T15:46:41Z]     => pending (Larry evaluates)
+[2026-04-11T15:46:41Z]   [1996215943ffb2bc] info@mail.levi.com | If you're not early, you're late
+[2026-04-11T15:46:41Z]     has_attachment: False
+[2026-04-11T15:46:41Z]     => pending, fetching full body...
+[2026-04-11T15:46:42Z]     => pending (Larry evaluates)
+[2026-04-11T15:46:42Z]   [1995ed1dc5592be4] info@mail.levi.com | New: Bootcut jeans
+[2026-04-11T15:46:42Z]     has_attachment: False
+[2026-04-11T15:46:42Z]     => pending, fetching full body...
+[2026-04-11T15:46:43Z]     => pending (Larry evaluates)
+[2026-04-11T15:46:43Z]   [1995eb3f1e5793d4] hello@jensonusa.com | Seasonal Suspension Check? We've got what you need.
+[2026-04-11T15:46:43Z]     has_attachment: False
+[2026-04-11T15:46:43Z]     => pending, fetching full body...
+[2026-04-11T15:46:43Z]     => pending (Larry evaluates)
+[2026-04-11T15:46:43Z]   [1995dfecca9825a1] info@brusso.com | Limited Brusso Gear Just Dropped – Don’t Miss Out!
+[2026-04-11T15:46:44Z]     has_attachment: False
+[2026-04-11T15:46:44Z]     => pending, fetching full body...
+[2026-04-11T15:46:44Z]     => pending (Larry evaluates)
+[2026-04-11T15:46:44Z]   [1995d9b3261f9315] no-reply@email.alltrails.com | This weekend: Explore Main and Lakeside Trail Loop and more
+[2026-04-11T15:46:44Z]     has_attachment: False
+[2026-04-11T15:46:44Z]     => pending, fetching full body...
+[2026-04-11T15:46:45Z]     => pending (Larry evaluates)
+[2026-04-11T15:46:45Z]   [1995d73d30dea05b] info@elevatecycling.com | Hey, Joshua! Thursday Gear Drop is live 🚴
+[2026-04-11T15:46:45Z]     has_attachment: False
+[2026-04-11T15:46:45Z]     => pending, fetching full body...
+[2026-04-11T15:46:46Z]     => pending (Larry evaluates)
+[2026-04-11T15:46:46Z]   [1995cf0eb97f86e0] microcenter@email.microcenter.com | GE Surge Protector $10...HP KE203 Thermal Label Printer $179
+[2026-04-11T15:46:46Z]     has_attachment: False
+[2026-04-11T15:46:46Z]     => pending, fetching full body...
+[2026-04-11T15:46:46Z]     => pending (Larry evaluates)
+[2026-04-11T15:46:46Z]   [199591431d0dd625] competitivecyclist@b.competitivecyclist.com | Introducing our all-new loyalty program🏔️
+[2026-04-11T15:46:47Z]     has_attachment: False
+[2026-04-11T15:46:47Z]     => pending, fetching full body...
+[2026-04-11T15:46:47Z]     => pending (Larry evaluates)
+[2026-04-11T15:46:47Z] Wrote 20 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-11 15:46:47Z] === fetch.sh complete ===
+[2026-04-11 15:46:47Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

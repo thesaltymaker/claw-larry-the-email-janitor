@@ -1,0 +1,4 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+198875598a7fdcfd,rule,ride reservation confirmation,,keep,,,n/a
+1987c18d666d0dfe,rule,ride receipt,,keep,,,n/a
+19857910e5bf84ce,rule,ride confirmation,,keep,,,n/a

@@ -1,0 +1,95 @@
+[2026-03-09 18:27:22Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-09 18:27:22Z] Using last_processed_date: 2025/01/03
+[2026-03-09 18:27:22Z] Cutoff date (normalised): 2025/01/03
+[2026-03-09 18:27:22Z] Searching Gmail: before:2025/01/03 --max 25
+[2026-03-09 18:27:23Z] Parsed 25 new emails to evaluate
+[2026-03-09 18:27:23Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-09T18:27:23Z]   [1942907e9cd1c438] thesaltymaker@gmail.com | Sawstop brake cartridge
+[2026-03-09T18:27:23Z]     has_attachment: False
+[2026-03-09T18:27:23Z]     => keep (personal category label)
+[2026-03-09T18:27:23Z]   [1942902a6cc685b1] thesaltymaker@gmail.com | Sawstop intermittent red light
+[2026-03-09T18:27:24Z]     has_attachment: False
+[2026-03-09T18:27:24Z]     => keep (personal category label)
+[2026-03-09T18:27:24Z]   [19428817f2ce2c19] info@mail.levi.com | You’re gonna wanna take a look at these
+[2026-03-09T18:27:24Z]     has_attachment: False
+[2026-03-09T18:27:24Z]     => pending, fetching full body...
+[2026-03-09T18:27:25Z]     => pending (Larry evaluates)
+[2026-03-09T18:27:25Z]   [194273d0b556fa15] competitivecyclist@b.competitivecyclist.com | Don’t miss out: Rapha Sale is rolling
+[2026-03-09T18:27:25Z]     has_attachment: False
+[2026-03-09T18:27:25Z]     => pending, fetching full body...
+[2026-03-09T18:27:25Z]     => pending (Larry evaluates)
+[2026-03-09T18:27:25Z]   [194235c1aa428de7] info@mail.levi.com | Styles to go with your resolutions
+[2026-03-09T18:27:26Z]     has_attachment: False
+[2026-03-09T18:27:26Z]     => pending, fetching full body...
+[2026-03-09T18:27:26Z]     => pending (Larry evaluates)
+[2026-03-09T18:27:26Z]   [19422169f78cb36d] competitivecyclist@b.competitivecyclist.com | 🎆 Up to 50% off New Year Sale 🎆
+[2026-03-09T18:27:26Z]     has_attachment: False
+[2026-03-09T18:27:26Z]     => label (promotional subject)
+[2026-03-09T18:27:26Z]   [1941e2359bdb59e0] info@mail.levi.com | Extra 50% Off Sale Starts NOW
+[2026-03-09T18:27:27Z]     has_attachment: False
+[2026-03-09T18:27:27Z]     => label (promotional subject)
+[2026-03-09T18:27:27Z]   [1941e1c12a71e1e8] alssportinggoods@pr.alssportinggoods.emailpowerreviews.com | Review your purchase from Als.com
+[2026-03-09T18:27:27Z]     has_attachment: False
+[2026-03-09T18:27:27Z]     => keep (order in subject)
+[2026-03-09T18:27:27Z]   [1941dcc7837ada9b] newsletter@news.geocaching.com | Confirmed souvenir moments in 2025
+[2026-03-09T18:27:27Z]     has_attachment: False
+[2026-03-09T18:27:27Z]     => keep (confirmation keyword in subject)
+[2026-03-09T18:27:27Z]   [1941d5be41c2196c] microcenter@email.microcenter.com | CyberpowerPC Gamer PC $1599...PowerSpec 7950X3D PC $1399
+[2026-03-09T18:27:28Z]     has_attachment: False
+[2026-03-09T18:27:28Z]     => pending, fetching full body...
+[2026-03-09T18:27:28Z]     => pending (Larry evaluates)
+[2026-03-09T18:27:28Z]   [1941cef40be5036a] competitivecyclist@b.competitivecyclist.com | New Year’s cheers! Up to 50% off sale
+[2026-03-09T18:27:29Z]     has_attachment: False
+[2026-03-09T18:27:29Z]     => label (promotional subject)
+[2026-03-09T18:27:29Z]   [1941a08d96480a0e] competitivecyclist@b.competitivecyclist.com | The little things that keep the heat
+[2026-03-09T18:27:29Z]     has_attachment: False
+[2026-03-09T18:27:29Z]     => pending, fetching full body...
+[2026-03-09T18:27:29Z]     => pending (Larry evaluates)
+[2026-03-09T18:27:29Z]   [194196b57af6fcb5] info@announcements.soundcloud.com | Party Bangers 2024: Club Edition, Plus an Exclusive Interview with Hou
+[2026-03-09T18:27:30Z]     has_attachment: False
+[2026-03-09T18:27:30Z]     => label (soundcloud sender)
+[2026-03-09T18:27:30Z]   [194190db811f524d] info@mail.levi.com | 2024’s greatest hits
+[2026-03-09T18:27:30Z]     has_attachment: False
+[2026-03-09T18:27:30Z]     => pending, fetching full body...
+[2026-03-09T18:27:31Z]     => pending (Larry evaluates)
+[2026-03-09T18:27:31Z]   [1941815ff6080bc2] sales@myotcstore.com | Unbelievable Savings: up to 50% Off Sitewide - Shop Now!
+[2026-03-09T18:27:31Z]     has_attachment: False
+[2026-03-09T18:27:31Z]     => label (promotional subject)
+[2026-03-09T18:27:31Z]   [19417ad4cd5acbfd] competitivecyclist@b.competitivecyclist.com | New Year Sale countdown... ⏳
+[2026-03-09T18:27:32Z]     has_attachment: False
+[2026-03-09T18:27:32Z]     => pending, fetching full body...
+[2026-03-09T18:27:32Z]     => pending (Larry evaluates)
+[2026-03-09T18:27:32Z]   [19413e8da1f8a385] info@mail.levi.com | Ends tomorrow: 50% off select styles
+[2026-03-09T18:27:32Z]     has_attachment: False
+[2026-03-09T18:27:32Z]     => label (promotional subject)
+[2026-03-09T18:27:32Z]   [19412a44f50f68b8] competitivecyclist@b.competitivecyclist.com | Indoor training apparel
+[2026-03-09T18:27:33Z]     has_attachment: False
+[2026-03-09T18:27:33Z]     => pending, fetching full body...
+[2026-03-09T18:27:33Z]     => pending (Larry evaluates)
+[2026-03-09T18:27:33Z]   [1940ec27f443b335] info@mail.levi.com | The throwback style that was made for you
+[2026-03-09T18:27:33Z]     has_attachment: False
+[2026-03-09T18:27:33Z]     => pending, fetching full body...
+[2026-03-09T18:27:34Z]     => pending (Larry evaluates)
+[2026-03-09T18:27:34Z]   [1940d7f23c4bba23] competitivecyclist@b.competitivecyclist.com | Rapha Sale: Up to 40% off
+[2026-03-09T18:27:34Z]     has_attachment: False
+[2026-03-09T18:27:34Z]     => label (promotional subject)
+[2026-03-09T18:27:34Z]   [1940ae0f171a16e5] info@mail.levi.com | Fresh fits for the new year
+[2026-03-09T18:27:35Z]     has_attachment: False
+[2026-03-09T18:27:35Z]     => pending, fetching full body...
+[2026-03-09T18:27:35Z]     => pending (Larry evaluates)
+[2026-03-09T18:27:35Z]   [1940a673970b54d1] neopro@neoprocycling.com | ⚠️Boxing Day Sale ends tonight!
+[2026-03-09T18:27:35Z]     has_attachment: False
+[2026-03-09T18:27:35Z]     => pending, fetching full body...
+[2026-03-09T18:27:36Z]     => pending (Larry evaluates)
+[2026-03-09T18:27:36Z]   [1940858c44c9b700] competitivecyclist@b.competitivecyclist.com | 🥂 Up to 50% off New Year Sale 🥂
+[2026-03-09T18:27:36Z]     has_attachment: False
+[2026-03-09T18:27:36Z]     => label (promotional subject)
+[2026-03-09T18:27:36Z]   [19405d7ad4ffeb26] sales@kaliprotectives.com | Final Ride of the Year: 30% Off Outlet Deals!
+[2026-03-09T18:27:36Z]     has_attachment: False
+[2026-03-09T18:27:36Z]     => label (promotional subject)
+[2026-03-09T18:27:36Z]   [194059ffcec09243] no-reply@twitch.tv | Your Twitch Account - Successful Log-in
+[2026-03-09T18:27:37Z]     has_attachment: False
+[2026-03-09T18:27:37Z]     => keep (personal category label)
+[2026-03-09T18:27:37Z] Wrote 25 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-09 18:27:37Z] === fetch.sh complete ===
+[2026-03-09 18:27:37Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

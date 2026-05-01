@@ -1,0 +1,111 @@
+[2026-04-12 12:46:38Z] === label.sh started ===
+[2026-04-12 12:46:38Z] Auth OK
+[2026-04-12 12:46:38Z] Sanitize: 
+[2026-04-12 12:46:38Z] DEBUG: validation raw result: 'OK total=50 label=42 keep=8'
+[2026-04-12 12:46:38Z] approved.json validation: OK total=50 label=42 keep=8
+[2026-04-12 12:46:38Z] To label: 42  |  To keep: 8
+[2026-04-12 12:46:38Z] Applying label Label_2751606050804256082 to 42 threads...
+[2026-04-12 12:46:38Z]   19322c8c83c53591: Modified thread 19322c8c83c53591
+[2026-04-12 12:46:39Z]   19322aaec03b725f: Modified thread 19322aaec03b725f
+[2026-04-12 12:46:40Z]   193219966443da80: Modified thread 193219966443da80
+[2026-04-12 12:46:40Z]   1932164cff574b16: Modified thread 1932164cff574b16
+[2026-04-12 12:46:41Z]   193215877998e314: Modified thread 193215877998e314
+[2026-04-12 12:46:41Z]   19320e5d274a6b0e: Modified thread 19320e5d274a6b0e
+[2026-04-12 12:46:42Z]   19320c1a2f3ca1be: Modified thread 19320c1a2f3ca1be
+[2026-04-12 12:46:42Z]   19320804d4a58fbb: Modified thread 19320804d4a58fbb
+[2026-04-12 12:46:43Z]   1931db60ca7b4426: Modified thread 1931db60ca7b4426
+[2026-04-12 12:46:43Z]   1931d914c9d59d91: Modified thread 1931d914c9d59d91
+[2026-04-12 12:46:44Z]   1931cccad113d650: Modified thread 1931cccad113d650
+[2026-04-12 12:46:44Z]   1931b5abdec8b5c4: Modified thread 1931b5abdec8b5c4
+[2026-04-12 12:46:45Z]   1931aad82009b0fd: Modified thread 1931aad82009b0fd
+[2026-04-12 12:46:45Z]   193188c9631a8820: Modified thread 193188c9631a8820
+[2026-04-12 12:46:46Z]   193181fbc14283f8: Modified thread 193181fbc14283f8
+[2026-04-12 12:46:46Z]   193179264d26b3c4: Modified thread 193179264d26b3c4
+[2026-04-12 12:46:47Z]   19316c7457a85180: Modified thread 19316c7457a85180
+[2026-04-12 12:46:47Z]   19316b69df41544a: Google API error (404 notFound): Requested entity was not found.
+[2026-04-12 12:46:47Z] WARNING: possible failure for 19316b69df41544a
+[2026-04-12 12:46:48Z]   19316a5973b7c3f0: Google API error (404 notFound): Requested entity was not found.
+[2026-04-12 12:46:48Z] WARNING: possible failure for 19316a5973b7c3f0
+[2026-04-12 12:46:48Z]   193169f3c26977e8: Google API error (404 notFound): Requested entity was not found.
+[2026-04-12 12:46:48Z] WARNING: possible failure for 193169f3c26977e8
+[2026-04-12 12:46:49Z]   193168ef7f085b85: Google API error (404 notFound): Requested entity was not found.
+[2026-04-12 12:46:49Z] WARNING: possible failure for 193168ef7f085b85
+[2026-04-12 12:46:49Z]   193167e375c9090c: Google API error (404 notFound): Requested entity was not found.
+[2026-04-12 12:46:49Z] WARNING: possible failure for 193167e375c9090c
+[2026-04-12 12:46:50Z]   193166d8e28402e8: Google API error (404 notFound): Requested entity was not found.
+[2026-04-12 12:46:50Z] WARNING: possible failure for 193166d8e28402e8
+[2026-04-12 12:46:50Z]   1931659d589d500b: Google API error (404 notFound): Requested entity was not found.
+[2026-04-12 12:46:50Z] WARNING: possible failure for 1931659d589d500b
+[2026-04-12 12:46:51Z]   193164ca59704022: Google API error (404 notFound): Requested entity was not found.
+[2026-04-12 12:46:51Z] WARNING: possible failure for 193164ca59704022
+[2026-04-12 12:46:51Z]   1931633f674729e2: Google API error (404 notFound): Requested entity was not found.
+[2026-04-12 12:46:51Z] WARNING: possible failure for 1931633f674729e2
+[2026-04-12 12:46:52Z]   1931613e83e37881: Google API error (404 notFound): Requested entity was not found.
+[2026-04-12 12:46:52Z] WARNING: possible failure for 1931613e83e37881
+[2026-04-12 12:46:52Z]   19315f888734344d: Google API error (404 notFound): Requested entity was not found.
+[2026-04-12 12:46:52Z] WARNING: possible failure for 19315f888734344d
+[2026-04-12 12:46:53Z]   19315df6b0054474: Google API error (404 notFound): Requested entity was not found.
+[2026-04-12 12:46:53Z] WARNING: possible failure for 19315df6b0054474
+[2026-04-12 12:46:54Z]   19315cc34926f6361: Google API error (400 invalidArgument): Invalid id value
+[2026-04-12 12:46:54Z] WARNING: possible failure for 19315cc34926f6361
+[2026-04-12 12:46:56Z]   19315bc779090f6d2: Google API error (400 invalidArgument): Invalid id value
+[2026-04-12 12:46:56Z] WARNING: possible failure for 19315bc779090f6d2
+[2026-04-12 12:46:57Z]   19315a957f380066e: Google API error (400 invalidArgument): Invalid id value
+[2026-04-12 12:46:57Z] WARNING: possible failure for 19315a957f380066e
+[2026-04-12 12:46:58Z]   193159b27190f5a6a: Google API error (400 invalidArgument): Invalid id value
+[2026-04-12 12:46:58Z] WARNING: possible failure for 193159b27190f5a6a
+[2026-04-12 12:47:00Z]   193158a77213e2b40: Google API error (400 invalidArgument): Invalid id value
+[2026-04-12 12:47:00Z] WARNING: possible failure for 193158a77213e2b40
+[2026-04-12 12:47:01Z]   193157999f52e1c5a: Google API error (400 invalidArgument): Invalid id value
+[2026-04-12 12:47:01Z] WARNING: possible failure for 193157999f52e1c5a
+[2026-04-12 12:47:03Z]   193156bc7a246f63a: Google API error (400 invalidArgument): Invalid id value
+[2026-04-12 12:47:03Z] WARNING: possible failure for 193156bc7a246f63a
+[2026-04-12 12:47:04Z]   193155f1c349a2a6a: Google API error (400 invalidArgument): Invalid id value
+[2026-04-12 12:47:04Z] WARNING: possible failure for 193155f1c349a2a6a
+[2026-04-12 12:47:06Z]   193154d567f8f5a6b: Google API error (400 invalidArgument): Invalid id value
+[2026-04-12 12:47:06Z] WARNING: possible failure for 193154d567f8f5a6b
+[2026-04-12 12:47:07Z]   193153c9a2b6f63a1: Google API error (400 invalidArgument): Invalid id value
+[2026-04-12 12:47:07Z] WARNING: possible failure for 193153c9a2b6f63a1
+[2026-04-12 12:47:09Z]   193152b37f5a6b0e2: Google API error (400 invalidArgument): Invalid id value
+[2026-04-12 12:47:09Z] WARNING: possible failure for 193152b37f5a6b0e2
+[2026-04-12 12:47:10Z]   193151a77f5a6b0e3: Google API error (400 invalidArgument): Invalid id value
+[2026-04-12 12:47:10Z] WARNING: possible failure for 193151a77f5a6b0e3
+[2026-04-12 12:47:12Z]   1931509b7f5a6b0e4: Google API error (400 invalidArgument): Invalid id value
+[2026-04-12 12:47:12Z] WARNING: possible failure for 1931509b7f5a6b0e4
+[2026-04-12 12:47:12Z] WARNING: 25 threads may have failed:
+[2026-04-12 12:47:12Z]   - 19316b69df41544a
+[2026-04-12 12:47:12Z]   - 19316a5973b7c3f0
+[2026-04-12 12:47:12Z]   - 193169f3c26977e8
+[2026-04-12 12:47:12Z]   - 193168ef7f085b85
+[2026-04-12 12:47:12Z]   - 193167e375c9090c
+[2026-04-12 12:47:12Z]   - 193166d8e28402e8
+[2026-04-12 12:47:12Z]   - 1931659d589d500b
+[2026-04-12 12:47:12Z]   - 193164ca59704022
+[2026-04-12 12:47:12Z]   - 1931633f674729e2
+[2026-04-12 12:47:12Z]   - 1931613e83e37881
+[2026-04-12 12:47:12Z]   - 19315f888734344d
+[2026-04-12 12:47:12Z]   - 19315df6b0054474
+[2026-04-12 12:47:12Z]   - 19315cc34926f6361
+[2026-04-12 12:47:12Z]   - 19315bc779090f6d2
+[2026-04-12 12:47:12Z]   - 19315a957f380066e
+[2026-04-12 12:47:12Z]   - 193159b27190f5a6a
+[2026-04-12 12:47:12Z]   - 193158a77213e2b40
+[2026-04-12 12:47:12Z]   - 193157999f52e1c5a
+[2026-04-12 12:47:12Z]   - 193156bc7a246f63a
+[2026-04-12 12:47:12Z]   - 193155f1c349a2a6a
+[2026-04-12 12:47:12Z]   - 193154d567f8f5a6b
+[2026-04-12 12:47:12Z]   - 193153c9a2b6f63a1
+[2026-04-12 12:47:12Z]   - 193152b37f5a6b0e2
+[2026-04-12 12:47:12Z]   - 193151a77f5a6b0e3
+[2026-04-12 12:47:12Z]   - 1931509b7f5a6b0e4
+[2026-04-12 12:47:12Z] CSV written: /home/thesa/.openclaw/workspace/larry-the-email-janitor/output/logs/results_2026-04-12_08-46-38.csv
+[2026-04-12 12:47:12Z] Updated evaluated_emails.log (+50 entries)
+[2026-04-12 12:47:12Z] WARNING: Could not determine earliest date — wrote today as fallback
+[2026-04-12 12:47:12Z] Post-label recount — labeled: 42, kept: 8, label_failures: 25
+[2026-04-12 12:47:12Z] === label.sh complete ===
+[2026-04-12 12:47:12Z]   Total evaluated:      50
+[2026-04-12 12:47:12Z]   Labeled:              42
+[2026-04-12 12:47:12Z]   Kept:                 8
+[2026-04-12 12:47:12Z]   Label failures:       25
+[2026-04-12 12:47:12Z]   CSV:                  /home/thesa/.openclaw/workspace/larry-the-email-janitor/output/logs/results_2026-04-12_08-46-38.csv
+[2026-04-12 12:47:12Z]   Log:                  /home/thesa/.openclaw/workspace/larry-the-email-janitor/output/logs/label_2026-04-12_08-46-38.log

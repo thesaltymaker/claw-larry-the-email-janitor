@@ -1,0 +1,84 @@
+[2026-04-11 16:19:09Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-11 16:19:09Z] Using last_processed_email: 2025/07/08
+[2026-04-11 16:19:09Z] Cutoff date (normalised): 2025/07/08
+[2026-04-11 16:19:09Z] Searching Gmail: before:2025/07/08 --max 20
+[2026-04-11 16:19:11Z] Parsed 20 new emails to evaluate
+[2026-04-11 16:19:11Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-11T16:19:11Z]   [197e71b59e39e949] info@mail.levi.com | So many washes, so little time
+[2026-04-11T16:19:11Z]     has_attachment: False
+[2026-04-11T16:19:11Z]     => pending, fetching full body...
+[2026-04-11T16:19:12Z]     => pending (Larry evaluates)
+[2026-04-11T16:19:12Z]   [197e612bbc604b79] info@mail.levi.com | It’s your last day to shop
+[2026-04-11T16:19:12Z]     has_attachment: False
+[2026-04-11T16:19:12Z]     => pending, fetching full body...
+[2026-04-11T16:19:13Z]     => pending (Larry evaluates)
+[2026-04-11T16:19:13Z]   [197e5e0c66893342] hello@jensonusa.com | THE FINAL COUNTDOWN! 4th of July Sale ENDS TONIGHT!
+[2026-04-11T16:19:13Z]     has_attachment: False
+[2026-04-11T16:19:13Z]     => pending, fetching full body...
+[2026-04-11T16:19:13Z]     => pending (Larry evaluates)
+[2026-04-11T16:19:13Z]   [197e5d51a5a9035f] info@brusso.com | Wait, is Brusso selling a... HAT?! You Bet We Are! 🧢✨
+[2026-04-11T16:19:14Z]     has_attachment: False
+[2026-04-11T16:19:14Z]     => pending, fetching full body...
+[2026-04-11T16:19:14Z]     => pending (Larry evaluates)
+[2026-04-11T16:19:14Z]   [197e575731bd9a13] sales@silca.cc | Midnight Deadline: Up to 50% Off Ends Tonight
+[2026-04-11T16:19:15Z]     has_attachment: False
+[2026-04-11T16:19:15Z]     => label (promotional subject)
+[2026-04-11T16:19:15Z]   [197e53e4f354d440] competitivecyclist@b.competitivecyclist.com | 4th Of July Sale ends TODAY!
+[2026-04-11T16:19:15Z]     has_attachment: False
+[2026-04-11T16:19:15Z]     => pending, fetching full body...
+[2026-04-11T16:19:15Z]     => pending (Larry evaluates)
+[2026-04-11T16:19:15Z]   [197e4fdcccabab56] info@evocsports.us | 6 Expert Tips for Bikepacking Success
+[2026-04-11T16:19:16Z]     has_attachment: False
+[2026-04-11T16:19:16Z]     => pending, fetching full body...
+[2026-04-11T16:19:16Z]     => pending (Larry evaluates)
+[2026-04-11T16:19:16Z]   [197e4c3e77333ce0] edwardw@roadid.com | The Special Edition Badwater 135 ID has landed.
+[2026-04-11T16:19:16Z]     has_attachment: False
+[2026-04-11T16:19:16Z]     => pending, fetching full body...
+[2026-04-11T16:19:17Z]     => pending (Larry evaluates)
+[2026-04-11T16:19:17Z]   [197e20ab9cb45b81] no-reply@twitch.tv | Your Twitch Account - Successful Log-in
+[2026-04-11T16:19:17Z]     has_attachment: False
+[2026-04-11T16:19:17Z]     => keep (personal category label)
+[2026-04-11T16:19:17Z]   [197e1641d7ac4245] no-reply@email.alltrails.com | Try our premium features for free
+[2026-04-11T16:19:17Z]     has_attachment: False
+[2026-04-11T16:19:17Z]     => pending, fetching full body...
+[2026-04-11T16:19:18Z]     => pending (Larry evaluates)
+[2026-04-11T16:19:18Z]   [197e127193691950] no-reply@email.alltrails.com | Get inspired by your fellow trailgoers
+[2026-04-11T16:19:18Z]     has_attachment: False
+[2026-04-11T16:19:18Z]     => pending, fetching full body...
+[2026-04-11T16:19:19Z]     => pending (Larry evaluates)
+[2026-04-11T16:19:19Z]   [197e0538fdd49dab] sales@silca.cc | Secure. Sleek. On Sale!
+[2026-04-11T16:19:19Z]     has_attachment: False
+[2026-04-11T16:19:19Z]     => pending, fetching full body...
+[2026-04-11T16:19:19Z]     => pending (Larry evaluates)
+[2026-04-11T16:19:19Z]   [197e013ff4098866] competitivecyclist@b.competitivecyclist.com | 4th Of July Sale ends tomorrow!
+[2026-04-11T16:19:20Z]     has_attachment: False
+[2026-04-11T16:19:20Z]     => pending, fetching full body...
+[2026-04-11T16:19:20Z]     => pending (Larry evaluates)
+[2026-04-11T16:19:20Z]   [197dfb7a9640258c] info@mail.levi.com | *Nudge* 50% off select styles ends tomorrow
+[2026-04-11T16:19:20Z]     has_attachment: False
+[2026-04-11T16:19:20Z]     => label (promotional subject)
+[2026-04-11T16:19:20Z]   [197df9bf9f7fcf8a] sales@kaliprotectives.com | Last Day for 25% Off Your Order!
+[2026-04-11T16:19:21Z]     has_attachment: False
+[2026-04-11T16:19:21Z]     => keep (order in subject)
+[2026-04-11T16:19:21Z]   [197dca01a88b9c6d] no-reply@email.alltrails.com | ⏰ 50% off ends tonight
+[2026-04-11T16:19:21Z]     has_attachment: False
+[2026-04-11T16:19:21Z]     => label (promotional subject)
+[2026-04-11T16:19:21Z]   [197dc1207cd15cec] info@mail.levi.com | Shorts fans like you are loving
+[2026-04-11T16:19:21Z]     has_attachment: False
+[2026-04-11T16:19:21Z]     => pending, fetching full body...
+[2026-04-11T16:19:22Z]     => pending (Larry evaluates)
+[2026-04-11T16:19:22Z]   [197db6aa5c0c5f30] hello@jensonusa.com | Tour de France: Bikes & Gear Trusted by Elite Teams
+[2026-04-11T16:19:22Z]     has_attachment: False
+[2026-04-11T16:19:22Z]     => pending, fetching full body...
+[2026-04-11T16:19:23Z]     => pending (Larry evaluates)
+[2026-04-11T16:19:23Z]   [197db320871826e6] sales@silca.cc | Treat Your Hands, Feet & Tires—ALL ON SALE
+[2026-04-11T16:19:23Z]     has_attachment: False
+[2026-04-11T16:19:23Z]     => pending, fetching full body...
+[2026-04-11T16:19:23Z]     => pending (Larry evaluates)
+[2026-04-11T16:19:23Z]   [197daed71635a125] competitivecyclist@b.competitivecyclist.com | You better pick up the pace 👀
+[2026-04-11T16:19:24Z]     has_attachment: False
+[2026-04-11T16:19:24Z]     => pending, fetching full body...
+[2026-04-11T16:19:24Z]     => pending (Larry evaluates)
+[2026-04-11T16:19:24Z] Wrote 20 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-11 16:19:24Z] === fetch.sh complete ===
+[2026-04-11 16:19:24Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

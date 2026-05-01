@@ -1,0 +1,11 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+19d2547317c723f1,info@email.meetup.com,Just scheduled: Intro to Fiber Laser,2026-03-25,review-for-delete,rule,meetup sender domain,ok
+19d215b59d97cf3a,info@mail.levi.com,Spring staples from $19.99,2026-03-24,review-for-delete,larry,Generic promotional email with no transactional content,ok
+19d2106f6af5e09f,newsletter@news.geocaching.com,Small icons; big impact: why geocaching attributes matter,2026-03-24,review-for-delete,larry,Promotional newsletter with discount code but no transactional data,ok
+19d1ff465b71966f,microcenter@email.microcenter.com,Dell Alienware Aurora Gaming PC $2199! PowerSpec G760 Gaming PC $1999,2026-03-24,review-for-delete,larry,Promotional product email with no transactional content,ok
+19d1bbb1fcb82a65,hello@jensonusa.com,Just Dropped: Patagonia Capilene Cool at Jenson USA,2026-03-23,review-for-delete,larry,Promotional product email with no transactional content,ok
+19d1b5083c588df1,info@yakimavalleyhops.com,2025 Mosaic Flash Sale,2026-03-23,review-for-delete,larry,Promotional sale email with no transactional content,ok
+19d17d915a49e13b,info@mail.levi.com,A pair of 501 jeans for everyone,2026-03-22,review-for-delete,larry,Generic promotional email with discount code but no transactional content,ok
+19d130253cf39b2a,info@email.meetup.com,Just scheduled: Machine Shop Milling 101 (Members Only),2026-03-21,review-for-delete,rule,meetup sender domain,ok
+19d11e91e008e2cd,info@mail.levi.com,30% off select jeans; shorts and tops,2026-03-21,review-for-delete,rule,promotional subject,ok
+19d115925adc30c2,noreply@trailforks.com,Add Trail Reports to Your Recent Mountain Bike Activity,2026-03-21,review-for-delete,larry,Service notification with no transactional content,ok

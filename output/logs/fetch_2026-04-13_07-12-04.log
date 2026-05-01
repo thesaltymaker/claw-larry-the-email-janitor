@@ -1,0 +1,201 @@
+[2026-04-13 11:12:04Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-13 11:12:04Z] Using last_processed_email: 2022/01/01
+[2026-04-13 11:12:04Z] Cutoff date (normalised): 2022/01/01
+[2026-04-13 11:12:04Z] Searching Gmail: before:2022/01/01 --max 50
+[2026-04-13 11:12:05Z] Parsed 50 new emails to evaluate
+[2026-04-13 11:12:05Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-13T11:12:05Z]   [17e0eec8e3a8e2e8] hft@em.harborfreight.com | A Toast… to Saving Money
+[2026-04-13T11:12:05Z]     has_attachment: False
+[2026-04-13T11:12:05Z]     => pending, fetching full body...
+[2026-04-13T11:12:06Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:06Z]   [17e0e4e5781b3e88] no-reply@twitch.tv | hammy_of_fpf is live: free cat facts & dad jokes!
+[2026-04-13T11:12:06Z]     has_attachment: False
+[2026-04-13T11:12:06Z]     => pending, fetching full body...
+[2026-04-13T11:12:07Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:07Z]   [17e0df1224e5b8a9] no-reply@twitch.tv | lucasgvariety is live: D&D 5E - The Yawning Portal Campaign | Chapter 
+[2026-04-13T11:12:07Z]     has_attachment: False
+[2026-04-13T11:12:07Z]     => pending, fetching full body...
+[2026-04-13T11:12:07Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:07Z]   [17e0d661db50fd89] mail@update.strava.com | There it goes! Umber Bulk nabbed your Local Legend title
+[2026-04-13T11:12:08Z]     has_attachment: False
+[2026-04-13T11:12:08Z]     => pending, fetching full body...
+[2026-04-13T11:12:08Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:08Z]   [17e073b71159ebee] hft@em.harborfreight.com | Great Quality and Price on Drills & Impact Drivers
+[2026-04-13T11:12:08Z]     has_attachment: False
+[2026-04-13T11:12:08Z]     => pending, fetching full body...
+[2026-04-13T11:12:09Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:09Z]   [17e02887750c7ad4] voice-noreply@google.com | New voicemail from (772) 710-5611
+[2026-04-13T11:12:09Z]     has_attachment: False
+[2026-04-13T11:12:09Z]     => pending, fetching full body...
+[2026-04-13T11:12:09Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:09Z]   [17e023daf3a74bdb] mail@update.strava.com | ⏰ Our holiday deal is about to expire
+[2026-04-13T11:12:10Z]     has_attachment: False
+[2026-04-13T11:12:10Z]     => pending, fetching full body...
+[2026-04-13T11:12:10Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:10Z]   [17e02205d7936602] Geocaching@communication.geocaching.com | The Reach the Peak leaderboard resets on January 3
+[2026-04-13T11:12:10Z]     has_attachment: False
+[2026-04-13T11:12:10Z]     => pending, fetching full body...
+[2026-04-13T11:12:11Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:11Z]   [17e020ed11a8507a] hft@em.harborfreight.com | NEW PRODUCT ALERT
+[2026-04-13T11:12:11Z]     has_attachment: False
+[2026-04-13T11:12:11Z]     => pending, fetching full body...
+[2026-04-13T11:12:12Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:12Z]   [17dff2d1851056da] no-reply@twitch.tv | hammy_of_fpf is live: free cat facts & dad jokes!
+[2026-04-13T11:12:12Z]     has_attachment: False
+[2026-04-13T11:12:12Z]     => pending, fetching full body...
+[2026-04-13T11:12:12Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:12Z]   [17dfcc5541fbc876] hft@em.harborfreight.com | The Savings Don't Stop - Shop Our After Christmas Sale Now
+[2026-04-13T11:12:13Z]     has_attachment: False
+[2026-04-13T11:12:13Z]     => pending, fetching full body...
+[2026-04-13T11:12:13Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:13Z]   [17dfca1130073507] mail@update.strava.com | Nice one! You’re the Local Legend
+[2026-04-13T11:12:14Z]     has_attachment: False
+[2026-04-13T11:12:14Z]     => pending, fetching full body...
+[2026-04-13T11:12:14Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:14Z]   [17df9b4e938df5f0] no-reply@twitch.tv | hammy_of_fpf is live: free cat facts & dad jokes!
+[2026-04-13T11:12:14Z]     has_attachment: False
+[2026-04-13T11:12:14Z]     => pending, fetching full body...
+[2026-04-13T11:12:15Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:15Z]   [17df873cb7a4af72] mail@update.strava.com | There it goes! Kurt Herrmann nabbed your Local Legend title
+[2026-04-13T11:12:15Z]     has_attachment: False
+[2026-04-13T11:12:15Z]     => pending, fetching full body...
+[2026-04-13T11:12:15Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:15Z]   [17df8519d5a729ee] no-reply@twitch.tv | lucasgvariety is live: Tuesday Night's Gaming Gallimaufry! | Chasing A
+[2026-04-13T11:12:16Z]     has_attachment: False
+[2026-04-13T11:12:16Z]     => pending, fetching full body...
+[2026-04-13T11:12:16Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:16Z]   [17df45c8a9d4994d] no-reply@twitch.tv | hammy_of_fpf is live: free cat facts & dad jokes!
+[2026-04-13T11:12:16Z]     has_attachment: False
+[2026-04-13T11:12:16Z]     => pending, fetching full body...
+[2026-04-13T11:12:17Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:17Z]   [17df37862298c5d9] no-reply@twitch.tv | Let's try this again: The NFL Christmas Day Special is on Twitch!
+[2026-04-13T11:12:17Z]     has_attachment: False
+[2026-04-13T11:12:17Z]     => pending, fetching full body...
+[2026-04-13T11:12:17Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:17Z]   [17df26fdd204c9de] Geocaching@communication.geocaching.com | Do you know your geocaching manners?
+[2026-04-13T11:12:18Z]     has_attachment: False
+[2026-04-13T11:12:18Z]     => pending, fetching full body...
+[2026-04-13T11:12:18Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:18Z]   [17df1d41a1cd170e] thesaltymaker@gmail.com | Switch controller gun
+[2026-04-13T11:12:19Z]     has_attachment: False
+[2026-04-13T11:12:19Z]     => keep (personal category label)
+[2026-04-13T11:12:19Z]   [17def666e8fbe6e2] no-reply@twitch.tv | hammy_of_fpf is live: (1) free dad joke, I also got a Guitar!
+[2026-04-13T11:12:19Z]     has_attachment: False
+[2026-04-13T11:12:19Z]     => pending, fetching full body...
+[2026-04-13T11:12:19Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:19Z]   [17deebcbf0931990] thesaltymaker@gmail.com | Folding side table
+[2026-04-13T11:12:20Z]     has_attachment: False
+[2026-04-13T11:12:20Z]     => keep (personal category label)
+[2026-04-13T11:12:20Z]   [17dee4d1d0c27474] no-reply@twitch.tv | The NFL Christmas Day Special is on  Twitch!
+[2026-04-13T11:12:20Z]     has_attachment: False
+[2026-04-13T11:12:20Z]     => pending, fetching full body...
+[2026-04-13T11:12:20Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:20Z]   [17ded0ec9d4e2d8b] hft@em.harborfreight.com | Ho-ho-hurry! 30% off last minute gifts
+[2026-04-13T11:12:21Z]     has_attachment: False
+[2026-04-13T11:12:21Z]     => label (promotional subject)
+[2026-04-13T11:12:21Z]   [17dea33e1ceba45b] no-reply@twitch.tv | hammy_of_fpf is live: (1) free dad joke, come chill with me
+[2026-04-13T11:12:21Z]     has_attachment: False
+[2026-04-13T11:12:21Z]     => pending, fetching full body...
+[2026-04-13T11:12:21Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:21Z]   [17de87d5cc7e1325] mail@update.strava.com | ⏰ Last chance at two free months
+[2026-04-13T11:12:22Z]     has_attachment: False
+[2026-04-13T11:12:22Z]     => label (promotional subject)
+[2026-04-13T11:12:22Z]   [17de8714d0ee20b7] hft@em.harborfreight.com | Your #1 Floor Jack Destination
+[2026-04-13T11:12:22Z]     has_attachment: False
+[2026-04-13T11:12:22Z]     => pending, fetching full body...
+[2026-04-13T11:12:23Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:23Z]   [17de4e10ee3bbda3] no-reply@twitch.tv | hammy_of_fpf is live: (1) free dad joke, come chill with me
+[2026-04-13T11:12:23Z]     has_attachment: False
+[2026-04-13T11:12:23Z]     => pending, fetching full body...
+[2026-04-13T11:12:23Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:23Z]   [17de2d4b4c20cf14] hft@em.harborfreight.com | NOW EXTENDED! 30% off Items up to $10 - Get Your Gifts in Time
+[2026-04-13T11:12:24Z]     has_attachment: False
+[2026-04-13T11:12:24Z]     => label (promotional subject)
+[2026-04-13T11:12:24Z]   [17de2afffd7a6c77] mail@update.strava.com | Unwrap your Year in Sport stats!
+[2026-04-13T11:12:24Z]     has_attachment: False
+[2026-04-13T11:12:24Z]     => pending, fetching full body...
+[2026-04-13T11:12:24Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:24Z]   [17de0087ac9065cd] no-reply@twitch.tv | hammy_of_fpf is live: (1) free dad joke, come chill with me
+[2026-04-13T11:12:25Z]     has_attachment: False
+[2026-04-13T11:12:25Z]     => pending, fetching full body...
+[2026-04-13T11:12:25Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:25Z]   [17ddfb70d5a1d08f] hyatt@em.hyatt.com | Get Registered and Get Going on Your Next Rewarding Journey
+[2026-04-13T11:12:25Z]     has_attachment: False
+[2026-04-13T11:12:25Z]     => pending, fetching full body...
+[2026-04-13T11:12:26Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:26Z]   [17ddfa71910a4c85] no-reply@twitch.tv | lucasgvariety is live: Tuesday Night's Gaming Gallimaufry! | Chasing A
+[2026-04-13T11:12:26Z]     has_attachment: False
+[2026-04-13T11:12:26Z]     => pending, fetching full body...
+[2026-04-13T11:12:27Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:27Z]   [17dde98dd15d15bb] no-reply@twitch.tv | Daylaughter: Chat with new people right now on Twitch!
+[2026-04-13T11:12:27Z]     has_attachment: False
+[2026-04-13T11:12:27Z]     => pending, fetching full body...
+[2026-04-13T11:12:27Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:27Z]   [17dde6ebd9b26e4e] info@yakimavalleyhops.com | Holiday Shipping Schedule Announcement
+[2026-04-13T11:12:28Z]     has_attachment: False
+[2026-04-13T11:12:28Z]     => pending, fetching full body...
+[2026-04-13T11:12:28Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:28Z]   [17dde189cbadbe26] noreply@marketing.lyftmail.com | Earn 4x miles with Delta® on airport rides
+[2026-04-13T11:12:28Z]     has_attachment: False
+[2026-04-13T11:12:28Z]     => pending, fetching full body...
+[2026-04-13T11:12:29Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:29Z]   [17dddcc8d13dd85e] hft@em.harborfreight.com | NEW THIS WEEK
+[2026-04-13T11:12:29Z]     has_attachment: False
+[2026-04-13T11:12:29Z]     => pending, fetching full body...
+[2026-04-13T11:12:29Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:29Z]   [17ddb4ec5a2e5b7b] no-reply@twitch.tv | hammy_of_fpf is live: (1) free dad joke
+[2026-04-13T11:12:30Z]     has_attachment: False
+[2026-04-13T11:12:30Z]     => pending, fetching full body...
+[2026-04-13T11:12:30Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:30Z]   [17dda7d9183db3d3] hft@em.harborfreight.com | This workbench does it all...
+[2026-04-13T11:12:31Z]     has_attachment: False
+[2026-04-13T11:12:31Z]     => pending, fetching full body...
+[2026-04-13T11:12:31Z]     => WARNING: empty body response, leaving as pending
+[2026-04-13T11:12:31Z]   [17dd8b10e55ff179] Geocaching@communication.geocaching.com | Avoid these 3 mistakes when geocaching
+[2026-04-13T11:12:31Z]     has_attachment: False
+[2026-04-13T11:12:31Z]     => pending, fetching full body...
+[2026-04-13T11:12:32Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:32Z]   [17dd555ce69878a2] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-13T11:12:32Z]     has_attachment: False
+[2026-04-13T11:12:32Z]     => pending, fetching full body...
+[2026-04-13T11:12:32Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:32Z]   [17dd3a81dcf8cfae] mail@update.strava.com | Your Year in Sport stats have arrived!
+[2026-04-13T11:12:33Z]     has_attachment: False
+[2026-04-13T11:12:33Z]     => pending, fetching full body...
+[2026-04-13T11:12:33Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:33Z]   [17dd351ecb88654c] hft@em.harborfreight.com | LAST CALL! Don't miss your 30% off coupon
+[2026-04-13T11:12:33Z]     has_attachment: False
+[2026-04-13T11:12:33Z]     => label (promotional subject)
+[2026-04-13T11:12:33Z]   [17dced4646d0179e] hft@em.harborfreight.com | 30% Off Coupon Expires Soon - Save on Gifts Now!
+[2026-04-13T11:12:34Z]     has_attachment: False
+[2026-04-13T11:12:34Z]     => label (promotional subject)
+[2026-04-13T11:12:34Z]   [17dcdd81aeb0ec7f] no-reply@twitch.tv | 25% off your Twitch Loot Cave purchase until 12/31!
+[2026-04-13T11:12:34Z]     has_attachment: False
+[2026-04-13T11:12:34Z]     => label (promotional subject)
+[2026-04-13T11:12:34Z]   [17dcbad872d601ab] no-reply@twitch.tv | hammy_of_fpf is live: Phasmo w/Friendos!
+[2026-04-13T11:12:34Z]     has_attachment: False
+[2026-04-13T11:12:34Z]     => pending, fetching full body...
+[2026-04-13T11:12:35Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:35Z]   [17dcb84499206ea7] hft@em.harborfreight.com | Save BIG with these Christmas Savings
+[2026-04-13T11:12:35Z]     has_attachment: False
+[2026-04-13T11:12:35Z]     => pending, fetching full body...
+[2026-04-13T11:12:36Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:36Z]   [17dc859bbb6d92ff] hft@em.harborfreight.com | Special Coupon for You - Save on Stocking Stuffers
+[2026-04-13T11:12:36Z]     has_attachment: False
+[2026-04-13T11:12:36Z]     => pending, fetching full body...
+[2026-04-13T11:12:36Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:36Z]   [17dc672be1d37b6e] no-reply@twitch.tv | hammy_of_fpf is live: Phasmo w/Friendos!
+[2026-04-13T11:12:37Z]     has_attachment: False
+[2026-04-13T11:12:37Z]     => pending, fetching full body...
+[2026-04-13T11:12:37Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:37Z]   [17dc604e157411bc] no-reply@twitch.tv | Don’t miss Thursday Night Football on Twitch!
+[2026-04-13T11:12:37Z]     has_attachment: False
+[2026-04-13T11:12:37Z]     => pending, fetching full body...
+[2026-04-13T11:12:38Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:38Z]   [17dc5e037f5ff714] no-reply@twitch.tv | lucasgvariety is live: D&D 5E - The Yawning Portal Campaign | Chapter 
+[2026-04-13T11:12:38Z]     has_attachment: False
+[2026-04-13T11:12:38Z]     => pending, fetching full body...
+[2026-04-13T11:12:38Z]     => pending (Larry evaluates)
+[2026-04-13T11:12:39Z] Wrote 50 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-13 11:12:39Z] === fetch.sh complete ===
+[2026-04-13 11:12:39Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

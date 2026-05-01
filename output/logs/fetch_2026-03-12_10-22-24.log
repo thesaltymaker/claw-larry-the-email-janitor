@@ -1,0 +1,78 @@
+[2026-03-12 14:22:24Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-12 14:22:24Z] Using last_processed_email: 2024/12/21
+[2026-03-12 14:22:24Z] Cutoff date (normalised): 2024/12/21
+[2026-03-12 14:22:24Z] Searching Gmail: before:2024/12/21 --max 20
+[2026-03-12 14:22:25Z] Parsed 20 new emails to evaluate
+[2026-03-12 14:22:25Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-12T14:22:25Z]   [193e11a597546703] info@meetup.com | Travis K posted in Tampa Hackerspace
+[2026-03-12T14:22:25Z]     has_attachment: False
+[2026-03-12T14:22:25Z]     => label (meetup sender domain)
+[2026-03-12T14:22:25Z]   [193e01a29042cbbd] info@yakimavalleyhops.com | 2024 LUPOMAX: Citra, Mosaic, and more!
+[2026-03-12T14:22:25Z]     has_attachment: False
+[2026-03-12T14:22:25Z]     => pending, fetching full body...
+[2026-03-12T14:22:26Z]     => pending (Larry evaluates)
+[2026-03-12T14:22:26Z]   [193df0a9c7b11d83] competitivecyclist@b.competitivecyclist.com | The best indoor trainers for the season
+[2026-03-12T14:22:26Z]     has_attachment: False
+[2026-03-12T14:22:26Z]     => pending, fetching full body...
+[2026-03-12T14:22:27Z]     => pending (Larry evaluates)
+[2026-03-12T14:22:27Z]   [193dc3f0a2a81729] competitivecyclist@b.competitivecyclist.com | Find the best holiday gifts for roadies right here 🚴
+[2026-03-12T14:22:27Z]     has_attachment: False
+[2026-03-12T14:22:27Z]     => pending, fetching full body...
+[2026-03-12T14:22:27Z]     => pending (Larry evaluates)
+[2026-03-12T14:22:27Z]   [193cc265911dc1c3] thesaltymaker@gmail.com | Platform bed 2
+[2026-03-12T14:22:28Z]     has_attachment: False
+[2026-03-12T14:22:28Z]     => keep (personal category label)
+[2026-03-12T14:22:28Z]   [193cc2324e0b8d0f] thesaltymaker@gmail.com | LoftedBed platform 1
+[2026-03-12T14:22:28Z]     has_attachment: False
+[2026-03-12T14:22:28Z]     => keep (personal category label)
+[2026-03-12T14:22:28Z]   [193c0243e4da91da] competitivecyclist@b.competitivecyclist.com | Day 11 deals on components & cockpit upgrades ☝️
+[2026-03-12T14:22:28Z]     has_attachment: False
+[2026-03-12T14:22:28Z]     => pending, fetching full body...
+[2026-03-12T14:22:29Z]     => pending (Larry evaluates)
+[2026-03-12T14:22:29Z]   [193bf0aa9af45c67] sales@kaliprotectives.com | FREE SHIPPING Friday
+[2026-03-12T14:22:29Z]     has_attachment: False
+[2026-03-12T14:22:29Z]     => pending, fetching full body...
+[2026-03-12T14:22:30Z]     => pending (Larry evaluates)
+[2026-03-12T14:22:30Z]   [193bd58192e69493] competitivecyclist@b.competitivecyclist.com | Day 10 ends soon! Up to 50% off bibs
+[2026-03-12T14:22:30Z]     has_attachment: False
+[2026-03-12T14:22:30Z]     => label (promotional subject)
+[2026-03-12T14:22:30Z]   [193b756c173a7069] voice-noreply@google.com | New voicemail from (800) 463-3339
+[2026-03-12T14:22:30Z]     has_attachment: False
+[2026-03-12T14:22:30Z]     => pending, fetching full body...
+[2026-03-12T14:22:31Z]     => pending (Larry evaluates)
+[2026-03-12T14:22:31Z]   [193b727f63dcfea8] info@announcements.soundcloud.com | Tracks for Hip Holidaze, Plus an Exclusive Interview With House Music 
+[2026-03-12T14:22:31Z]     has_attachment: False
+[2026-03-12T14:22:31Z]     => label (soundcloud sender domain)
+[2026-03-12T14:22:31Z]   [193b719adba328dd] thesaltymaker@gmail.com | Staves
+[2026-03-12T14:22:31Z]     has_attachment: False
+[2026-03-12T14:22:31Z]     => keep (personal category label)
+[2026-03-12T14:22:31Z]   [193ae7b87c953d45] cs@als.com | Your order has shipped!
+[2026-03-12T14:22:32Z]     has_attachment: False
+[2026-03-12T14:22:32Z]     => keep (order in subject)
+[2026-03-12T14:22:32Z]   [193acebe6c04a453] cs@als.com | We received your order #9090069
+[2026-03-12T14:22:32Z]     has_attachment: False
+[2026-03-12T14:22:32Z]     => keep (order in subject)
+[2026-03-12T14:22:32Z]   [193a6604c61aa7d7] competitivecyclist@b.competitivecyclist.com | Drivetrain & brakes up to 50% off 🟩🛑
+[2026-03-12T14:22:32Z]     has_attachment: False
+[2026-03-12T14:22:32Z]     => label (promotional subject)
+[2026-03-12T14:22:32Z]   [193a39de9bd4e6a8] competitivecyclist@b.competitivecyclist.com | Day 5 ends soon! Helmets up to 50% off!
+[2026-03-12T14:22:33Z]     has_attachment: False
+[2026-03-12T14:22:33Z]     => label (promotional subject)
+[2026-03-12T14:22:33Z]   [1938ea92484cd48b] Hyatt@em.hyatt.com | These Offers Will Fly Off After Travel Tuesday—Book Now
+[2026-03-12T14:22:33Z]     has_attachment: False
+[2026-03-12T14:22:33Z]     => pending, fetching full body...
+[2026-03-12T14:22:34Z]     => pending (Larry evaluates)
+[2026-03-12T14:22:34Z]   [1938e2f2eb9bbe80] info@mail.levi.com | Ends Today! Our favorite styles from $12.25
+[2026-03-12T14:22:34Z]     has_attachment: False
+[2026-03-12T14:22:34Z]     => pending, fetching full body...
+[2026-03-12T14:22:34Z]     => pending (Larry evaluates)
+[2026-03-12T14:22:34Z]   [1938ca4ee84f846c] competitivecyclist@b.competitivecyclist.com | DAY 1: Castelli up to 50% off
+[2026-03-12T14:22:35Z]     has_attachment: False
+[2026-03-12T14:22:35Z]     => label (promotional subject)
+[2026-03-12T14:22:35Z]   [1938c0dcea601320] info@mail.levi.com | Cyber Monday ends today
+[2026-03-12T14:22:35Z]     has_attachment: False
+[2026-03-12T14:22:35Z]     => pending, fetching full body...
+[2026-03-12T14:22:35Z]     => pending (Larry evaluates)
+[2026-03-12T14:22:35Z] Wrote 20 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-12 14:22:35Z] === fetch.sh complete ===
+[2026-03-12 14:22:35Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

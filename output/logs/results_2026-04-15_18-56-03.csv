@@ -1,0 +1,9 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+17d0b0035c015585,thesaltymaker@gmail.com,Venmo,2021-11-10,keep,rule,pre_filter keep,n/a
+17d00aed758cacc5,info@yakimavalleyhops.com,Triumph Flash Sale Ends Tonight,2021-11-08,keep,larry,body contains login/security info,n/a
+17cf0b4cdd5d7a84,voice-noreply@google.com,New voicemail from (727) 290-1540,2021-11-05,keep,larry,uncertain; default keep,n/a
+17cebedd89545b2c,info@yakimavalleyhops.com,First Friday Flash Sale: Triumph,2021-11-04,keep,larry,body contains login/security info,n/a
+17ce6d9bb717f8db,voice-noreply@google.com,New voicemail from (314) 880-7703,2021-11-03,keep,larry,uncertain; default keep,n/a
+17cd8ed6a83d4ac9,thesaltymaker@gmail.com,Ashoka,2021-10-31,keep,rule,pre_filter keep,n/a
+17ccdc485f187b9e,thesaltymaker@gmail.com,Unicorn helmet,2021-10-29,keep,rule,pre_filter keep,n/a
+17ccdbaa213349e8,thesaltymaker@gmail.com,Sign class,2021-10-29,keep,rule,pre_filter keep,n/a

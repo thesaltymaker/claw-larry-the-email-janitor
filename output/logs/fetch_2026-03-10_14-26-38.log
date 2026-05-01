@@ -1,0 +1,81 @@
+[2026-03-10 18:26:38Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-10 18:26:38Z] Using last_processed_email: 2025/05/25
+[2026-03-10 18:26:38Z] Cutoff date (normalised): 2025/05/25
+[2026-03-10 18:26:38Z] Searching Gmail: before:2025/05/25 --max 20
+[2026-03-10 18:26:39Z] Parsed 20 new emails to evaluate
+[2026-03-10 18:26:39Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-10T18:26:39Z]   [19702c57f01482bc] info@mail.levi.com | Highlights from the sale
+[2026-03-10T18:26:39Z]     has_attachment: False
+[2026-03-10T18:26:39Z]     => pending, fetching full body...
+[2026-03-10T18:26:39Z]     => pending (Larry evaluates)
+[2026-03-10T18:26:39Z]   [19702a47d9922257] competitivecyclist@b.competitivecyclist.com | 🚨Up to 50% off Rapha 🚨
+[2026-03-10T18:26:40Z]     has_attachment: False
+[2026-03-10T18:26:40Z]     => label (promotional subject)
+[2026-03-10T18:26:40Z]   [19702309ede8ed2f] edwardw@roadid.com | Save Big Before the Weekend’s Gone!
+[2026-03-10T18:26:40Z]     has_attachment: False
+[2026-03-10T18:26:40Z]     => pending, fetching full body...
+[2026-03-10T18:26:40Z]     => pending (Larry evaluates)
+[2026-03-10T18:26:40Z]   [196ff9757f454492] edwardw@roadid.com | Your savings are waiting! IDs are up to 40% off.
+[2026-03-10T18:26:41Z]     has_attachment: False
+[2026-03-10T18:26:41Z]     => label (promotional subject)
+[2026-03-10T18:26:41Z]   [196ff6195cd82455] sales@kaliprotectives.com | Catch the Swirl. Skip the Shipping.
+[2026-03-10T18:26:41Z]     has_attachment: False
+[2026-03-10T18:26:41Z]     => pending, fetching full body...
+[2026-03-10T18:26:42Z]     => pending (Larry evaluates)
+[2026-03-10T18:26:42Z]   [196fea217c12248f] info@mail.levi.com | In-store deals you don’t want to miss
+[2026-03-10T18:26:42Z]     has_attachment: False
+[2026-03-10T18:26:42Z]     => pending, fetching full body...
+[2026-03-10T18:26:42Z]     => pending (Larry evaluates)
+[2026-03-10T18:26:42Z]   [196fe28fb6e2a485] info@meetup.com | New messages from Dario Alejandro Arena
+[2026-03-10T18:26:43Z]     has_attachment: False
+[2026-03-10T18:26:43Z]     => label (meetup sender domain)
+[2026-03-10T18:26:43Z]   [196fdb69aefcb4cc] info@yakimavalleyhops.com | Last Call: Australian Crop Closeout Sale 🇦🇺
+[2026-03-10T18:26:43Z]     has_attachment: False
+[2026-03-10T18:26:43Z]     => pending, fetching full body...
+[2026-03-10T18:26:43Z]     => pending (Larry evaluates)
+[2026-03-10T18:26:43Z]   [196fdab4e07521f9] sales@myotcstore.com | Memorial Day Sale: 50% Off Everything
+[2026-03-10T18:26:44Z]     has_attachment: False
+[2026-03-10T18:26:44Z]     => label (promotional subject)
+[2026-03-10T18:26:44Z]   [196fd83f94c615e1] competitivecyclist@b.competitivecyclist.com | Just Added🎉Up to 50% off new brands
+[2026-03-10T18:26:44Z]     has_attachment: False
+[2026-03-10T18:26:44Z]     => label (promotional subject)
+[2026-03-10T18:26:44Z]   [196fd0739385dc21] edwardw@roadid.com | UP TO 40% OFF—Don’t Miss Out!
+[2026-03-10T18:26:45Z]     has_attachment: False
+[2026-03-10T18:26:45Z]     => label (promotional subject)
+[2026-03-10T18:26:45Z]   [196fa9388902f672] hello@jensonusa.com | CHECK OUT THESE NEW ARRIVALS
+[2026-03-10T18:26:45Z]     has_attachment: False
+[2026-03-10T18:26:45Z]     => pending, fetching full body...
+[2026-03-10T18:26:45Z]     => pending (Larry evaluates)
+[2026-03-10T18:26:45Z]   [196fa7188790f682] edwardw@roadid.com | Memorial Day savings start now.
+[2026-03-10T18:26:46Z]     has_attachment: False
+[2026-03-10T18:26:46Z]     => pending, fetching full body...
+[2026-03-10T18:26:46Z]     => pending (Larry evaluates)
+[2026-03-10T18:26:46Z]   [196fa0afec4bee9b] competitivecyclist@b.competitivecyclist.com | Ends🔜 Up to 50% off shoes
+[2026-03-10T18:26:46Z]     has_attachment: False
+[2026-03-10T18:26:46Z]     => label (promotional subject)
+[2026-03-10T18:26:46Z]   [196fa0488cb6a2d2] info@mail.levi.com | 501®s never go out of style
+[2026-03-10T18:26:47Z]     has_attachment: False
+[2026-03-10T18:26:47Z]     => pending, fetching full body...
+[2026-03-10T18:26:47Z]     => pending (Larry evaluates)
+[2026-03-10T18:26:47Z]   [196f9b6772384ba9] Hyatt@em.hyatt.com | New to World of Hyatt—The Standard and The StandardX Hotels
+[2026-03-10T18:26:47Z]     has_attachment: False
+[2026-03-10T18:26:47Z]     => pending, fetching full body...
+[2026-03-10T18:26:48Z]     => pending (Larry evaluates)
+[2026-03-10T18:26:48Z]   [196f92893be8dac6] info@brusso.com | Video Highlights: The perfect fit when CNC meets CNC
+[2026-03-10T18:26:48Z]     has_attachment: False
+[2026-03-10T18:26:48Z]     => pending, fetching full body...
+[2026-03-10T18:26:49Z]     => pending (Larry evaluates)
+[2026-03-10T18:26:49Z]   [196f8734c46090ee] info@mail.levi.com | Jeans from $39.99
+[2026-03-10T18:26:49Z]     has_attachment: False
+[2026-03-10T18:26:49Z]     => pending, fetching full body...
+[2026-03-10T18:26:50Z]     => pending (Larry evaluates)
+[2026-03-10T18:26:50Z]   [196f808ae5a44e14] microcenter@email.microcenter.com | Crucial 1TB External USB SSD $79! AQiA Video Bird Feeder w/WiFi Camera
+[2026-03-10T18:26:50Z]     has_attachment: False
+[2026-03-10T18:26:50Z]     => pending, fetching full body...
+[2026-03-10T18:26:50Z]     => pending (Larry evaluates)
+[2026-03-10T18:26:50Z]   [196f7e04c270f0c3] edwardw@roadid.com | HUGE SAVINGS: Up to 40% OFF
+[2026-03-10T18:26:51Z]     has_attachment: False
+[2026-03-10T18:26:51Z]     => label (promotional subject)
+[2026-03-10T18:26:51Z] Wrote 20 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-10 18:26:51Z] === fetch.sh complete ===
+[2026-03-10 18:26:51Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

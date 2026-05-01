@@ -1,0 +1,81 @@
+[2026-04-11 14:33:06Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-11 14:33:06Z] Using last_processed_email: 2026/03/15
+[2026-04-11 14:33:06Z] Cutoff date (normalised): 2026/03/15
+[2026-04-11 14:33:06Z] Searching Gmail: before:2026/03/15 --max 20
+[2026-04-11 14:33:07Z] Parsed 20 new emails to evaluate
+[2026-04-11 14:33:07Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-11T14:33:07Z]   [19ced9159b1f68f2] info@mail.levi.com | Styles from $13.97
+[2026-04-11T14:33:08Z]     has_attachment: False
+[2026-04-11T14:33:08Z]     => pending, fetching full body...
+[2026-04-11T14:33:08Z]     => pending (Larry evaluates)
+[2026-04-11T14:33:08Z]   [19ced8b34b4c4c0b] info@email.meetup.com | 📅 Just scheduled: Introduction to Fusion 360
+[2026-04-11T14:33:09Z]     has_attachment: False
+[2026-04-11T14:33:09Z]     => label (meetup sender domain)
+[2026-04-11T14:33:09Z]   [19cece4f44036376] no-reply@lyftmail.com | Your scheduled ride reservation
+[2026-04-11T14:33:09Z]     has_attachment: False
+[2026-04-11T14:33:09Z]     => keep (reservation/booking in subject)
+[2026-04-11T14:33:09Z]   [19ce8c22cb64fe86] bikefoolery@gmail.com | 
+[2026-04-11T14:33:09Z]     WARNING: metadata fetch failed for 19ce8c22cb64fe86: Expecting value: line 1 column 1 (char 0)
+[2026-04-11T14:33:09Z]     => pending, fetching full body...
+[2026-04-11T14:33:10Z]     => WARNING: empty body response, leaving as pending
+[2026-04-11T14:33:10Z]   [19ce8b34e33f33aa] info@mail.levi.com | Get an EXTRA 50% off sale styles
+[2026-04-11T14:33:10Z]     has_attachment: False
+[2026-04-11T14:33:10Z]     => label (promotional subject)
+[2026-04-11T14:33:10Z]   [19ce8b0fdd8cdb99] info@mail.levi.com | Buy one, get one 75% off
+[2026-04-11T14:33:11Z]     has_attachment: False
+[2026-04-11T14:33:11Z]     => label (promotional subject)
+[2026-04-11T14:33:11Z]   [19ce87eed471a6f0] hello@jensonusa.com | SPRING SALE LAUNCHED 🌺
+[2026-04-11T14:33:11Z]     has_attachment: False
+[2026-04-11T14:33:11Z]     => pending, fetching full body...
+[2026-04-11T14:33:11Z]     => pending (Larry evaluates)
+[2026-04-11T14:33:11Z]   [19ce396484b3702f] info@mail.levi.com | 30% off + free shipping: jeans, tops, outerwear & more
+[2026-04-11T14:33:12Z]     has_attachment: False
+[2026-04-11T14:33:12Z]     => label (promotional subject)
+[2026-04-11T14:33:12Z]   [19ce2e2eb668e634] info@elevatecycling.com | 31 Drops. Still no restocks.
+[2026-04-11T14:33:12Z]     has_attachment: False
+[2026-04-11T14:33:12Z]     => pending, fetching full body...
+[2026-04-11T14:33:12Z]     => pending (Larry evaluates)
+[2026-04-11T14:33:12Z]   [19ce29b2fe84dcec] no-reply@email.alltrails.com | Together, we've restored 1,022 miles of trails 🌏
+[2026-04-11T14:33:13Z]     has_attachment: False
+[2026-04-11T14:33:13Z]     => pending, fetching full body...
+[2026-04-11T14:33:13Z]     => pending (Larry evaluates)
+[2026-04-11T14:33:13Z]   [19ce21362dd0ca73] microcenter@email.microcenter.com | iC800 1080P Webcam $19...Keychron K10 Max Wireless Keyboard $99
+[2026-04-11T14:33:14Z]     has_attachment: False
+[2026-04-11T14:33:14Z]     => pending, fetching full body...
+[2026-04-11T14:33:15Z]     => pending (Larry evaluates)
+[2026-04-11T14:33:15Z]   [19cdef3f039b6158] worldofhyatt@loyalty.hyatt.com | There's Still Time to Save 20% on Points—Get Closer To Your Next Escap
+[2026-04-11T14:33:16Z]     has_attachment: False
+[2026-04-11T14:33:16Z]     => pending, fetching full body...
+[2026-04-11T14:33:16Z]     => pending (Larry evaluates)
+[2026-04-11T14:33:16Z]   [19cddb25287f98da] hello@jensonusa.com | Our Top Picks from the Annual Bike Sale 😎
+[2026-04-11T14:33:17Z]     has_attachment: False
+[2026-04-11T14:33:17Z]     => pending, fetching full body...
+[2026-04-11T14:33:17Z]     => pending (Larry evaluates)
+[2026-04-11T14:33:17Z]   [19cdd887262f368d] microcenter@email.microcenter.com | MacBook M4 Air 15" $1079! iPad Air 11" $494
+[2026-04-11T14:33:18Z]     has_attachment: False
+[2026-04-11T14:33:18Z]     => pending, fetching full body...
+[2026-04-11T14:33:18Z]     => pending (Larry evaluates)
+[2026-04-11T14:33:18Z]   [19cd9dd84c255801] info@email.meetup.com | 📅 Just scheduled: Private Event 4935 Big Classroom - Scott Boake
+[2026-04-11T14:33:19Z]     has_attachment: False
+[2026-04-11T14:33:19Z]     => label (meetup sender domain)
+[2026-04-11T14:33:19Z]   [19cd9dc1bb53f1da] info@email.meetup.com | 📅 Just scheduled: Machine Shop Milling 101 (Members Only)
+[2026-04-11T14:33:19Z]     has_attachment: False
+[2026-04-11T14:33:19Z]     => label (meetup sender domain)
+[2026-04-11T14:33:19Z]   [19cd9d8c84b25ad2] info@email.meetup.com | 📅 Just scheduled: $60 Class Fee - Machine Shop Safety and Cleanup (Mem
+[2026-04-11T14:33:20Z]     has_attachment: False
+[2026-04-11T14:33:20Z]     => label (meetup sender domain)
+[2026-04-11T14:33:20Z]   [19cd910adc88b0c0] newsletter@news.geocaching.com | We asked you: what advice do you have for solving puzzle caches?
+[2026-04-11T14:33:20Z]     has_attachment: False
+[2026-04-11T14:33:20Z]     => pending, fetching full body...
+[2026-04-11T14:33:20Z]     => pending (Larry evaluates)
+[2026-04-11T14:33:20Z]   [19cd8b8f2740b08b] info@evocsports.us | Gear Up with Our Award-Winning Bike Travel Bag!
+[2026-04-11T14:33:21Z]     has_attachment: False
+[2026-04-11T14:33:21Z]     => pending, fetching full body...
+[2026-04-11T14:33:21Z]     => pending (Larry evaluates)
+[2026-04-11T14:33:21Z]   [19cd47c1bdab3a98] info@mail.levi.com | Super flattering, always comfy stretch jeans
+[2026-04-11T14:33:21Z]     has_attachment: False
+[2026-04-11T14:33:21Z]     => pending, fetching full body...
+[2026-04-11T14:33:22Z]     => pending (Larry evaluates)
+[2026-04-11T14:33:22Z] Wrote 20 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-11 14:33:22Z] === fetch.sh complete ===
+[2026-04-11 14:33:22Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

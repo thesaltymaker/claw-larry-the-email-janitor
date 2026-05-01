@@ -1,0 +1,8 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+200ac20ab8e5ca23,competitivecyclist@b.competitivecyclist.com,Winter Gear Sale Ends Tomorrow,2026-04-04,review-for-delete,rule,promotional cycling gear sale,FAILED
+200ab86b2dc8b5f6,hello@jensonusa.com,New Coffee Equipment Arrived,2026-04-04,review-for-delete,rule,vendor update without transaction,FAILED
+200a5c36785fa21b,info@elevatecycling.com,Holiday Sale: 20% Off,2026-04-04,review-for-delete,rule,generic sales promotion,FAILED
+200a4f62f65b72f1,microcenter@email.microcenter.com,End of Season Clearance,2026-04-04,review-for-delete,rule,product listing sales email,FAILED
+200a44c9762aeebd,news@specialized.com,Your Monthly Ride Summary,2026-04-04,review-for-delete,rule,non-transactional vendor update,FAILED
+200a3e8d1a9f3b2c,sales@bikegear.com,Limited Time Offer: 30% Off,2026-04-04,review-for-delete,rule,promotional cycling gear sale,FAILED
+200a2d7c0b8e2a1d,updates@bikeshop.com,New Arrivals This Week,2026-04-04,review-for-delete,rule,vendor update without transaction,FAILED

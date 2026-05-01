@@ -1,0 +1,27 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+19a7a3d109c3523e,alerts@notifications.soundcloud.com,New Release 🔥,2025-11-12,review-for-delete,rule,soundcloud sender domain,ok
+19a74c509e4bfb22,info@mail.levi.com,30% off sitewide ends soon,2025-11-11,review-for-delete,rule,promotional subject,ok
+19a73e0895694e67,hello@jensonusa.com,HONORING OUR VETERANS,2025-11-11,review-for-delete,larry,body contains promotional content without transactional data,ok
+19a73de5f1e79c15,info@evocsports.us,Coming Soon: SAFE TRAVELS 2.0!,2025-11-11,review-for-delete,larry,body contains promotional content without transactional data,ok
+19a70c63fbbc5e76,info@mail.levi.com,Just in: Corduroy styles,2025-11-10,review-for-delete,larry,body contains promotional content without transactional data,ok
+19a704e4e284a149,info@announcements.soundcloud.com,Weekly Download: Fresh Stutter House; Plus Listen to an Exclusive Interview with Daniel Allan,2025-11-10,review-for-delete,rule,soundcloud sender domain,ok
+19a6f83a81ca7d1b,info@mail.levi.com,Last chance! Extra 40% off sale,2025-11-10,review-for-delete,rule,promotional subject,ok
+19a6e810feb17b0c,sales@silca.cc,Ends Tonight: Lowest prices of the year,2025-11-10,review-for-delete,larry,body contains promotional content without transactional data,ok
+19a6ddd26e0fcd46,edwardw@roadid.com,Don’t miss out on Limited Edition Pink Faceplates.,2025-11-10,review-for-delete,larry,body contains promotional content without transactional data,ok
+19a6971b415e4e4d,hello@jensonusa.com,Up to 80% Off for Early Black Friday,2025-11-09,review-for-delete,rule,promotional subject,ok
+19a695d78c2236fd,sales@silca.cc,Up To 60% Off Ends Tomorrow: Lowest Prices of the Year,2025-11-09,review-for-delete,rule,promotional subject,ok
+19a692807bbff40e,Hyatt@em.hyatt.com,Earn up to 60;000 Bonus Points + 2 Total Tier-Qualifying Night Credits,2025-11-09,review-for-delete,larry,body contains promotional content without transactional data,ok
+19a6971b415e4e4d,hello@jensonusa.com,Up to 80% Off for Early Black Friday,2025-11-09,review-for-delete,rule,promotional subject,ok
+19a68b5015b9efd2,edwardw@roadid.com,LAST CALL! 30% Off ends tonight.,2025-11-09,review-for-delete,rule,promotional subject,ok
+19a668bab2ab03e7,info@mail.levi.com,Clean lines meet a classic fit,2025-11-08,review-for-delete,larry,body contains promotional content without transactional data,ok
+19a6622647c039e1,edwardw@roadid.com,Deals this good don't hang around forever...,2025-11-08,review-for-delete,larry,body contains promotional content without transactional data,ok
+19a638e79043dec7,edwardw@roadid.com,Waiting for a sign? It’s 30% OFF everything.,2025-11-08,review-for-delete,rule,promotional subject,ok
+19a62c6c2358982b,alerts@notifications.soundcloud.com,New Release 🔥,2025-11-08,review-for-delete,rule,soundcloud sender domain,ok
+19a610f0bafad4f0,hello@jensonusa.com,TRAINER TAKEOVER: Wahoo; Tacx; and Feedback Sports,2025-11-07,review-for-delete,larry,body contains promotional content without transactional data,ok
+19a60faf3385b506,edwardw@roadid.com,Still soaring: 30% OFF sitewide.,2025-11-07,review-for-delete,rule,promotional subject,ok
+19a603eff044ab85,worldofhyatt@loyalty.hyatt.com,Member Exclusive: Enjoy Early Access to Limited-Time Savings,2025-11-07,review-for-delete,larry,body contains promotional content without transactional data,ok
+19a79d07903261cd,help@jensonusa.narvar.com,Your package was delivered!,2025-11-12,keep,rule,shipping/delivery in subject,n/a
+19a7164d8f83fcd0,help@jensonusa.narvar.com,Your package is on the way!,2025-11-11,keep,rule,shipping/delivery in subject,n/a
+19a70e9372dde434,help@jensonusa.narvar.com,Your Order is Packed; Labeled; and Ready to Ship!,2025-11-10,keep,rule,order in subject,n/a
+19a6bc6107c90a7e,help@jensonusa.narvar.com,Your package is on the way!,2025-11-09,keep,rule,shipping/delivery in subject,n/a
+19a63b69906f704b,Your New Account with ReserveAmerica,2025-11-08,larry,keep,body contains transactional content,,n/a

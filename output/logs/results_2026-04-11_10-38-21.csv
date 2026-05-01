@@ -1,0 +1,21 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+19ced9159b1f68f2,info@mail.levi.com,Styles from $13.97,2026-03-14,review-for-delete,larry,Generic promotional email with discount code but no transactional content,ok
+19ced8b34b4c4c0b,info@email.meetup.com,Just scheduled: Introduction to Fusion 360,2026-03-14,review-for-delete,rule,meetup sender domain,ok
+19ce8b34e33f33aa,info@mail.levi.com,Get an EXTRA 50% off sale styles,2026-03-13,review-for-delete,rule,promotional subject,ok
+19ce8b0fdd8cdb99,info@mail.levi.com,Buy one; get one 75% off,2026-03-13,review-for-delete,rule,promotional subject,ok
+19ce87eed471a6f0,hello@jensonusa.com,SPRING SALE LAUNCHED,2026-03-13,review-for-delete,larry,Promotional product email with no transactional content,ok
+19ce396484b3702f,info@mail.levi.com,30% off + free shipping: jeans; tops; outerwear & more,2026-03-12,review-for-delete,rule,promotional subject,ok
+19ce2e2eb668e634,info@elevatecycling.com,31 Drops. Still no restocks.,2026-03-12,review-for-delete,larry,Promotional product email with no transactional content,ok
+19ce29b2fe84dcec,no-reply@email.alltrails.com,Together; we've restored 1;022 miles of trails,2026-03-12,review-for-delete,larry,Promotional nonprofit email with no transactional content,ok
+19ce21362dd0ca73,microcenter@email.microcenter.com,iC800 1080P Webcam $19...Keychron K10 Max Wireless Keyboard $99,2026-03-12,review-for-delete,larry,Promotional product email with no transactional content,ok
+19cdef3f039b6158,worldofhyatt@loyalty.hyatt.com,There's Still Time to Save 20% on Points-Get Closer To Your Next Escape,2026-03-11,review-for-delete,larry,Promotional loyalty program email with no transactional content,ok
+19cddb25287f98da,hello@jensonusa.com,Our Top Picks from the Annual Bike Sale,2026-03-11,review-for-delete,larry,Promotional product email with no transactional content,ok
+19cdd887262f368d,microcenter@email.microcenter.com,MacBook M4 Air 15" $1079! iPad Air 11" $494,2026-03-11,review-for-delete,larry,Promotional product email with no transactional content,ok
+19cd9dd84c255801,info@email.meetup.com,Just scheduled: Private Event 4935 Big Classroom - Scott Boake,2026-03-10,review-for-delete,rule,meetup sender domain,ok
+19cd9dc1bb53f1da,info@email.meetup.com,Just scheduled: Machine Shop Milling 101 (Members Only),2026-03-10,review-for-delete,rule,meetup sender domain,ok
+19cd9d8c84b25ad2,info@email.meetup.com,Just scheduled: $60 Class Fee - Machine Shop Safety and Cleanup (Members Only),2026-03-10,review-for-delete,rule,meetup sender domain,ok
+19cd910adc88b0c0,newsletter@news.geocaching.com,We asked you: what advice do you have for solving puzzle caches?,2026-03-10,review-for-delete,larry,Promotional newsletter with discount code but no transactional data,ok
+19cd8b8f2740b08b,info@evocsports.us,Gear Up with Our Award-Winning Bike Travel Bag!,2026-03-10,review-for-delete,larry,Promotional product email with no transactional content,ok
+19cd47c1bdab3a98,info@mail.levi.com,Super flattering; always comfy stretch jeans,2026-03-09,review-for-delete,larry,Generic promotional email with discount code but no transactional content,ok
+19cece4f44036376,no-reply@lyftmail.com,Your scheduled ride reservation,2026-03-14,keep,rule,reservation/booking in subject,n/a
+19ce8c22cb64fe86,bikefoolery@gmail.com,2026-03-13,larry,keep,Personal email from user's own address,,n/a

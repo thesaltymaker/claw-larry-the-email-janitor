@@ -1,0 +1,96 @@
+[2026-03-10 12:19:53Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-10 12:19:53Z] Using last_processed_date: 2025/09/03
+[2026-03-10 12:19:53Z] Cutoff date (normalised): 2025/09/03
+[2026-03-10 12:19:53Z] Searching Gmail: before:2025/09/03 --max 25
+[2026-03-10 12:19:54Z] Parsed 25 new emails to evaluate
+[2026-03-10 12:19:54Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-10T12:19:54Z]   [1990cb35371a4efc] no-reply@email.alltrails.com | ⏳ Final hours: 50% off Plus
+[2026-03-10T12:19:54Z]     has_attachment: False
+[2026-03-10T12:19:54Z]     => label (promotional subject)
+[2026-03-10T12:19:54Z]   [1990ac5f1e3f2a63] no-reply@email.alltrails.com | Last day: 50% off Plus
+[2026-03-10T12:19:55Z]     has_attachment: False
+[2026-03-10T12:19:55Z]     => label (promotional subject)
+[2026-03-10T12:19:55Z]   [1990a94463111496] microcenter@email.microcenter.com | Dell OptiPlex Micro 7020 PC $879...PowerSpec 5070 Gaming PC $1649
+[2026-03-10T12:19:55Z]     has_attachment: False
+[2026-03-10T12:19:55Z]     => pending, fetching full body...
+[2026-03-10T12:19:55Z]     => pending (Larry evaluates)
+[2026-03-10T12:19:55Z]   [19909cb73f2cc253] news@specialized.com | Your Monthly Ride Activity Is Here
+[2026-03-10T12:19:56Z]     has_attachment: False
+[2026-03-10T12:19:56Z]     => pending, fetching full body...
+[2026-03-10T12:19:56Z]     => pending (Larry evaluates)
+[2026-03-10T12:19:56Z]   [19907165670e4395] hello@jensonusa.com | LAST CHANCE! Up to 50% Off Scott, Scor, Cervelo, & More
+[2026-03-10T12:19:57Z]     has_attachment: False
+[2026-03-10T12:19:57Z]     => label (promotional subject)
+[2026-03-10T12:19:57Z]   [199066f95d99276e] info@mail.levi.com | Final hours ⏰
+[2026-03-10T12:19:57Z]     has_attachment: False
+[2026-03-10T12:19:57Z]     => pending, fetching full body...
+[2026-03-10T12:19:57Z]     => pending (Larry evaluates)
+[2026-03-10T12:19:57Z]   [19905dbbe8a9d16a] sales@silca.cc | 24 HOURS LEFT FOR HUGE SAVINGS
+[2026-03-10T12:19:58Z]     has_attachment: False
+[2026-03-10T12:19:58Z]     => pending, fetching full body...
+[2026-03-10T12:19:58Z]     => pending (Larry evaluates)
+[2026-03-10T12:19:58Z]   [19905a02abe6068e] no-reply@marketing.lyftmail.com | Activate your offer: 30% off 3 rides
+[2026-03-10T12:19:58Z]     has_attachment: False
+[2026-03-10T12:19:58Z]     => label (promotional subject)
+[2026-03-10T12:19:58Z]   [199052b217a32348] edwardw@roadid.com | Labor Day savings end at midnight.
+[2026-03-10T12:19:59Z]     has_attachment: False
+[2026-03-10T12:19:59Z]     => pending, fetching full body...
+[2026-03-10T12:19:59Z]     => pending (Larry evaluates)
+[2026-03-10T12:19:59Z]   [1990308369aa5062] info@mail.levi.com | Denim through the decades
+[2026-03-10T12:20:00Z]     has_attachment: False
+[2026-03-10T12:20:00Z]     => pending, fetching full body...
+[2026-03-10T12:20:00Z]     => pending (Larry evaluates)
+[2026-03-10T12:20:00Z]   [199029518fec7da0] edwardw@roadid.com | Still here. Still up to 40% off.
+[2026-03-10T12:20:00Z]     has_attachment: False
+[2026-03-10T12:20:00Z]     => label (promotional subject)
+[2026-03-10T12:20:00Z]   [19901a3f3bedb3fe] info@mail.levi.com | Don't forget: 30% off ends soon
+[2026-03-10T12:20:01Z]     has_attachment: False
+[2026-03-10T12:20:01Z]     => label (promotional subject)
+[2026-03-10T12:20:01Z]   [19901874144a1efd] edwardw@roadid.com | Don’t forget: Up to 40% OFF life-saving gear.
+[2026-03-10T12:20:01Z]     has_attachment: False
+[2026-03-10T12:20:01Z]     => label (promotional subject)
+[2026-03-10T12:20:01Z]   [19900c11c8b884b3] sales@silca.cc | Our best deal ever on the SILCA Bike Care Box Set
+[2026-03-10T12:20:01Z]     has_attachment: False
+[2026-03-10T12:20:01Z]     => pending, fetching full body...
+[2026-03-10T12:20:02Z]     => pending (Larry evaluates)
+[2026-03-10T12:20:02Z]   [198fdb44b5fdb5f1] info@mail.levi.com | Bootcut jeans are back
+[2026-03-10T12:20:02Z]     has_attachment: False
+[2026-03-10T12:20:02Z]     => pending, fetching full body...
+[2026-03-10T12:20:03Z]     => pending (Larry evaluates)
+[2026-03-10T12:20:03Z]   [198fc7c14f72372b] info@mail.levi.com | Starting now: extra 40% off sale
+[2026-03-10T12:20:03Z]     has_attachment: False
+[2026-03-10T12:20:03Z]     => label (promotional subject)
+[2026-03-10T12:20:03Z]   [198fbbb1d489e285] no-reply@email.alltrails.com | Get 50% off Plus before it goes
+[2026-03-10T12:20:03Z]     has_attachment: False
+[2026-03-10T12:20:03Z]     => label (promotional subject)
+[2026-03-10T12:20:03Z]   [198fb864608a4cd5] sales@silca.cc | SALE Up to 50% off!
+[2026-03-10T12:20:04Z]     has_attachment: False
+[2026-03-10T12:20:04Z]     => label (promotional subject)
+[2026-03-10T12:20:04Z]   [198fadd8df8b19a5] edwardw@roadid.com | The gear you trust is up to 40% OFF this weekend only.
+[2026-03-10T12:20:04Z]     has_attachment: False
+[2026-03-10T12:20:04Z]     => label (promotional subject)
+[2026-03-10T12:20:04Z]   [198f84709bfe40f4] edwardw@roadid.com | Your long weekend just got better…
+[2026-03-10T12:20:05Z]     has_attachment: False
+[2026-03-10T12:20:05Z]     => pending, fetching full body...
+[2026-03-10T12:20:05Z]     => pending (Larry evaluates)
+[2026-03-10T12:20:05Z]   [198f70512abb2501] info@mail.levi.com | Classic and modern washes
+[2026-03-10T12:20:05Z]     has_attachment: False
+[2026-03-10T12:20:05Z]     => pending, fetching full body...
+[2026-03-10T12:20:06Z]     => pending (Larry evaluates)
+[2026-03-10T12:20:06Z]   [198f67611c50a101] sales@silca.cc | HUGE SAVINGS ON SILCA
+[2026-03-10T12:20:06Z]     has_attachment: False
+[2026-03-10T12:20:06Z]     => pending, fetching full body...
+[2026-03-10T12:20:07Z]     => pending (Larry evaluates)
+[2026-03-10T12:20:07Z]   [198f66e382b5d42e] hello@jensonusa.com | 25% Off Select Garmin + More Labor Day Steals
+[2026-03-10T12:20:07Z]     has_attachment: False
+[2026-03-10T12:20:07Z]     => label (promotional subject)
+[2026-03-10T12:20:07Z]   [198f65f6d0d1ff58] info@yakimavalleyhops.com | Last Chance for Free Shipping!
+[2026-03-10T12:20:07Z]     has_attachment: False
+[2026-03-10T12:20:07Z]     => label (promotional subject)
+[2026-03-10T12:20:07Z]   [198f5ce61aa690ff] arbortech@arbortech.com.au | Ditch the plastic! ✌️
+[2026-03-10T12:20:08Z]     has_attachment: False
+[2026-03-10T12:20:08Z]     => pending, fetching full body...
+[2026-03-10T12:20:08Z]     => pending (Larry evaluates)
+[2026-03-10T12:20:08Z] Wrote 25 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-10 12:20:08Z] === fetch.sh complete ===
+[2026-03-10 12:20:08Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

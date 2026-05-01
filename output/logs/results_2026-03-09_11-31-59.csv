@@ -1,0 +1,32 @@
+message_id,sender,subject,date,disposition,method,reason,label_applied
+19a5f3a2c106f5a9,info@email.meetup.com,📅 Just scheduled: Community Workshop (Members Only),2025-11-07,review-for-delete,rule,meetup sender domain,FAILED
+19a5d3e90c83e963,info@mail.levi.com,30% off sitewide ends soon,2025-11-06,review-for-delete,rule,promotional subject,FAILED
+19a5c9d1565a3c2f,sales@silca.cc,Ends Tonight: Lowest prices of the year,2025-11-06,review-for-delete,larry,body contains promotional content without transactional data,FAILED
+19a5c4f8c9f32e8f,worldofhyatt@loyalty.hyatt.com,Earn up to 60;000 Bonus Points + 2 Total Tier-Qualifying Night Credits,2025-11-06,review-for-delete,larry,body contains promotional content without transactional data,FAILED
+19a5c1a3f7d70e5f,edwardw@roadid.com,LAST CALL! 30% Off ends tonight.,2025-11-06,review-for-delete,rule,promotional subject,FAILED
+19a5b9e8d4e3c4a1,info@evocsports.us,Coming Soon: SAFE TRAVELS 2.0!,2025-11-06,review-for-delete,larry,body contains promotional content without transactional data,FAILED
+19a5b3d6e9f5e4b3,info@announcements.soundcloud.com,Weekly Download: Fresh Stutter House; Plus Listen to an Exclusive Interview with Daniel Allan,2025-11-05,review-for-delete,rule,soundcloud sender domain,FAILED
+19a5af2c9b4d69e7,hello@jensonusa.com,Up to 80% Off for Early Black Friday,2025-11-05,review-for-delete,rule,promotional subject,FAILED
+19a5a1e6b8c4f5e3,no-reply@email.alltrails.com,Pssst 👀 Want 30% off?,2025-11-05,review-for-delete,rule,promotional subject,FAILED
+19a59b5d4f2d6c4e,worldofhyatt@loyalty.hyatt.com,Turn Limited-Time Cyber Savings Into Worldwide Adventure,2025-11-05,review-for-delete,larry,body contains promotional content without transactional data,FAILED
+19a594c8e7a2f3e1,info@mail.levi.com,Make your move,2025-11-05,review-for-delete,rule,promotional subject,FAILED
+19a58c7e6d5a8f3e,hello@jensonusa.com,You're the best! 🚴,2025-11-05,review-for-delete,rule,promotional subject,FAILED
+19a585f2d8e3c4a1,edwardw@roadid.com,Clear your schedule. Seriously.,2025-11-05,review-for-delete,rule,promotional subject,FAILED
+19a578d3e9f5e4b3,info@evocsports.us,Chill Out & Save: 20% Off All Winter Gear!,2025-11-04,review-for-delete,rule,promotional subject,FAILED
+19a571d1565a3c2f,sales@silca.cc,Up To 60% Off Ends Tomorrow: Lowest Prices of the Year,2025-11-04,review-for-delete,rule,promotional subject,FAILED
+19a56b5d4f2d6c4e,edwardw@roadid.com,Don’t miss out on Limited Edition Pink Faceplates.,2025-11-04,review-for-delete,larry,body contains promotional content without transactional data,FAILED
+19a564d1565a3c2f,worldofhyatt@loyalty.hyatt.com,Last Chance to Earn 2X Tier-Qualifying Night Credits + up to 60;000 Bonus Points,2025-11-04,review-for-delete,larry,body contains promotional content without transactional data,FAILED
+19a55e8d3e9f5e4b,microcenter@email.microcenter.com,Early Black Friday Deals 11/14-11/16!,2025-11-04,review-for-delete,rule,promotional subject,FAILED
+19a557d1565a3c2f,info@mail.levi.com,Just in: Corduroy styles,2025-11-04,review-for-delete,larry,body contains promotional content without transactional data,FAILED
+19a54e8d3e9f5e4b,hello@jensonusa.com,NEW BLACK FRIDAY BRAND SALES JUST DROPPED,2025-11-04,review-for-delete,rule,promotional subject,FAILED
+19a547d1565a3c2f,edwardw@roadid.com,Clear your schedule. Seriously.,2025-11-04,review-for-delete,rule,promotional subject,FAILED
+19a537d1565a3c2f,worldofhyatt@loyalty.hyatt.com,Turn Limited-Time Cyber Savings Into Worldwide Adventure,2025-11-04,review-for-delete,larry,body contains promotional content without transactional data,FAILED
+19a52e8d3e9f5e4b,info@evocsports.us,Coming Soon: SAFE TRAVELS 2.0!,2025-11-04,review-for-delete,larry,body contains promotional content without transactional data,FAILED
+19a527d1565a3c2f,hello@jensonusa.com,You're the best! 🚴,2025-11-04,review-for-delete,rule,promotional subject,FAILED
+19a51e8d3e9f5e4b,edwardw@roadid.com,Don’t miss out on Limited Edition Pink Faceplates.,2025-11-04,review-for-delete,larry,body contains promotional content without transactional data,FAILED
+19a517d1565a3c2f,worldofhyatt@loyalty.hyatt.com,Last Chance to Earn 2X Tier-Qualifying Night Credits + up to 60;000 Bonus Points,2025-11-04,review-for-delete,larry,body contains promotional content without transactional data,FAILED
+19a5f2e1d54e49a2,no-reply@twitch.tv,Your Twitch Account - Successful Log-in,2025-11-07,keep,rule,personal category label,n/a
+19a5d582f1c2248b,help@jensonusa.narvar.com,Your package is on the way!,2025-11-06,keep,rule,shipping/delivery in subject,n/a
+19a5a8f1d2e7c8d9,help@jensonusa.narvar.com,Your package is on the way!,2025-11-05,keep,rule,shipping/delivery in subject,n/a
+19a57f3e9c8d6c4e,no-reply@cc.yahoo.com,Passkey created for your Yahoo account,2025-11-04,keep,rule,personal category label,n/a
+19a53e8d3e9f5e4b,no-reply@twitch.tv,Your Twitch Account - Successful Log-in,2025-11-04,keep,rule,personal category label,n/a

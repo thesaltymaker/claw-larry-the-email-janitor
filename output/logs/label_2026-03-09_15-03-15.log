@@ -1,0 +1,42 @@
+[2026-03-09 19:03:15Z] === label.sh started ===
+[2026-03-09 19:03:15Z] Auth OK
+[2026-03-09 19:03:15Z] Sanitize: SANITIZED: repaired approved.json (invalid escapes/quotes)
+[2026-03-09 19:03:16Z] approved.json validation: OK total=25 label=21 keep=4
+[2026-03-09 19:03:16Z] To label: 21  |  To keep: 4
+[2026-03-09 19:03:16Z] Applying label Label_2751606050804256082 to 21 threads...
+[2026-03-09 19:03:16Z]   193bc5b556b2d88d: Modified thread 193bc5b556b2d88d
+[2026-03-09 19:03:17Z]   193bb88ced943fb5: Modified thread 193bb88ced943fb5
+[2026-03-09 19:03:17Z]   193bb85104512621: Modified thread 193bb85104512621
+[2026-03-09 19:03:18Z]   193bafff4bd2f2cd: Modified thread 193bafff4bd2f2cd
+[2026-03-09 19:03:19Z]   193b8306aa825954: Modified thread 193b8306aa825954
+[2026-03-09 19:03:19Z]   193b736c3fb41d9b: Modified thread 193b736c3fb41d9b
+[2026-03-09 19:03:20Z]   193b63f86723169f: Modified thread 193b63f86723169f
+[2026-03-09 19:03:20Z]   193b63cf34e18dee: Modified thread 193b63cf34e18dee
+[2026-03-09 19:03:21Z]   193b5d5c0533e114: Modified thread 193b5d5c0533e114
+[2026-03-09 19:03:21Z]   193b3520c0904814: Modified thread 193b3520c0904814
+[2026-03-09 19:03:22Z]   193b309dd133d796: Modified thread 193b309dd133d796
+[2026-03-09 19:03:22Z]   193b0af85e7552eb: Modified thread 193b0af85e7552eb
+[2026-03-09 19:03:23Z]   193bce7d62589d23: Google API error (404 notFound): Requested entity was not found.
+[2026-03-09 19:03:23Z] WARNING: possible failure for 193bce7d62589d23
+[2026-03-09 19:03:23Z]   193adee99b158ad5: Modified thread 193adee99b158ad5
+[2026-03-09 19:03:24Z]   193ade15436dc44e: Modified thread 193ade15436dc44e
+[2026-03-09 19:03:25Z]   193ab8984430876d: Modified thread 193ab8984430876d
+[2026-03-09 19:03:25Z]   193a8fcc8a21ae02: Modified thread 193a8fcc8a21ae02
+[2026-03-09 19:03:26Z]   193a8d333847752c: Modified thread 193a8d333847752c
+[2026-03-09 19:03:26Z]   193a8be52055eed1: Modified thread 193a8be52055eed1
+[2026-03-09 19:03:27Z]   193a79b50defa4eb: Modified thread 193a79b50defa4eb
+[2026-03-09 19:03:27Z]   193a54f9c9932d6e: Google API error (404 notFound): Requested entity was not found.
+[2026-03-09 19:03:27Z] WARNING: possible failure for 193a54f9c9932d6e
+[2026-03-09 19:03:27Z] WARNING: 2 threads may have failed:
+[2026-03-09 19:03:27Z]   - 193bce7d62589d23
+[2026-03-09 19:03:27Z]   - 193a54f9c9932d6e
+[2026-03-09 19:03:28Z] CSV written: /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-09_15-03-15.csv
+[2026-03-09 19:03:28Z] Updated evaluated_emails.log (+25 entries)
+[2026-03-09 19:03:28Z] Updated last_processed_date.txt: 2024/12/08 (earliest email in batch)
+[2026-03-09 19:03:28Z] === label.sh complete ===
+[2026-03-09 19:03:28Z]   Total evaluated:      25
+[2026-03-09 19:03:28Z]   Labeled:              21
+[2026-03-09 19:03:28Z]   Kept:                 4
+[2026-03-09 19:03:28Z]   Label failures:       2
+[2026-03-09 19:03:28Z]   CSV:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/results_2026-03-09_15-03-15.csv
+[2026-03-09 19:03:28Z]   Log:                  /home/thesa/.openclaw/workspace/larry-email-janitor/output/logs/label_2026-03-09_15-03-15.log

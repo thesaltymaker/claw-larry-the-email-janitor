@@ -1,0 +1,205 @@
+[2026-04-13 00:19:45Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-13 00:19:45Z] Using last_processed_email: 2022/03/16
+[2026-04-13 00:19:45Z] Cutoff date (normalised): 2022/03/16
+[2026-04-13 00:19:45Z] Searching Gmail: before:2022/03/16 --max 50
+[2026-04-13 00:19:46Z] Parsed 50 new emails to evaluate
+[2026-04-13 00:19:46Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-13T00:19:46Z]   [17f900496e763068] no-reply@twitch.tv | lucasgvariety is live: "MASKS: A NEW GENERATION" Issue #6 | THE FINALE
+[2026-04-13T00:19:47Z]     has_attachment: False
+[2026-04-13T00:19:47Z]     => pending, fetching full body...
+[2026-04-13T00:19:47Z]     => pending (Larry evaluates)
+[2026-04-13T00:19:47Z]   [17f8ed67374bdbf6] hyatt@em.hyatt.com | A Private Sale, Just for You.
+[2026-04-13T00:19:47Z]     has_attachment: False
+[2026-04-13T00:19:47Z]     => pending, fetching full body...
+[2026-04-13T00:19:48Z]     => KEEP (confirmation number in body)
+[2026-04-13T00:19:48Z]   [17f8dc8454dad186] globalintake-noreply@sedgwick.com | An update on the recall of your Philips device
+[2026-04-13T00:19:48Z]     has_attachment: False
+[2026-04-13T00:19:48Z]     => pending, fetching full body...
+[2026-04-13T00:19:49Z]     => KEEP (confirmation number in body)
+[2026-04-13T00:19:49Z]   [17f8bace58034ecb] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Death Stranding!
+[2026-04-13T00:19:49Z]     has_attachment: False
+[2026-04-13T00:19:49Z]     => pending, fetching full body...
+[2026-04-13T00:19:49Z]     => pending (Larry evaluates)
+[2026-04-13T00:19:49Z]   [17f8b8c714133404] no-reply@twitch.tv | HammysHangout is live: Duck Hunting Time
+[2026-04-13T00:19:50Z]     has_attachment: False
+[2026-04-13T00:19:50Z]     => pending, fetching full body...
+[2026-04-13T00:19:50Z]     => pending (Larry evaluates)
+[2026-04-13T00:19:50Z]   [17f8ab4902adaa8f] hft@em.harborfreight.com | DELIVERED: Your SUPER Coupons are HERE!
+[2026-04-13T00:19:50Z]     has_attachment: False
+[2026-04-13T00:19:50Z]     => keep (shipping/delivery in subject)
+[2026-04-13T00:19:50Z]   [17f88888114fdba6] blog@prodigygame.com | 🌼 Spr–incoming! 🌼 Your Spring Break Supply Drop is Here! 🪂
+[2026-04-13T00:19:51Z]     has_attachment: False
+[2026-04-13T00:19:51Z]     => pending, fetching full body...
+[2026-04-13T00:19:51Z]     => pending (Larry evaluates)
+[2026-04-13T00:19:51Z]   [17f85c9b64837be4] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Death Stranding!
+[2026-04-13T00:19:52Z]     has_attachment: False
+[2026-04-13T00:19:52Z]     => pending, fetching full body...
+[2026-04-13T00:19:52Z]     => pending (Larry evaluates)
+[2026-04-13T00:19:52Z]   [17f85b2c7175cc58] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-13T00:19:52Z]     has_attachment: False
+[2026-04-13T00:19:52Z]     => pending, fetching full body...
+[2026-04-13T00:19:53Z]     => pending (Larry evaluates)
+[2026-04-13T00:19:53Z]   [17f84b5e79944fc2] no-reply@twitch.tv | lucasgvariety is live: D&D 5E - The Yawning Portal Campaign | Chapter 
+[2026-04-13T00:19:53Z]     has_attachment: False
+[2026-04-13T00:19:53Z]     => pending, fetching full body...
+[2026-04-13T00:19:53Z]     => pending (Larry evaluates)
+[2026-04-13T00:19:53Z]   [17f82e7b1a61a601] hft@em.harborfreight.com | FINAL DAY! Our Parking Lot Sale is Almost Over
+[2026-04-13T00:19:54Z]     has_attachment: False
+[2026-04-13T00:19:54Z]     => pending, fetching full body...
+[2026-04-13T00:19:54Z]     => WARNING: empty body response, leaving as pending
+[2026-04-13T00:19:54Z]   [17f80d85071933e1] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Wrestling!
+[2026-04-13T00:19:54Z]     has_attachment: False
+[2026-04-13T00:19:54Z]     => pending, fetching full body...
+[2026-04-13T00:19:55Z]     => pending (Larry evaluates)
+[2026-04-13T00:19:55Z]   [17f80d3baffe2dda] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-13T00:19:55Z]     has_attachment: False
+[2026-04-13T00:19:55Z]     => pending, fetching full body...
+[2026-04-13T00:19:56Z]     => pending (Larry evaluates)
+[2026-04-13T00:19:56Z]   [17f7f005cde52169] hft@em.harborfreight.com | Don’t Miss Our Parking Lot Sale - Lowest Prices of the Year
+[2026-04-13T00:19:56Z]     has_attachment: False
+[2026-04-13T00:19:56Z]     => pending, fetching full body...
+[2026-04-13T00:19:56Z]     => pending (Larry evaluates)
+[2026-04-13T00:19:56Z]   [17f7c5e6b02b49f9] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Death Stranding!
+[2026-04-13T00:19:57Z]     has_attachment: False
+[2026-04-13T00:19:57Z]     => pending, fetching full body...
+[2026-04-13T00:19:57Z]     => pending (Larry evaluates)
+[2026-04-13T00:19:57Z]   [17f7bedeefdba204] mail@update.strava.com | Strava stands with the people of Ukraine
+[2026-04-13T00:19:57Z]     has_attachment: False
+[2026-04-13T00:19:57Z]     => pending, fetching full body...
+[2026-04-13T00:19:58Z]     => pending (Larry evaluates)
+[2026-04-13T00:19:58Z]   [17f7b306b8852313] hft@em.harborfreight.com | Parking Lot Sale EXTENDED - Going On Now!
+[2026-04-13T00:19:58Z]     has_attachment: False
+[2026-04-13T00:19:58Z]     => pending, fetching full body...
+[2026-04-13T00:19:58Z]     => pending (Larry evaluates)
+[2026-04-13T00:19:58Z]   [17f7a741146d8cb0] voice-noreply@google.com | New voicemail from (803) 753-7426
+[2026-04-13T00:19:59Z]     has_attachment: False
+[2026-04-13T00:19:59Z]     => pending, fetching full body...
+[2026-04-13T00:19:59Z]     => pending (Larry evaluates)
+[2026-04-13T00:19:59Z]   [17f784ac86ee9144] hft@em.harborfreight.com | PARKING LOT SALE EXTENDED: Lowest Prices of the Year
+[2026-04-13T00:20:00Z]     has_attachment: False
+[2026-04-13T00:20:00Z]     => pending, fetching full body...
+[2026-04-13T00:20:00Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:00Z]   [17f768e214b8a3df] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Wrestling!
+[2026-04-13T00:20:00Z]     has_attachment: False
+[2026-04-13T00:20:00Z]     => pending, fetching full body...
+[2026-04-13T00:20:01Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:01Z]   [17f718485ad7b854] no-reply@twitch.tv | CrowEdits is live: SPOILERS For Tex Talks Battletech ahead!
+[2026-04-13T00:20:01Z]     has_attachment: False
+[2026-04-13T00:20:01Z]     => pending, fetching full body...
+[2026-04-13T00:20:01Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:01Z]   [17f713120400f7e6] hft@em.harborfreight.com | OPEN FOR COUPONS: Floor Jacks to Get the Job Done
+[2026-04-13T00:20:02Z]     has_attachment: False
+[2026-04-13T00:20:02Z]     => pending, fetching full body...
+[2026-04-13T00:20:02Z]     => WARNING: empty body response, leaving as pending
+[2026-04-13T00:20:02Z]   [17f6c69bbf0424f5] no-reply@twitch.tv | Your Twitch Account - Successful Log-in
+[2026-04-13T00:20:02Z]     has_attachment: False
+[2026-04-13T00:20:02Z]     => pending, fetching full body...
+[2026-04-13T00:20:03Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:03Z]   [17f6c4b1267651a1] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Wrestling!
+[2026-04-13T00:20:03Z]     has_attachment: False
+[2026-04-13T00:20:03Z]     => pending, fetching full body...
+[2026-04-13T00:20:03Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:03Z]   [17f6c359f56e86cc] no-reply@twitch.tv | lucasgvariety is live: "B"MASKS: A NEW GENERATION" Issue #5 | Tonight 
+[2026-04-13T00:20:04Z]     has_attachment: False
+[2026-04-13T00:20:04Z]     => pending, fetching full body...
+[2026-04-13T00:20:04Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:04Z]   [17f6c1a3f9f9b46c] google-noreply@google.com | Josh, take the next step on your Linux by confirming your Google Accou
+[2026-04-13T00:20:04Z]     has_attachment: False
+[2026-04-13T00:20:04Z]     => keep (confirmation keyword in subject)
+[2026-04-13T00:20:04Z]   [17f6c18c19bc64ff] no-reply@accounts.google.com | Security alert
+[2026-04-13T00:20:05Z]     has_attachment: False
+[2026-04-13T00:20:05Z]     => keep (google security sender)
+[2026-04-13T00:20:05Z]   [17f6b88f26e3199b] hft@em.harborfreight.com | NEW PRODUCT ALERT
+[2026-04-13T00:20:05Z]     has_attachment: False
+[2026-04-13T00:20:05Z]     => pending, fetching full body...
+[2026-04-13T00:20:06Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:06Z]   [17f6b052112c22c8] blog@prodigygame.com | Joshua, It's Time for a Brain Break! 🧠🔋
+[2026-04-13T00:20:06Z]     has_attachment: False
+[2026-04-13T00:20:06Z]     => pending, fetching full body...
+[2026-04-13T00:20:06Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:06Z]   [17f6afb5d4ed5e87] hyatt@em.hyatt.com | Bonus Journeys Registration Ends Soon - Don’t Miss Out
+[2026-04-13T00:20:07Z]     has_attachment: False
+[2026-04-13T00:20:07Z]     => pending, fetching full body...
+[2026-04-13T00:20:07Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:07Z]   [17f68544546cce20] mail@update.strava.com | Your monthly stats recap has arrived
+[2026-04-13T00:20:07Z]     has_attachment: False
+[2026-04-13T00:20:07Z]     => pending, fetching full body...
+[2026-04-13T00:20:08Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:08Z]   [17f67c104c3455ef] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Death Stranding!
+[2026-04-13T00:20:08Z]     has_attachment: False
+[2026-04-13T00:20:08Z]     => pending, fetching full body...
+[2026-04-13T00:20:09Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:09Z]   [17f66a4b11a281d4] hft@em.harborfreight.com | YOUR COUPON SUPER DEALS ARE HERE
+[2026-04-13T00:20:09Z]     has_attachment: False
+[2026-04-13T00:20:09Z]     => pending, fetching full body...
+[2026-04-13T00:20:09Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:09Z]   [17f654aee29df6ec] info@yakimavalleyhops.com | Citra Flash Sale Ends Tonight ⚡
+[2026-04-13T00:20:10Z]     has_attachment: False
+[2026-04-13T00:20:10Z]     => pending, fetching full body...
+[2026-04-13T00:20:10Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:10Z]   [17f61e06b691cabd] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-13T00:20:10Z]     has_attachment: False
+[2026-04-13T00:20:10Z]     => pending, fetching full body...
+[2026-04-13T00:20:11Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:11Z]   [17f60b4633770fb0] no-reply@twitch.tv | lucasgvariety is live: "BAND OF BLADES: THE IMMORTALS" going live with
+[2026-04-13T00:20:11Z]     has_attachment: False
+[2026-04-13T00:20:11Z]     => pending, fetching full body...
+[2026-04-13T00:20:11Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:11Z]   [17f5fdca2a483b29] hft@em.harborfreight.com | FINAL DAY - HUGE Parking Lot Sale Ends Today – Lowest Prices of the Ye
+[2026-04-13T00:20:12Z]     has_attachment: False
+[2026-04-13T00:20:12Z]     => pending, fetching full body...
+[2026-04-13T00:20:12Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:12Z]   [17f5cca4290fb1e7] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Wrestling!
+[2026-04-13T00:20:13Z]     has_attachment: False
+[2026-04-13T00:20:13Z]     => pending, fetching full body...
+[2026-04-13T00:20:13Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:13Z]   [17f5cc6e2d087108] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-13T00:20:13Z]     has_attachment: False
+[2026-04-13T00:20:13Z]     => pending, fetching full body...
+[2026-04-13T00:20:14Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:14Z]   [17f5b7d684a090f3] hft@em.harborfreight.com | HUGE Parking Lot Sale Ends Sunday! Lowest Prices of the Year
+[2026-04-13T00:20:14Z]     has_attachment: False
+[2026-04-13T00:20:14Z]     => pending, fetching full body...
+[2026-04-13T00:20:14Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:14Z]   [17f5b1a9c006ae7c] hft@em.harborfreight.com | Spring Savings Extravaganza Going on Now
+[2026-04-13T00:20:15Z]     has_attachment: False
+[2026-04-13T00:20:15Z]     => pending, fetching full body...
+[2026-04-13T00:20:15Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:15Z]   [17f584dbb75efa2c] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Death Stranding!
+[2026-04-13T00:20:16Z]     has_attachment: False
+[2026-04-13T00:20:16Z]     => pending, fetching full body...
+[2026-04-13T00:20:16Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:16Z]   [17f56a7abb81972a] no-reply@twitch.tv | lucasgvariety is live: "BAND OF BLADES: THE IMMORTALS" going live with
+[2026-04-13T00:20:16Z]     has_attachment: False
+[2026-04-13T00:20:16Z]     => pending, fetching full body...
+[2026-04-13T00:20:17Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:17Z]   [17f5654ea69ff7f6] 18136932404.18135149220.Sbk1RwJRhk@txt.voice.google.com | New text message from (813) 514-9220
+[2026-04-13T00:20:17Z]     has_attachment: False
+[2026-04-13T00:20:17Z]     => keep (SMS carrier gateway sender)
+[2026-04-13T00:20:17Z]   [17f55c20df1c69fd] festool-us@communication.festool.com | TS 55 F: Our Best Gets Better
+[2026-04-13T00:20:17Z]     has_attachment: False
+[2026-04-13T00:20:17Z]     => pending, fetching full body...
+[2026-04-13T00:20:18Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:18Z]   [17f55ac2cfc3d34c] Geocaching@communication.geocaching.com | Year of the Hide presents: the 2022 hider souvenir
+[2026-04-13T00:20:18Z]     has_attachment: False
+[2026-04-13T00:20:18Z]     => pending, fetching full body...
+[2026-04-13T00:20:18Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:18Z]   [17f5357cd19bd290] hft@em.harborfreight.com | SUPER LOW PRICES
+[2026-04-13T00:20:19Z]     has_attachment: False
+[2026-04-13T00:20:19Z]     => pending, fetching full body...
+[2026-04-13T00:20:19Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:19Z]   [17f52899ed18b21f] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Wrestling!
+[2026-04-13T00:20:19Z]     has_attachment: False
+[2026-04-13T00:20:19Z]     => pending, fetching full body...
+[2026-04-13T00:20:20Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:20Z]   [17f52759d6472e75] no-reply@twitch.tv | lucasgvariety is live: "BAND OF BLADES: THE IMMORTALS" going live with
+[2026-04-13T00:20:20Z]     has_attachment: False
+[2026-04-13T00:20:20Z]     => pending, fetching full body...
+[2026-04-13T00:20:21Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:21Z]   [17f50c1ceadc58f1] info@yakimavalleyhops.com | Citra Flash Sale ⚡
+[2026-04-13T00:20:21Z]     has_attachment: False
+[2026-04-13T00:20:21Z]     => pending, fetching full body...
+[2026-04-13T00:20:21Z]     => pending (Larry evaluates)
+[2026-04-13T00:20:21Z] Wrote 50 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-13 00:20:21Z] === fetch.sh complete ===
+[2026-04-13 00:20:21Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

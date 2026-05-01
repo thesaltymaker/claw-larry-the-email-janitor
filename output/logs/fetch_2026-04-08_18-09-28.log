@@ -1,0 +1,81 @@
+[2026-04-08 22:09:28Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-08 22:09:28Z] Using last_processed_email: 2026/04/02
+[2026-04-08 22:09:28Z] Cutoff date (normalised): 2026/04/02
+[2026-04-08 22:09:28Z] Searching Gmail: before:2026/04/02 --max 20
+[2026-04-08 22:09:29Z] Parsed 20 new emails to evaluate
+[2026-04-08 22:09:29Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-08T22:09:29Z]   [19d49d8ba67c94ee] hello@jensonusa.com | We're cutting you off. For real though, you don't need that new bike. 
+[2026-04-08T22:09:29Z]     has_attachment: False
+[2026-04-08T22:09:29Z]     => pending, fetching full body...
+[2026-04-08T22:09:30Z]     => pending (Larry evaluates)
+[2026-04-08T22:09:30Z]   [19d46670939f7630] info@mail.levi.com | You (we) love this look
+[2026-04-08T22:09:30Z]     has_attachment: False
+[2026-04-08T22:09:30Z]     => pending, fetching full body...
+[2026-04-08T22:09:31Z]     => pending (Larry evaluates)
+[2026-04-08T22:09:31Z]   [19d451ad3adb47fc] info@mail.levi.com | 30% off sitewide
+[2026-04-08T22:09:31Z]     has_attachment: False
+[2026-04-08T22:09:31Z]     => label (promotional subject)
+[2026-04-08T22:09:31Z]   [19d450c10ff223ac] info@yakimavalleyhops.com | Plan Ahead: Office Closure This Friday
+[2026-04-08T22:09:31Z]     has_attachment: False
+[2026-04-08T22:09:31Z]     => pending, fetching full body...
+[2026-04-08T22:09:32Z]     => pending (Larry evaluates)
+[2026-04-08T22:09:32Z]   [19d44f5210aafbac] newsletter@news.geocaching.com | New tools in the Geocaching® app!
+[2026-04-08T22:09:32Z]     has_attachment: False
+[2026-04-08T22:09:32Z]     => pending, fetching full body...
+[2026-04-08T22:09:33Z]     => pending (Larry evaluates)
+[2026-04-08T22:09:33Z]   [19d44b4dc1cd09d9] hello@jensonusa.com | DEALS ON WHEELS. INDUSTRY NINE. RACE FACE. ZIPP.
+[2026-04-08T22:09:33Z]     has_attachment: False
+[2026-04-08T22:09:33Z]     => pending, fetching full body...
+[2026-04-08T22:09:33Z]     => pending (Larry evaluates)
+[2026-04-08T22:09:33Z]   [19d44afa3a14d8c8] no-reply@email.alltrails.com | Join a trail cleanup near you
+[2026-04-08T22:09:34Z]     has_attachment: False
+[2026-04-08T22:09:34Z]     => pending, fetching full body...
+[2026-04-08T22:09:34Z]     => pending (Larry evaluates)
+[2026-04-08T22:09:34Z]   [19d43f4effb9966b] microcenter@email.microcenter.com | Lenovo Legion Pro 7 OLED 16" Gaming Laptop Computer $1999! PowerSpec G
+[2026-04-08T22:09:35Z]     has_attachment: False
+[2026-04-08T22:09:35Z]     => pending, fetching full body...
+[2026-04-08T22:09:35Z]     => pending (Larry evaluates)
+[2026-04-08T22:09:35Z]   [19d439bca4648d1c] support@sweatgutr.com | Talk sweaty to me.
+[2026-04-08T22:09:35Z]     has_attachment: False
+[2026-04-08T22:09:35Z]     => pending, fetching full body...
+[2026-04-08T22:09:36Z]     => pending (Larry evaluates)
+[2026-04-08T22:09:36Z]   [19d3f67112edfa77] info@yakimavalleyhops.com | Mosaic Flash Sale Ends Tonight
+[2026-04-08T22:09:36Z]     has_attachment: False
+[2026-04-08T22:09:36Z]     => pending, fetching full body...
+[2026-04-08T22:09:37Z]     => pending (Larry evaluates)
+[2026-04-08T22:09:37Z]   [19d358e50d92b135] no-reply@accounts.google.com | Security alert
+[2026-04-08T22:09:37Z]     has_attachment: False
+[2026-04-08T22:09:37Z]     => keep (google security sender)
+[2026-04-08T22:09:37Z]   [19d356a6568591d1] info@mail.levi.com | Big on bootcut? Try these.
+[2026-04-08T22:09:37Z]     has_attachment: False
+[2026-04-08T22:09:37Z]     => pending, fetching full body...
+[2026-04-08T22:09:38Z]     => pending (Larry evaluates)
+[2026-04-08T22:09:38Z]   [19d3541647b80020] hello@jensonusa.com | Up to 60% Off Suspension, Wheels, & More for the Spring Sale
+[2026-04-08T22:09:38Z]     has_attachment: False
+[2026-04-08T22:09:38Z]     => label (promotional subject)
+[2026-04-08T22:09:38Z]   [19d328d783741b87] alerts@notifications.soundcloud.com | New Release 🔥
+[2026-04-08T22:09:38Z]     has_attachment: False
+[2026-04-08T22:09:38Z]     => label (soundcloud sender domain)
+[2026-04-08T22:09:38Z]   [19d30cb7428611a9] info@mail.levi.com | Just for you: 20% off
+[2026-04-08T22:09:39Z]     has_attachment: False
+[2026-04-08T22:09:39Z]     => label (promotional subject)
+[2026-04-08T22:09:39Z]   [19d2ef65d1da7acc] support@sweatgutr.com | Replace your sweatband. 10% off.
+[2026-04-08T22:09:39Z]     has_attachment: False
+[2026-04-08T22:09:39Z]     => label (promotional subject)
+[2026-04-08T22:09:39Z]   [19d2ba0938427a41] info@elevatecycling.com | If you want it, move.
+[2026-04-08T22:09:40Z]     has_attachment: False
+[2026-04-08T22:09:40Z]     => pending, fetching full body...
+[2026-04-08T22:09:40Z]     => pending (Larry evaluates)
+[2026-04-08T22:09:40Z]   [19d2b5560ff983d1] no-reply@accounts.google.com | Security alert
+[2026-04-08T22:09:40Z]     has_attachment: False
+[2026-04-08T22:09:40Z]     => keep (google security sender)
+[2026-04-08T22:09:40Z]   [19d2b555fb52f2c3] no-reply@accounts.google.com | Your Google Account was recovered successfully
+[2026-04-08T22:09:41Z]     has_attachment: False
+[2026-04-08T22:09:41Z]     => keep (google security sender)
+[2026-04-08T22:09:41Z]   [19d2b5524084d146] noreply@google.com | Google Verification Code
+[2026-04-08T22:09:41Z]     has_attachment: False
+[2026-04-08T22:09:41Z]     => pending, fetching full body...
+[2026-04-08T22:09:41Z]     => pending (Larry evaluates)
+[2026-04-08T22:09:41Z] Wrote 20 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-08 22:09:41Z] === fetch.sh complete ===
+[2026-04-08 22:09:41Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

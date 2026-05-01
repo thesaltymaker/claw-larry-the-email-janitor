@@ -1,0 +1,42 @@
+[2026-04-11 11:15:08Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-11 11:15:08Z] Using last_processed_email: 2026/03/30
+[2026-04-11 11:15:08Z] Cutoff date (normalised): 2026/03/30
+[2026-04-11 11:15:08Z] Searching Gmail: before:2026/03/30 --max 10
+[2026-04-11 11:15:09Z] Parsed 10 new emails to evaluate
+[2026-04-11 11:15:09Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-11T11:15:09Z]   [19d358e50d92b135] no-reply@accounts.google.com | Security alert
+[2026-04-11T11:15:10Z]     has_attachment: False
+[2026-04-11T11:15:10Z]     => keep (google security sender)
+[2026-04-11T11:15:10Z]   [19d356a6568591d1] info@mail.levi.com | Big on bootcut? Try these.
+[2026-04-11T11:15:11Z]     has_attachment: False
+[2026-04-11T11:15:11Z]     => pending, fetching full body...
+[2026-04-11T11:15:11Z]     => pending (Larry evaluates)
+[2026-04-11T11:15:11Z]   [19d3541647b80020] hello@jensonusa.com | Up to 60% Off Suspension, Wheels, & More for the Spring Sale
+[2026-04-11T11:15:12Z]     has_attachment: False
+[2026-04-11T11:15:12Z]     => label (promotional subject)
+[2026-04-11T11:15:12Z]   [19d328d783741b87] alerts@notifications.soundcloud.com | New Release 🔥
+[2026-04-11T11:15:12Z]     has_attachment: False
+[2026-04-11T11:15:12Z]     => label (soundcloud sender domain)
+[2026-04-11T11:15:12Z]   [19d30cb7428611a9] info@mail.levi.com | Just for you: 20% off
+[2026-04-11T11:15:13Z]     has_attachment: False
+[2026-04-11T11:15:13Z]     => label (promotional subject)
+[2026-04-11T11:15:13Z]   [19d2ef65d1da7acc] support@sweatgutr.com | Replace your sweatband. 10% off.
+[2026-04-11T11:15:13Z]     has_attachment: False
+[2026-04-11T11:15:13Z]     => label (promotional subject)
+[2026-04-11T11:15:13Z]   [19d2ba0938427a41] info@elevatecycling.com | If you want it, move.
+[2026-04-11T11:15:14Z]     has_attachment: False
+[2026-04-11T11:15:14Z]     => pending, fetching full body...
+[2026-04-11T11:15:14Z]     => pending (Larry evaluates)
+[2026-04-11T11:15:14Z]   [19d2b5560ff983d1] no-reply@accounts.google.com | Security alert
+[2026-04-11T11:15:15Z]     has_attachment: False
+[2026-04-11T11:15:15Z]     => keep (google security sender)
+[2026-04-11T11:15:15Z]   [19d2b555fb52f2c3] no-reply@accounts.google.com | Your Google Account was recovered successfully
+[2026-04-11T11:15:15Z]     has_attachment: False
+[2026-04-11T11:15:15Z]     => keep (google security sender)
+[2026-04-11T11:15:15Z]   [19d2b5524084d146] noreply@google.com | Google Verification Code
+[2026-04-11T11:15:15Z]     has_attachment: False
+[2026-04-11T11:15:15Z]     => pending, fetching full body...
+[2026-04-11T11:15:16Z]     => pending (Larry evaluates)
+[2026-04-11T11:15:16Z] Wrote 10 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-11 11:15:16Z] === fetch.sh complete ===
+[2026-04-11 11:15:16Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

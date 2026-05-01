@@ -1,0 +1,86 @@
+[2026-03-11 16:27:24Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-11 16:27:24Z] Using last_processed_email: 2025/03/11
+[2026-03-11 16:27:24Z] Cutoff date (normalised): 2025/03/11
+[2026-03-11 16:27:24Z] Searching Gmail: before:2025/03/11 --max 20
+[2026-03-11 16:27:26Z] Parsed 20 new emails to evaluate
+[2026-03-11 16:27:26Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-11T16:27:27Z]   [19580ce92c28c18e] info@yakimavalleyhops.com | 2024 Mosaic Flash Sale ☀️
+[2026-03-11T16:27:27Z]     has_attachment: False
+[2026-03-11T16:27:27Z]     => pending, fetching full body...
+[2026-03-11T16:27:27Z]     => pending (Larry evaluates)
+[2026-03-11T16:27:27Z]   [1957d5cf57c8f8f7] arbortech@arbortech.com.au | It's Maker Monday with Liz! ✌️
+[2026-03-11T16:27:28Z]     has_attachment: False
+[2026-03-11T16:27:28Z]     => pending, fetching full body...
+[2026-03-11T16:27:28Z]     => pending (Larry evaluates)
+[2026-03-11T16:27:28Z]   [1957c64a0ab77350] info@mail.levi.com | Shift to slouchy
+[2026-03-11T16:27:29Z]     has_attachment: False
+[2026-03-11T16:27:29Z]     => pending, fetching full body...
+[2026-03-11T16:27:29Z]     => pending (Larry evaluates)
+[2026-03-11T16:27:29Z]   [1957ba2b822bd04e] sales@kaliprotectives.com | Reminder: You DESERVE Free Shipping
+[2026-03-11T16:27:29Z]     has_attachment: False
+[2026-03-11T16:27:29Z]     => pending, fetching full body...
+[2026-03-11T16:27:30Z]     => pending (Larry evaluates)
+[2026-03-11T16:27:30Z]   [1957aceb39d079ef] competitivecyclist@b.competitivecyclist.com | Best clipless gravel & XC shoes of 2025
+[2026-03-11T16:27:30Z]     has_attachment: False
+[2026-03-11T16:27:30Z]     => pending, fetching full body...
+[2026-03-11T16:27:31Z]     => pending (Larry evaluates)
+[2026-03-11T16:27:31Z]   [195778b249dee059] sales@kaliprotectives.com | Your New Gear is Calling...FREE SHIPPING!
+[2026-03-11T16:27:31Z]     has_attachment: False
+[2026-03-11T16:27:31Z]     => pending, fetching full body...
+[2026-03-11T16:27:31Z]     => pending (Larry evaluates)
+[2026-03-11T16:27:31Z]   [19575dc7c2a55486] competitivecyclist@b.competitivecyclist.com | Bikes & frames up to 40% off
+[2026-03-11T16:27:32Z]     has_attachment: False
+[2026-03-11T16:27:32Z]     => label (promotional subject)
+[2026-03-11T16:27:32Z]   [1957346178bd272e] arbortech@arbortech.com.au | Celebrating International Women's Day 😊
+[2026-03-11T16:27:32Z]     has_attachment: False
+[2026-03-11T16:27:32Z]     => pending, fetching full body...
+[2026-03-11T16:27:33Z]     => pending (Larry evaluates)
+[2026-03-11T16:27:33Z]   [19572471f5c17ee9] sales@kaliprotectives.com | This Weekend Only: Free Shipping FTW! 🏁📦
+[2026-03-11T16:27:33Z]     has_attachment: False
+[2026-03-11T16:27:33Z]     => pending, fetching full body...
+[2026-03-11T16:27:34Z]     => pending (Larry evaluates)
+[2026-03-11T16:27:34Z]   [19571c6cc6c38120] info@brusso.com | What's the catch?
+[2026-03-11T16:27:34Z]     has_attachment: False
+[2026-03-11T16:27:34Z]     => pending, fetching full body...
+[2026-03-11T16:27:34Z]     => pending (Larry evaluates)
+[2026-03-11T16:27:34Z]   [1957122bd30a2870] sales@myotcstore.com | Women's Day Special: Up to 50% Off Just for You!
+[2026-03-11T16:27:35Z]     has_attachment: False
+[2026-03-11T16:27:35Z]     => label (promotional subject)
+[2026-03-11T16:27:35Z]   [19570b7b7914e3a3] competitivecyclist@b.competitivecyclist.com | Pro-level, race-ready road shoes our Gearheads love
+[2026-03-11T16:27:35Z]     has_attachment: False
+[2026-03-11T16:27:35Z]     => pending, fetching full body...
+[2026-03-11T16:27:36Z]     => pending (Larry evaluates)
+[2026-03-11T16:27:36Z]   [1956fd291d473896] info@email.meetup.com | Tomorrow: A waitlist is available for "Machine Shop Lathe 101 (Members
+[2026-03-11T16:27:36Z]     has_attachment: False
+[2026-03-11T16:27:36Z]     => label (meetup sender domain)
+[2026-03-11T16:27:36Z]   [1956be9a56101763] microcenter@email.microcenter.com | AMD Radeon RX 9070/9070 XT Launching Today! All Stores Are Open Now Na
+[2026-03-11T16:27:36Z]     has_attachment: False
+[2026-03-11T16:27:36Z]     => pending, fetching full body...
+[2026-03-11T16:27:37Z]     => pending (Larry evaluates)
+[2026-03-11T16:27:37Z]   [1956ba23af42ef17] info@mail.levi.com | Drumroll please🥁
+[2026-03-11T16:27:37Z]     has_attachment: False
+[2026-03-11T16:27:37Z]     => pending, fetching full body...
+[2026-03-11T16:27:38Z]     => pending (Larry evaluates)
+[2026-03-11T16:27:38Z]   [19567cb123fba2de] info@mail.levi.com | Built to fit over boots
+[2026-03-11T16:27:38Z]     has_attachment: False
+[2026-03-11T16:27:38Z]     => pending, fetching full body...
+[2026-03-11T16:27:38Z]     => pending (Larry evaluates)
+[2026-03-11T16:27:38Z]   [19567bbd8a394224] sales@kaliprotectives.com | We'd love your feedback!
+[2026-03-11T16:27:39Z]     has_attachment: False
+[2026-03-11T16:27:39Z]     => pending, fetching full body...
+[2026-03-11T16:27:39Z]     => pending (Larry evaluates)
+[2026-03-11T16:27:39Z]   [19567881028ff5ac] info@yakimavalleyhops.com | Limited Lot Drop: 2022 Citra and Strata
+[2026-03-11T16:27:40Z]     has_attachment: False
+[2026-03-11T16:27:40Z]     => pending, fetching full body...
+[2026-03-11T16:27:40Z]     => pending (Larry evaluates)
+[2026-03-11T16:27:40Z]   [19566d981e458465] no-reply@info.prodigygame.com | Joshua, it's time to set a new learning goal
+[2026-03-11T16:27:40Z]     has_attachment: False
+[2026-03-11T16:27:40Z]     => pending, fetching full body...
+[2026-03-11T16:27:41Z]     => pending (Larry evaluates)
+[2026-03-11T16:27:41Z]   [195666cfebf03e95] competitivecyclist@b.competitivecyclist.com | Q36.5 now available at CC!
+[2026-03-11T16:27:41Z]     has_attachment: False
+[2026-03-11T16:27:41Z]     => pending, fetching full body...
+[2026-03-11T16:27:42Z]     => pending (Larry evaluates)
+[2026-03-11T16:27:42Z] Wrote 20 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-11 16:27:42Z] === fetch.sh complete ===
+[2026-03-11 16:27:42Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

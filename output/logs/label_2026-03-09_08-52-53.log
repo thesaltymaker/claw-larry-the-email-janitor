@@ -1,0 +1,14 @@
+[2026-03-09 12:52:53Z] === label.sh started ===
+[2026-03-09 12:52:54Z] Auth OK
+[2026-03-09 12:52:54Z] Sanitize: /home/thesa/.openclaw/workspace/larry-email-janitor/scripts/sanitize_json.py:6: SyntaxWarning: "\&" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\&"? A raw string is also an option.
+  1. Invalid backslash escapes: \& \' \, etc. — stripped (backslash removed, char kept)
+Traceback (most recent call last):
+  File "/home/thesa/.openclaw/workspace/larry-email-janitor/scripts/sanitize_json.py", line 118, in <module>
+    main()
+    ~~~~^^
+  File "/home/thesa/.openclaw/workspace/larry-email-janitor/scripts/sanitize_json.py", line 98, in main
+    with open(path, 'r', encoding='utf-8') as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/thesa/.openclaw/workspace/larry-email-janitor/approved.json'
+[2026-03-09 12:52:54Z] ERROR: approved.json not found at /home/thesa/.openclaw/workspace/larry-email-janitor/approved.json
+[2026-03-09 12:52:54Z] Larry must write approved.json before running label.sh

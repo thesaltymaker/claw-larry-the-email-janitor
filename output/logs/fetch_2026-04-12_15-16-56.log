@@ -1,0 +1,191 @@
+[2026-04-12 19:16:56Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-12 19:16:56Z] Using last_processed_email: 2022/12/24
+[2026-04-12 19:16:56Z] Cutoff date (normalised): 2022/12/24
+[2026-04-12 19:16:56Z] Searching Gmail: before:2022/12/24 --max 50
+[2026-04-12 19:16:57Z] Parsed 50 new emails to evaluate
+[2026-04-12 19:16:57Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-12T19:16:57Z]   [185402d85d18d288] mail@update.strava.com | 💸 This end-of-year deal is almost gone!
+[2026-04-12T19:16:57Z]     has_attachment: False
+[2026-04-12T19:16:57Z]     => pending, fetching full body...
+[2026-04-12T19:16:58Z]     => pending (Larry evaluates)
+[2026-04-12T19:16:58Z]   [1853fd9f270c62fe] hft@em.harborfreight.com | DON’T WAIT! 10% Off Any Single Product. Inside Track Club Saves 20%
+[2026-04-12T19:16:58Z]     has_attachment: False
+[2026-04-12T19:16:58Z]     => label (promotional subject)
+[2026-04-12T19:16:58Z]   [1853bc1180068702] no-reply@flipboard.com | Give yourself the gift of learning
+[2026-04-12T19:16:58Z]     has_attachment: False
+[2026-04-12T19:16:58Z]     => pending, fetching full body...
+[2026-04-12T19:16:59Z]     => WARNING: empty body response, leaving as pending
+[2026-04-12T19:16:59Z]   [18537eb2b2613eb0] hft@em.harborfreight.com | SAVE ON EVERYTHING - 10% Off Any Single Product. Inside Track Club Sav
+[2026-04-12T19:16:59Z]     has_attachment: False
+[2026-04-12T19:16:59Z]     => label (promotional subject)
+[2026-04-12T19:16:59Z]   [18537512bd1e4a76] info@email.meetup.com | 📅 Tuesday: Join 4 Inspired Makers at "Weekly Open Make Night"
+[2026-04-12T19:17:00Z]     has_attachment: False
+[2026-04-12T19:17:00Z]     => label (meetup sender domain)
+[2026-04-12T19:17:00Z]   [18536620047eed5b] no-reply@info.prodigygame.com | Fun math riddles inside for your child ​🎁​
+[2026-04-12T19:17:00Z]     has_attachment: False
+[2026-04-12T19:17:00Z]     => pending, fetching full body...
+[2026-04-12T19:17:00Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:00Z]   [1853601628dd1856] info@yakimavalleyhops.com | Holiday Shipping Schedule 🎄
+[2026-04-12T19:17:01Z]     has_attachment: False
+[2026-04-12T19:17:01Z]     => pending, fetching full body...
+[2026-04-12T19:17:01Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:01Z]   [185303042ed596eb] hft@em.harborfreight.com | NEW PRODUCT ALERT
+[2026-04-12T19:17:02Z]     has_attachment: False
+[2026-04-12T19:17:02Z]     => pending, fetching full body...
+[2026-04-12T19:17:02Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:02Z]   [1852bb1d0e73517c] Hyatt@em.hyatt.com | 25% off Points Now Through January
+[2026-04-12T19:17:02Z]     has_attachment: False
+[2026-04-12T19:17:02Z]     => label (promotional subject)
+[2026-04-12T19:17:02Z]   [1852b683c6e4aab9] mail@update.strava.com | ⏰ Last chance at two free months
+[2026-04-12T19:17:03Z]     has_attachment: False
+[2026-04-12T19:17:03Z]     => label (promotional subject)
+[2026-04-12T19:17:03Z]   [1852b13d78fc6977] hft@em.harborfreight.com | Finish Your Christmas Shopping and SAVE with MORE COUPONS!
+[2026-04-12T19:17:03Z]     has_attachment: False
+[2026-04-12T19:17:03Z]     => pending, fetching full body...
+[2026-04-12T19:17:03Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:03Z]   [18526ceac6f9a261] no-reply@lyftmail.com | Don't forget: Get 50% off (max $8.00) rides
+[2026-04-12T19:17:04Z]     has_attachment: False
+[2026-04-12T19:17:04Z]     => label (promotional subject)
+[2026-04-12T19:17:04Z]   [18525bab780a0435] hft@em.harborfreight.com | ENDS TODAY! Your Coupon for a FREE BUCKET Inside
+[2026-04-12T19:17:04Z]     has_attachment: False
+[2026-04-12T19:17:04Z]     => pending, fetching full body...
+[2026-04-12T19:17:04Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:04Z]   [18521aeb7339d87e] mail@update.strava.com | You were active 114 days this year! See the rest of your highlights
+[2026-04-12T19:17:05Z]     has_attachment: False
+[2026-04-12T19:17:05Z]     => pending, fetching full body...
+[2026-04-12T19:17:05Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:05Z]   [1852100a57c0fb9b] hft@em.harborfreight.com | Don’t Miss Your Coupon for a FREE BUCKET Inside
+[2026-04-12T19:17:05Z]     has_attachment: False
+[2026-04-12T19:17:05Z]     => pending, fetching full body...
+[2026-04-12T19:17:06Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:06Z]   [1851cb538d549f16] hft@em.harborfreight.com | Unwrap Even MORE DEALS Just in Time for Christmas!
+[2026-04-12T19:17:06Z]     has_attachment: False
+[2026-04-12T19:17:06Z]     => pending, fetching full body...
+[2026-04-12T19:17:07Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:07Z]   [1851c81cff8d3eb1] no-reply@lyftmail.com | Ready to ride again? Get 50% off (max $8.00)
+[2026-04-12T19:17:07Z]     has_attachment: False
+[2026-04-12T19:17:07Z]     => label (promotional subject)
+[2026-04-12T19:17:07Z]   [1851b5c0ee08bc01] Hyatt@em.hyatt.com | Your Account Summary—A Celebration of Travel
+[2026-04-12T19:17:07Z]     has_attachment: False
+[2026-04-12T19:17:07Z]     => pending, fetching full body...
+[2026-04-12T19:17:08Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:08Z]   [18519110e02280a1] hft@em.harborfreight.com | Your Coupon for a FREE BUCKET Inside
+[2026-04-12T19:17:08Z]     has_attachment: False
+[2026-04-12T19:17:08Z]     => pending, fetching full body...
+[2026-04-12T19:17:08Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:08Z]   [18518ac70b2abb7f] levis@e.levi.com | Update to LS&Co. Privacy Policy
+[2026-04-12T19:17:09Z]     has_attachment: False
+[2026-04-12T19:17:09Z]     => pending, fetching full body...
+[2026-04-12T19:17:09Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:09Z]   [18518a38b1f4756e] info@email.meetup.com | 📅 Wednesday: Join 3 Inspired Makers at "3D Printing Orientation: Model
+[2026-04-12T19:17:09Z]     has_attachment: False
+[2026-04-12T19:17:09Z]     => label (meetup sender domain)
+[2026-04-12T19:17:09Z]   [1851874be3dfc78b] mail@update.strava.com | See your total days active in 2022 with 2 months free
+[2026-04-12T19:17:10Z]     has_attachment: False
+[2026-04-12T19:17:10Z]     => pending, fetching full body...
+[2026-04-12T19:17:10Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:10Z]   [18513480db748fe9] voice-noreply@google.com | New voicemail from (314) 880-7703
+[2026-04-12T19:17:11Z]     has_attachment: False
+[2026-04-12T19:17:11Z]     => pending, fetching full body...
+[2026-04-12T19:17:11Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:11Z]   [1851340a2719ff47] info@email.meetup.com | 📅 Tuesday: Can you make "Weekly Open Make Night"?
+[2026-04-12T19:17:11Z]     has_attachment: False
+[2026-04-12T19:17:11Z]     => label (meetup sender domain)
+[2026-04-12T19:17:11Z]   [185126b365e3b3cb] hft@em.harborfreight.com | New BAUER Tools AND GREAT DEALS ON BUNDLES
+[2026-04-12T19:17:12Z]     has_attachment: False
+[2026-04-12T19:17:12Z]     => pending, fetching full body...
+[2026-04-12T19:17:12Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:12Z]   [185120b1377f1a53] info@email.meetup.com | 📅 Just scheduled: Introduction to Fusion 360
+[2026-04-12T19:17:12Z]     has_attachment: False
+[2026-04-12T19:17:12Z]     => label (meetup sender domain)
+[2026-04-12T19:17:12Z]   [185119df8e3d2f17] mail@update.strava.com | Not sure if you heard: Buy 12. Get 14.
+[2026-04-12T19:17:13Z]     has_attachment: False
+[2026-04-12T19:17:13Z]     => pending, fetching full body...
+[2026-04-12T19:17:13Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:13Z]   [1850cd878710dd66] info@yakimavalleyhops.com | Get it in Time for Christmas 🎁
+[2026-04-12T19:17:13Z]     has_attachment: False
+[2026-04-12T19:17:13Z]     => pending, fetching full body...
+[2026-04-12T19:17:14Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:14Z]   [1850c1f7585f93d1] hft@em.harborfreight.com | NEW PRODUCT ALERT
+[2026-04-12T19:17:14Z]     has_attachment: False
+[2026-04-12T19:17:14Z]     => pending, fetching full body...
+[2026-04-12T19:17:14Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:14Z]   [1850af037e70eeff] info@email.meetup.com | Wednesday: Join 3 Inspired Makers at "Make a LED Edge Lit Name Plaque 
+[2026-04-12T19:17:15Z]     has_attachment: False
+[2026-04-12T19:17:15Z]     => label (meetup sender domain)
+[2026-04-12T19:17:15Z]   [18507829c58e9bfd] info@yakimavalleyhops.com | Nelson Sauvin Sale Ends Tonight ⚡
+[2026-04-12T19:17:15Z]     has_attachment: False
+[2026-04-12T19:17:15Z]     => pending, fetching full body...
+[2026-04-12T19:17:16Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:16Z]   [185074f404e4ffcb] mail@update.strava.com | Subscribe & make your wallet (very) happy
+[2026-04-12T19:17:16Z]     has_attachment: False
+[2026-04-12T19:17:16Z]     => pending, fetching full body...
+[2026-04-12T19:17:16Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:16Z]   [185071ef6ee0b394] hft@em.harborfreight.com | NEW COUPONS for Last Minute Christmas Savings!
+[2026-04-12T19:17:17Z]     has_attachment: False
+[2026-04-12T19:17:17Z]     => pending, fetching full body...
+[2026-04-12T19:17:17Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:17Z]   [18506f7b5a401e0e] Geocaching@communication.geocaching.com | Geocaching HQ needs your feedback
+[2026-04-12T19:17:18Z]     has_attachment: False
+[2026-04-12T19:17:18Z]     => pending, fetching full body...
+[2026-04-12T19:17:18Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:18Z]   [18503a19517c0cb5] info@email.meetup.com | 📅 Just scheduled: Members Only: Plasma Table Orientation
+[2026-04-12T19:17:18Z]     has_attachment: False
+[2026-04-12T19:17:18Z]     => label (meetup sender domain)
+[2026-04-12T19:17:18Z]   [18502c91f2008d85] mail@update.strava.com | Recap: Our best feature releases of 2022 🏆
+[2026-04-12T19:17:19Z]     has_attachment: False
+[2026-04-12T19:17:19Z]     => pending, fetching full body...
+[2026-04-12T19:17:19Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:19Z]   [185022402b9c5b69] info@email.meetup.com | Tampa Hackerspace Reminder: 3 events coming up soon
+[2026-04-12T19:17:19Z]     has_attachment: False
+[2026-04-12T19:17:19Z]     => label (meetup sender domain)
+[2026-04-12T19:17:19Z]   [18501d3c1eb5ac71] info@email.meetup.com | 📅 Saturday': A waitlist is available for "GSWCF: Pen Turning"
+[2026-04-12T19:17:20Z]     has_attachment: False
+[2026-04-12T19:17:20Z]     => label (meetup sender domain)
+[2026-04-12T19:17:20Z]   [18501af5686c09d9] hft@em.harborfreight.com | These deals melt away TODAY! Save 30% on Everything $10 or under!
+[2026-04-12T19:17:20Z]     has_attachment: False
+[2026-04-12T19:17:20Z]     => pending, fetching full body...
+[2026-04-12T19:17:20Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:20Z]   [184fec7f386bd493] info@email.meetup.com | 📅 Friday: Join 3 Inspired Makers at "Learn to Solder Holiday Edition -
+[2026-04-12T19:17:21Z]     has_attachment: False
+[2026-04-12T19:17:21Z]     => label (meetup sender domain)
+[2026-04-12T19:17:21Z]   [184fcf1eba50135d] hft@em.harborfreight.com | 2 Days left to load up your sleigh with stocking stuffers!
+[2026-04-12T19:17:21Z]     has_attachment: False
+[2026-04-12T19:17:21Z]     => pending, fetching full body...
+[2026-04-12T19:17:22Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:22Z]   [184fbd67995d5674] mail@update.strava.com | Fact: This subscription deal won’t last forever
+[2026-04-12T19:17:22Z]     has_attachment: False
+[2026-04-12T19:17:22Z]     => pending, fetching full body...
+[2026-04-12T19:17:22Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:22Z]   [184f8a7fc68d288b] hft@em.harborfreight.com | MORE DEALS to Help You Save on Christmas Gifts!
+[2026-04-12T19:17:23Z]     has_attachment: False
+[2026-04-12T19:17:23Z]     => pending, fetching full body...
+[2026-04-12T19:17:23Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:23Z]   [184f7d81751cb4e5] info@email.meetup.com | Tampa Hackerspace Reminder: 2 events coming up soon
+[2026-04-12T19:17:23Z]     has_attachment: False
+[2026-04-12T19:17:23Z]     => label (meetup sender domain)
+[2026-04-12T19:17:23Z]   [184f6567a677b93d] info@email.meetup.com | Saturday's Meetup: A waitlist is available for "GSWCF: Make a Laser-En
+[2026-04-12T19:17:24Z]     has_attachment: False
+[2026-04-12T19:17:24Z]     => label (meetup sender domain)
+[2026-04-12T19:17:24Z]   [184f5008546bd866] hft@em.harborfreight.com | Stuff Your Stockings with 30% off Everything under $10
+[2026-04-12T19:17:24Z]     has_attachment: False
+[2026-04-12T19:17:24Z]     => label (promotional subject)
+[2026-04-12T19:17:24Z]   [184f43cd94a6b75a] Geocaching@communication.geocaching.com | A gift for all seasons ☀️🍂❄️☂️
+[2026-04-12T19:17:24Z]     has_attachment: False
+[2026-04-12T19:17:24Z]     => pending, fetching full body...
+[2026-04-12T19:17:25Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:25Z]   [184f41c5f91dbffa] mail@update.strava.com | Buy☝️year of subscription. Get✌months free!
+[2026-04-12T19:17:25Z]     has_attachment: False
+[2026-04-12T19:17:25Z]     => pending, fetching full body...
+[2026-04-12T19:17:26Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:26Z]   [184f303fb564398c] info@yakimavalleyhops.com | Flash Sale ⚡ Nelson Sauvin
+[2026-04-12T19:17:26Z]     has_attachment: False
+[2026-04-12T19:17:26Z]     => pending, fetching full body...
+[2026-04-12T19:17:26Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:26Z]   [184f2f77b58d64a7] Hyatt@em.hyatt.com | There's a FIND Experience for Everyone on Your List
+[2026-04-12T19:17:27Z]     has_attachment: False
+[2026-04-12T19:17:27Z]     => pending, fetching full body...
+[2026-04-12T19:17:27Z]     => pending (Larry evaluates)
+[2026-04-12T19:17:27Z] Wrote 50 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-12 19:17:27Z] === fetch.sh complete ===
+[2026-04-12 19:17:27Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

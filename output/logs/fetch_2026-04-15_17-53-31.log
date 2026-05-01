@@ -1,0 +1,198 @@
+[2026-04-15 21:53:31Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-15 21:53:31Z] Using last_processed_email: 2021/11/25
+[2026-04-15 21:53:31Z] Cutoff date (normalised): 2021/11/25
+[2026-04-15 21:53:31Z] Searching Gmail: before:2021/11/25 --max 50
+[2026-04-15 21:53:33Z] Parsed 50 new emails to evaluate
+[2026-04-15 21:53:33Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-15T21:53:33Z]   [17d536125842f67a] info@p.competitivecyclist.com | Bike Racks In Stock Now!
+[2026-04-15T21:53:33Z]     has_attachment: False
+[2026-04-15T21:53:33Z]     => pending, fetching full body...
+[2026-04-15T21:53:34Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:34Z]   [17d521b811f627da] info@p.competitivecyclist.com | 25% Off Sidi & Giordana Now
+[2026-04-15T21:53:34Z]     has_attachment: False
+[2026-04-15T21:53:34Z]     => label (promotional subject)
+[2026-04-15T21:53:34Z]   [17d4e6ce761652b5] info@p.competitivecyclist.com | NBD! In-Stock Bikes Waiting For You
+[2026-04-15T21:53:35Z]     has_attachment: False
+[2026-04-15T21:53:35Z]     => pending, fetching full body...
+[2026-04-15T21:53:35Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:35Z]   [17d4e5e2486c1d39] thesaltymaker@gmail.com | Cutting boards
+[2026-04-15T21:53:36Z]     has_attachment: False
+[2026-04-15T21:53:36Z]     => keep (personal category label)
+[2026-04-15T21:53:36Z]   [17d4e5d47ee11743] thesaltymaker@gmail.com | Flight of E. T.s
+[2026-04-15T21:53:36Z]     has_attachment: False
+[2026-04-15T21:53:36Z]     => keep (personal category label)
+[2026-04-15T21:53:36Z]   [17d4dbe6c9aa21bc] hft@em.harborfreight.com | Check Out What's New Today
+[2026-04-15T21:53:36Z]     has_attachment: False
+[2026-04-15T21:53:36Z]     => pending, fetching full body...
+[2026-04-15T21:53:37Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:37Z]   [17d4d74c0e76ad57] info@p.competitivecyclist.com | Up To 25% Off New Brands Added!
+[2026-04-15T21:53:37Z]     has_attachment: False
+[2026-04-15T21:53:37Z]     => label (promotional subject)
+[2026-04-15T21:53:37Z]   [17d4ba603f225635] hft@em.harborfreight.com | See What Our Customers are Recommending
+[2026-04-15T21:53:37Z]     has_attachment: False
+[2026-04-15T21:53:37Z]     => pending, fetching full body...
+[2026-04-15T21:53:38Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:38Z]   [17d4b134d3bdb17e] no-reply@youtube.com | 
+[2026-04-15T21:53:38Z]     has_attachment: False
+[2026-04-15T21:53:38Z]     => pending, fetching full body...
+[2026-04-15T21:53:39Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:39Z]   [17d489a73c0637ca] festool-us@communication.festool.com | How Can We Improve Our Brand Message?
+[2026-04-15T21:53:39Z]     has_attachment: False
+[2026-04-15T21:53:39Z]     => pending, fetching full body...
+[2026-04-15T21:53:39Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:39Z]   [17d47c930e930e6a] info@p.competitivecyclist.com | Save Up to 30% On Ride Apparel
+[2026-04-15T21:53:40Z]     has_attachment: False
+[2026-04-15T21:53:40Z]     => pending, fetching full body...
+[2026-04-15T21:53:40Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:40Z]   [17d471c4f2aa7034] hft@em.harborfreight.com | Black Friday - The Main Event!  Preview
+[2026-04-15T21:53:40Z]     has_attachment: False
+[2026-04-15T21:53:40Z]     => pending, fetching full body...
+[2026-04-15T21:53:41Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:41Z]   [17d452422616fb13] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-15T21:53:41Z]     has_attachment: False
+[2026-04-15T21:53:41Z]     => pending, fetching full body...
+[2026-04-15T21:53:42Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:42Z]   [17d42eda91b1a124] hft@em.harborfreight.com | Final Day! Your Coupon is About to Expire
+[2026-04-15T21:53:42Z]     has_attachment: False
+[2026-04-15T21:53:42Z]     => pending, fetching full body...
+[2026-04-15T21:53:42Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:42Z]   [17d42ac9d2bc5a1e] info@p.competitivecyclist.com | Take Up To 25% Off Top Shoe Brands
+[2026-04-15T21:53:43Z]     has_attachment: False
+[2026-04-15T21:53:43Z]     => label (promotional subject)
+[2026-04-15T21:53:43Z]   [17d4008b7c31d95b] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-15T21:53:43Z]     has_attachment: False
+[2026-04-15T21:53:43Z]     => pending, fetching full body...
+[2026-04-15T21:53:43Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:43Z]   [17d4006b100d26d6] no-reply@twitch.tv | hammy_of_fpf just went live on Twitch
+[2026-04-15T21:53:44Z]     has_attachment: False
+[2026-04-15T21:53:44Z]     => pending, fetching full body...
+[2026-04-15T21:53:44Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:44Z]   [17d3e65f8b43801c] kbing@brusso.com | Brusso Hardware Newsletter- Summer 2021 Edition
+[2026-04-15T21:53:45Z]     has_attachment: False
+[2026-04-15T21:53:45Z]     => pending, fetching full body...
+[2026-04-15T21:53:45Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:45Z]   [17d3e43f6a57c38b] hft@em.harborfreight.com | Don’t Wait – Only 2 Days Left to use Your Coupon
+[2026-04-15T21:53:45Z]     has_attachment: False
+[2026-04-15T21:53:45Z]     => pending, fetching full body...
+[2026-04-15T21:53:46Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:46Z]   [17d3d7d4043b9e32] info@p.competitivecyclist.com | Save Up To 25% Now On Helmets
+[2026-04-15T21:53:46Z]     has_attachment: False
+[2026-04-15T21:53:46Z]     => pending, fetching full body...
+[2026-04-15T21:53:46Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:46Z]   [17d3bb3ee5a6e38e] hft@em.harborfreight.com | Black Friday Deals - Save on Gifts for a Limited Time Only
+[2026-04-15T21:53:47Z]     has_attachment: False
+[2026-04-15T21:53:47Z]     => pending, fetching full body...
+[2026-04-15T21:53:47Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:47Z]   [17d3b3170d422f40] thesaltymaker@gmail.com | E. t kit
+[2026-04-15T21:53:48Z]     has_attachment: False
+[2026-04-15T21:53:48Z]     => keep (personal category label)
+[2026-04-15T21:53:48Z]   [17d3ad6b43d1a731] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-15T21:53:48Z]     has_attachment: False
+[2026-04-15T21:53:48Z]     => pending, fetching full body...
+[2026-04-15T21:53:48Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:48Z]   [17d385e0f3ebc4bf] info@p.competitivecyclist.com | Black Friday Starts Now! Save 20% Or More
+[2026-04-15T21:53:49Z]     has_attachment: False
+[2026-04-15T21:53:49Z]     => pending, fetching full body...
+[2026-04-15T21:53:49Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:49Z]   [17d368f4f9450492] hft@em.harborfreight.com | LIMITED TIME ONLY! $5 off $50 or $10 off $100
+[2026-04-15T21:53:49Z]     has_attachment: False
+[2026-04-15T21:53:49Z]     => pending, fetching full body...
+[2026-04-15T21:53:50Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:50Z]   [17d35c5c4b41e9b6] no-reply@twitch.tv | Thursday Night Football LIVE NOW on Twitch! 🏈
+[2026-04-15T21:53:50Z]     has_attachment: False
+[2026-04-15T21:53:50Z]     => pending, fetching full body...
+[2026-04-15T21:53:50Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:50Z]   [17d35b31b0230992] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-15T21:53:51Z]     has_attachment: False
+[2026-04-15T21:53:51Z]     => pending, fetching full body...
+[2026-04-15T21:53:51Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:51Z]   [17d35a7420547cd7] no-reply@twitch.tv | lucasgvariety is live: D&D 5E "The Sunless Citadel" of the Yawning Por
+[2026-04-15T21:53:52Z]     has_attachment: False
+[2026-04-15T21:53:52Z]     => pending, fetching full body...
+[2026-04-15T21:53:52Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:52Z]   [17d358b8985f47a6] info@p.competitivecyclist.com | FINAL CHANCE: Code GIFT20
+[2026-04-15T21:53:52Z]     has_attachment: False
+[2026-04-15T21:53:52Z]     => pending, fetching full body...
+[2026-04-15T21:53:53Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:53Z]   [17d347cc9a214f17] info@p.competitivecyclist.com | Ends Today! Apply Your 20% Off Code
+[2026-04-15T21:53:53Z]     has_attachment: False
+[2026-04-15T21:53:53Z]     => label (promotional subject)
+[2026-04-15T21:53:53Z]   [17d343d50f16fba3] hyatt@em.hyatt.com | Your Exclusive Offer and Favorite Cities Are Calling - Again
+[2026-04-15T21:53:53Z]     has_attachment: False
+[2026-04-15T21:53:53Z]     => pending, fetching full body...
+[2026-04-15T21:53:54Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:54Z]   [17d308ad272f2663] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-15T21:53:54Z]     has_attachment: False
+[2026-04-15T21:53:54Z]     => pending, fetching full body...
+[2026-04-15T21:53:55Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:55Z]   [17d2fc60e5d856b2] hft@em.harborfreight.com | NEW FROM HERCULES - Higher Performance & Longer Run Time
+[2026-04-15T21:53:55Z]     has_attachment: False
+[2026-04-15T21:53:55Z]     => pending, fetching full body...
+[2026-04-15T21:53:55Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:55Z]   [17d2e05077ae9447] info@p.competitivecyclist.com | Gift Ideas To Own The Roads
+[2026-04-15T21:53:56Z]     has_attachment: False
+[2026-04-15T21:53:56Z]     => pending, fetching full body...
+[2026-04-15T21:53:56Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:56Z]   [17d2b66334356519] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-15T21:53:57Z]     has_attachment: False
+[2026-04-15T21:53:57Z]     => pending, fetching full body...
+[2026-04-15T21:53:57Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:57Z]   [17d2a8a6afd1a668] hft@em.harborfreight.com | NEW THIS WEEK
+[2026-04-15T21:53:57Z]     has_attachment: False
+[2026-04-15T21:53:57Z]     => pending, fetching full body...
+[2026-04-15T21:53:58Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:58Z]   [17d29f8eec3acbc4] Hyatt@em.hyatt.com | Your Account Summary – Level Up Your Locale
+[2026-04-15T21:53:58Z]     has_attachment: False
+[2026-04-15T21:53:58Z]     => pending, fetching full body...
+[2026-04-15T21:53:58Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:58Z]   [17d25aee73d3ee8b] noreply@github.com | [GitHub] Please reset your password
+[2026-04-15T21:53:59Z]     has_attachment: False
+[2026-04-15T21:53:59Z]     => pending, fetching full body...
+[2026-04-15T21:53:59Z]     => pending (Larry evaluates)
+[2026-04-15T21:53:59Z]   [17d24fd93a8a4333] hft@em.harborfreight.com | Save an Extra 10% on Black Friday Deals
+[2026-04-15T21:54:00Z]     has_attachment: False
+[2026-04-15T21:54:00Z]     => pending, fetching full body...
+[2026-04-15T21:54:00Z]     => pending (Larry evaluates)
+[2026-04-15T21:54:00Z]   [17d21187582fc78a] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-15T21:54:00Z]     has_attachment: False
+[2026-04-15T21:54:00Z]     => pending, fetching full body...
+[2026-04-15T21:54:01Z]     => pending (Larry evaluates)
+[2026-04-15T21:54:01Z]   [17d203836146bb1e] thesaltymaker@gmail.com | 3D printer enclosure
+[2026-04-15T21:54:01Z]     has_attachment: False
+[2026-04-15T21:54:01Z]     => keep (personal category label)
+[2026-04-15T21:54:01Z]   [17d200499ff81d88] no-reply@twitch.tv | lucasgvariety is live: BAND OF BLADES: THE IMMORTALS | Episode #12 "En
+[2026-04-15T21:54:01Z]     has_attachment: False
+[2026-04-15T21:54:01Z]     => pending, fetching full body...
+[2026-04-15T21:54:02Z]     => pending (Larry evaluates)
+[2026-04-15T21:54:02Z]   [17d1fb7c6ae18d30] hft@em.harborfreight.com | FINAL DAY - Last Chance to Use Your 10% off Coupon
+[2026-04-15T21:54:02Z]     has_attachment: False
+[2026-04-15T21:54:02Z]     => label (promotional subject)
+[2026-04-15T21:54:02Z]   [17d1e977cd6bf3dc] info@p.competitivecyclist.com | We’re Sending Fall In Troy Lee Designs
+[2026-04-15T21:54:03Z]     has_attachment: False
+[2026-04-15T21:54:03Z]     => pending, fetching full body...
+[2026-04-15T21:54:04Z]     => pending (Larry evaluates)
+[2026-04-15T21:54:04Z]   [17d1bf6f582fa7c4] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-15T21:54:04Z]     has_attachment: False
+[2026-04-15T21:54:04Z]     => pending, fetching full body...
+[2026-04-15T21:54:04Z]     => pending (Larry evaluates)
+[2026-04-15T21:54:04Z]   [17d1af2d4bcfce48] hft@em.harborfreight.com | Time is Running Out - 2 Days Left to Save 10% off Any Single Item - NO
+[2026-04-15T21:54:05Z]     has_attachment: False
+[2026-04-15T21:54:05Z]     => label (promotional subject)
+[2026-04-15T21:54:05Z]   [17d199c34c329279] hft@em.harborfreight.com | Shop NEW Black Friday Deals for a Limited Time Only
+[2026-04-15T21:54:05Z]     has_attachment: False
+[2026-04-15T21:54:05Z]     => pending, fetching full body...
+[2026-04-15T21:54:06Z]     => pending (Larry evaluates)
+[2026-04-15T21:54:06Z]   [17d196f4350b98ef] info@p.competitivecyclist.com | Save On Tacx Trainers & Garmin Edge 530 & 830
+[2026-04-15T21:54:06Z]     has_attachment: False
+[2026-04-15T21:54:06Z]     => pending, fetching full body...
+[2026-04-15T21:54:06Z]     => pending (Larry evaluates)
+[2026-04-15T21:54:06Z]   [17d144418a257e06] info@p.competitivecyclist.com | A Genius Move—Choose POC With 20% Off
+[2026-04-15T21:54:07Z]     has_attachment: False
+[2026-04-15T21:54:07Z]     => label (promotional subject)
+[2026-04-15T21:54:07Z]   [17d135a02c9d9a8e] hft@em.harborfreight.com | Black Friday Special - 3 Days Only
+[2026-04-15T21:54:07Z]     has_attachment: False
+[2026-04-15T21:54:07Z]     => pending, fetching full body...
+[2026-04-15T21:54:07Z]     => pending (Larry evaluates)
+[2026-04-15T21:54:07Z] Wrote 50 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-15 21:54:07Z] === fetch.sh complete ===
+[2026-04-15 21:54:07Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

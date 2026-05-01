@@ -1,0 +1,183 @@
+[2026-04-12 21:29:30Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-12 21:29:30Z] Using last_processed_email: 2022/08/30
+[2026-04-12 21:29:30Z] Cutoff date (normalised): 2022/08/30
+[2026-04-12 21:29:30Z] Searching Gmail: before:2022/08/30 --max 50
+[2026-04-12 21:29:32Z] Parsed 50 new emails to evaluate
+[2026-04-12 21:29:32Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-12T21:29:32Z]   [182ebce101374c9e] info@email.meetup.com | 📅 Sunday: Join 6 Inspired Makers at "Sew Awesome! (Textile Arts & Craf
+[2026-04-12T21:29:32Z]     has_attachment: False
+[2026-04-12T21:29:32Z]     => label (meetup sender domain)
+[2026-04-12T21:29:32Z]   [182eae5fdde9f119] 18136932404.14437207361.PZsWjfwd9J@txt.voice.google.com | New text message from (443) 720-7361
+[2026-04-12T21:29:32Z]     has_attachment: False
+[2026-04-12T21:29:32Z]     => keep (SMS carrier gateway sender)
+[2026-04-12T21:29:32Z]   [182ea43bfd8611b0] hft@em.harborfreight.com | Your Inflation Busting Coupons Expire Soon - Don't Miss Out!
+[2026-04-12T21:29:33Z]     has_attachment: False
+[2026-04-12T21:29:33Z]     => pending, fetching full body...
+[2026-04-12T21:29:33Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:33Z]   [182e52555999c2b5] 18136932404.14436663528.R5jwNHT3rL@txt.voice.google.com | New text message from (443) 666-3528
+[2026-04-12T21:29:34Z]     has_attachment: False
+[2026-04-12T21:29:34Z]     => keep (SMS carrier gateway sender)
+[2026-04-12T21:29:34Z]   [182e4b48ca8fcca6] hft@em.harborfreight.com | Your Coupons Are Expiring Soon! Our Extended Parking Lot Sale Ends Tod
+[2026-04-12T21:29:34Z]     has_attachment: False
+[2026-04-12T21:29:34Z]     => pending, fetching full body...
+[2026-04-12T21:29:34Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:34Z]   [182e02673e65823f] hft@em.harborfreight.com | Don’t Miss These HUGE Savings at Our Extended Parking Lot Sale!
+[2026-04-12T21:29:35Z]     has_attachment: False
+[2026-04-12T21:29:35Z]     => pending, fetching full body...
+[2026-04-12T21:29:35Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:35Z]   [182dfad84f2a9db5] 18136932404.14438882833.QvqfdP1Kzh@txt.voice.google.com | 
+[2026-04-12T21:29:36Z]     has_attachment: False
+[2026-04-12T21:29:36Z]     => keep (SMS carrier gateway sender)
+[2026-04-12T21:29:36Z]   [182dbd10c38e46d3] hft@em.harborfreight.com | IT’S ON: Coupons to Save BIG at Our Huge Parking Lot Sale
+[2026-04-12T21:29:36Z]     has_attachment: False
+[2026-04-12T21:29:36Z]     => pending, fetching full body...
+[2026-04-12T21:29:36Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:36Z]   [182dabab65b2806b] Hyatt@em.hyatt.com | Your Account Summary—Point Yourself Somewhere Wonderful​
+[2026-04-12T21:29:37Z]     has_attachment: False
+[2026-04-12T21:29:37Z]     => pending, fetching full body...
+[2026-04-12T21:29:37Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:37Z]   [182d807f3fa67ef2] hft@em.harborfreight.com | Save on 100+ Items at Our Parking Lot Sale – Now Extended This Weekend
+[2026-04-12T21:29:37Z]     has_attachment: False
+[2026-04-12T21:29:37Z]     => pending, fetching full body...
+[2026-04-12T21:29:38Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:38Z]   [182d6823a040d64a] 18136932404.14437207361.PZsWjfwd9J@txt.voice.google.com | 
+[2026-04-12T21:29:38Z]     has_attachment: False
+[2026-04-12T21:29:38Z]     => keep (SMS carrier gateway sender)
+[2026-04-12T21:29:38Z]   [182d5cee4f168b2b] 18136932404.14436663528.R5jwNHT3rL@txt.voice.google.com | 
+[2026-04-12T21:29:39Z]     has_attachment: False
+[2026-04-12T21:29:39Z]     => keep (SMS carrier gateway sender)
+[2026-04-12T21:29:39Z]   [182d525a779114b4] 18136932404.14433834632.RKP2cJg6dc@txt.voice.google.com | New text message from (443) 383-4632
+[2026-04-12T21:29:39Z]     has_attachment: False
+[2026-04-12T21:29:39Z]     => keep (SMS carrier gateway sender)
+[2026-04-12T21:29:39Z]   [182d18eff3f4b2e7] thesaltymaker@gmail.com | Badges
+[2026-04-12T21:29:39Z]     has_attachment: False
+[2026-04-12T21:29:39Z]     => keep (personal category label)
+[2026-04-12T21:29:39Z]   [182d141abc89ea67] 18136932404.14436650716.35BgcXQn2-@txt.voice.google.com | New text message from (443) 665-0716
+[2026-04-12T21:29:40Z]     has_attachment: False
+[2026-04-12T21:29:40Z]     => keep (SMS carrier gateway sender)
+[2026-04-12T21:29:40Z]   [182d0627e983f41f] globalintake-noreply@sedgwick.com | An update from David Ferguson, Business Leader, Sleep and Respiratory 
+[2026-04-12T21:29:40Z]     has_attachment: False
+[2026-04-12T21:29:40Z]     => pending, fetching full body...
+[2026-04-12T21:29:40Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:40Z]   [182d0565fabb4248] hft@em.harborfreight.com | The Best Value in Lighting...
+[2026-04-12T21:29:41Z]     has_attachment: False
+[2026-04-12T21:29:41Z]     => pending, fetching full body...
+[2026-04-12T21:29:41Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:41Z]   [182cfef0af8491cf] 18136932404.14103765201.kBjfzrRngZ@txt.voice.google.com | New text message from (410) 376-5201
+[2026-04-12T21:29:41Z]     has_attachment: False
+[2026-04-12T21:29:41Z]     => keep (SMS carrier gateway sender)
+[2026-04-12T21:29:41Z]   [182cc25b63d92b47] hft@em.harborfreight.com | NEW PRODUCT ALERT
+[2026-04-12T21:29:42Z]     has_attachment: False
+[2026-04-12T21:29:42Z]     => pending, fetching full body...
+[2026-04-12T21:29:42Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:42Z]   [182caa0999f3b542] 18136932404.14436650716.35BgcXQn2-@txt.voice.google.com | 
+[2026-04-12T21:29:42Z]     has_attachment: False
+[2026-04-12T21:29:42Z]     => keep (SMS carrier gateway sender)
+[2026-04-12T21:29:42Z]   [182c7ea9122a2a99] info@email.meetup.com | 
+[2026-04-12T21:29:43Z]     has_attachment: False
+[2026-04-12T21:29:43Z]     => label (meetup sender domain)
+[2026-04-12T21:29:43Z]   [182c769bae9de393] hyatt@em.hyatt.com | Get More Bonus Points for 30% Less
+[2026-04-12T21:29:43Z]     has_attachment: False
+[2026-04-12T21:29:43Z]     => pending, fetching full body...
+[2026-04-12T21:29:44Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:44Z]   [182c613b0e46caed] hft@em.harborfreight.com | FIGHT INFLATION With These Coupons
+[2026-04-12T21:29:44Z]     has_attachment: False
+[2026-04-12T21:29:44Z]     => pending, fetching full body...
+[2026-04-12T21:29:44Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:44Z]   [182c23a9fda0f2a0] thesaltymaker@gmail.com | Log bbq pi
+[2026-04-12T21:29:45Z]     has_attachment: False
+[2026-04-12T21:29:45Z]     => keep (personal category label)
+[2026-04-12T21:29:45Z]   [182c1f29c75b580a] thesaltymaker@gmail.com | Grill 3
+[2026-04-12T21:29:45Z]     has_attachment: False
+[2026-04-12T21:29:45Z]     => keep (personal category label)
+[2026-04-12T21:29:45Z]   [182c1f1c83811a2f] thesaltymaker@gmail.com | Grill 2
+[2026-04-12T21:29:45Z]     has_attachment: False
+[2026-04-12T21:29:45Z]     => keep (personal category label)
+[2026-04-12T21:29:45Z]   [182c1cf7da991af8] thesaltymaker@gmail.com | Grill
+[2026-04-12T21:29:46Z]     has_attachment: False
+[2026-04-12T21:29:46Z]     => keep (personal category label)
+[2026-04-12T21:29:46Z]   [182c11ae29c35c9f] info@email.meetup.com | 📅 Saturday': A waitlist is available for "Wood Shop Lathe 101 (Members
+[2026-04-12T21:29:46Z]     has_attachment: False
+[2026-04-12T21:29:46Z]     => label (meetup sender domain)
+[2026-04-12T21:29:46Z]   [182c0e7eee79f03c] info@email.meetup.com | 📅 Saturday': A waitlist is available for "Steel TIG Welding Safety and
+[2026-04-12T21:29:46Z]     has_attachment: False
+[2026-04-12T21:29:46Z]     => label (meetup sender domain)
+[2026-04-12T21:29:46Z]   [182c0bfb11ae4cd9] hft@em.harborfreight.com | FINAL DAY – HUGE PARKING LOT SALE Ends Today
+[2026-04-12T21:29:47Z]     has_attachment: False
+[2026-04-12T21:29:47Z]     => pending, fetching full body...
+[2026-04-12T21:29:47Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:47Z]   [182bc89fdc9fd5b3] hft@em.harborfreight.com | Only 2 Days Left – HUGE PARKING LOT SALE Ends Sunday
+[2026-04-12T21:29:47Z]     has_attachment: False
+[2026-04-12T21:29:47Z]     => pending, fetching full body...
+[2026-04-12T21:29:48Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:48Z]   [182b813e9f1a908f] hft@em.harborfreight.com | HUGE PARKING LOT SALE Going on Now Through Sunday, 8/21
+[2026-04-12T21:29:48Z]     has_attachment: False
+[2026-04-12T21:29:48Z]     => pending, fetching full body...
+[2026-04-12T21:29:49Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:49Z]   [182b6f133f81ac80] Geocaching@communication.geocaching.com | Be a part of geocaching history
+[2026-04-12T21:29:49Z]     has_attachment: False
+[2026-04-12T21:29:49Z]     => pending, fetching full body...
+[2026-04-12T21:29:49Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:49Z]   [182b6deb3443f8be] info@email.meetup.com | Tampa Hackerspace Reminder: 2 events coming up soon
+[2026-04-12T21:29:50Z]     has_attachment: False
+[2026-04-12T21:29:50Z]     => label (meetup sender domain)
+[2026-04-12T21:29:50Z]   [182b50b862e493ed] hft@em.harborfreight.com | HUGE PARKING LOT SALE! 3 Days Only
+[2026-04-12T21:29:50Z]     has_attachment: False
+[2026-04-12T21:29:50Z]     => pending, fetching full body...
+[2026-04-12T21:29:50Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:50Z]   [182ad02ae01be022] hft@em.harborfreight.com | Get the Set You Need at a Great Price
+[2026-04-12T21:29:51Z]     has_attachment: False
+[2026-04-12T21:29:51Z]     => pending, fetching full body...
+[2026-04-12T21:29:51Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:51Z]   [182ac8bfdee6eaa6] info@email.meetup.com | 
+[2026-04-12T21:29:51Z]     has_attachment: False
+[2026-04-12T21:29:51Z]     => label (meetup sender domain)
+[2026-04-12T21:29:51Z]   [182aba276ef5a6a5] RecallPrescriptions@philips.com | Philips Recall for CPAP/BiPAP Device. Serial Number J16182561A506,
+[2026-04-12T21:29:52Z]     has_attachment: False
+[2026-04-12T21:29:52Z]     => keep (personal category label)
+[2026-04-12T21:29:52Z]   [182a88e539378a08] info@email.meetup.com | 📅 Just scheduled: Woodshop Tool Sign Off-Jointer, Planer, & Bandsaw (M
+[2026-04-12T21:29:52Z]     has_attachment: False
+[2026-04-12T21:29:52Z]     => label (meetup sender domain)
+[2026-04-12T21:29:52Z]   [182a88025e072829] info@email.meetup.com | 📅 Just scheduled: Machine Shop Safety and Cleanup (Members Only)
+[2026-04-12T21:29:53Z]     has_attachment: False
+[2026-04-12T21:29:53Z]     => label (meetup sender domain)
+[2026-04-12T21:29:53Z]   [182a7f6dd84b2988] thesaltymaker@gmail.com | Hahaha
+[2026-04-12T21:29:53Z]     has_attachment: False
+[2026-04-12T21:29:53Z]     => keep (personal category label)
+[2026-04-12T21:29:53Z]   [182a7dc8b8946d6f] hyatt@em.hyatt.com | Bonus Journeys Is Back with Double Rewards - Register Now
+[2026-04-12T21:29:53Z]     has_attachment: False
+[2026-04-12T21:29:53Z]     => pending, fetching full body...
+[2026-04-12T21:29:54Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:54Z]   [182a720d037da694] hft@em.harborfreight.com | NEW PRODUCT ALERT
+[2026-04-12T21:29:54Z]     has_attachment: False
+[2026-04-12T21:29:54Z]     => pending, fetching full body...
+[2026-04-12T21:29:54Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:54Z]   [182a27e85acc6ace] hft@em.harborfreight.com | HUGE PARKING LOT SALE - Join Inside Track Now for Early Access
+[2026-04-12T21:29:55Z]     has_attachment: False
+[2026-04-12T21:29:55Z]     => pending, fetching full body...
+[2026-04-12T21:29:55Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:55Z]   [182a241193477bb4] info@email.meetup.com | Tampa Hackerspace Reminder: 2 events coming up soon
+[2026-04-12T21:29:55Z]     has_attachment: False
+[2026-04-12T21:29:55Z]     => label (meetup sender domain)
+[2026-04-12T21:29:56Z]   [1829ccc2adcf74ef] hft@em.harborfreight.com | ENDS TODAY: Your Free Gift Expires Soon!
+[2026-04-12T21:29:56Z]     has_attachment: False
+[2026-04-12T21:29:56Z]     => pending, fetching full body...
+[2026-04-12T21:29:56Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:56Z]   [18299ade5e5c5d6e] no-reply@twitch.tv | dj_ansi is live: dj_ansi is streaming Wrestling!
+[2026-04-12T21:29:57Z]     has_attachment: False
+[2026-04-12T21:29:57Z]     => pending, fetching full body...
+[2026-04-12T21:29:57Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:57Z]   [18299a9d4398edb6] no-reply@twitch.tv | APGamingREAL is live: Audience, the show begins with APGamingREAL, liv
+[2026-04-12T21:29:58Z]     has_attachment: False
+[2026-04-12T21:29:58Z]     => pending, fetching full body...
+[2026-04-12T21:29:58Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:58Z]   [18297e01bf83d958] hft@em.harborfreight.com | Don’t Forget to Grab Your Free Gift!
+[2026-04-12T21:29:58Z]     has_attachment: False
+[2026-04-12T21:29:58Z]     => pending, fetching full body...
+[2026-04-12T21:29:59Z]     => pending (Larry evaluates)
+[2026-04-12T21:29:59Z]   [18294afacd2175b0] info@email.meetup.com | 📅 Just scheduled: Steel TIG Welding Safety and Basic Usage (Members On
+[2026-04-12T21:29:59Z]     has_attachment: False
+[2026-04-12T21:29:59Z]     => label (meetup sender domain)
+[2026-04-12T21:29:59Z] Wrote 50 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-12 21:29:59Z] === fetch.sh complete ===
+[2026-04-12 21:29:59Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

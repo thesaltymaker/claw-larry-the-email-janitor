@@ -1,0 +1,3 @@
+[2026-03-09 19:55:12Z] === label.sh started ===
+[2026-03-09 19:55:12Z] Auth OK
+[2026-03-09 19:55:12Z] ERROR: approved.json could not be repaired: Illegal trailing comma before end of array: line 51 column 6 (char 1553)

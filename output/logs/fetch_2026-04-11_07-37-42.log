@@ -1,0 +1,44 @@
+[2026-04-11 11:37:42Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-04-11 11:37:42Z] Using last_processed_email: 2026/03/18
+[2026-04-11 11:37:42Z] Cutoff date (normalised): 2026/03/18
+[2026-04-11 11:37:42Z] Searching Gmail: before:2026/03/18 --max 10
+[2026-04-11 11:37:43Z] Parsed 10 new emails to evaluate
+[2026-04-11 11:37:43Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-04-11T11:37:43Z]   [19cfd4b47e2a9506] info@mail.levi.com | 30% off spring bestsellers
+[2026-04-11T11:37:43Z]     has_attachment: False
+[2026-04-11T11:37:43Z]     => label (promotional subject)
+[2026-04-11T11:37:43Z]   [19cfced9d511c541] info@email.meetup.com | 📅 Just scheduled: Steel TIG Welding Safety and Basic Usage $30 Class F
+[2026-04-11T11:37:44Z]     has_attachment: False
+[2026-04-11T11:37:44Z]     => label (meetup sender domain)
+[2026-04-11T11:37:44Z]   [19cfc9bf28b74a8e] info@yakimavalleyhops.com | So, we're trying a thing...
+[2026-04-11T11:37:44Z]     has_attachment: False
+[2026-04-11T11:37:44Z]     => pending, fetching full body...
+[2026-04-11T11:37:44Z]     => pending (Larry evaluates)
+[2026-04-11T11:37:44Z]   [19cfc99bac668bfc] hello@jensonusa.com | Who's in control? Meet the newest FOX FLOAT X and DHX
+[2026-04-11T11:37:45Z]     has_attachment: False
+[2026-04-11T11:37:45Z]     => pending, fetching full body...
+[2026-04-11T11:37:45Z]     => pending (Larry evaluates)
+[2026-04-11T11:37:45Z]   [19cfbdf38182f6c0] microcenter@email.microcenter.com | Dell 16" Laptop $799! Lenovo 15.6" Gaming Laptop $699
+[2026-04-11T11:37:45Z]     has_attachment: False
+[2026-04-11T11:37:45Z]     => pending, fetching full body...
+[2026-04-11T11:37:46Z]     => pending (Larry evaluates)
+[2026-04-11T11:37:46Z]   [19cf89b52aafb355] info@mail.levi.com | Every wash you could imagine
+[2026-04-11T11:37:46Z]     has_attachment: False
+[2026-04-11T11:37:46Z]     => pending, fetching full body...
+[2026-04-11T11:37:47Z]     => pending (Larry evaluates)
+[2026-04-11T11:37:47Z]   [19cf6c1c0b3324d4] info@mail.levi.com | Ends today! 30% off + free shipping
+[2026-04-11T11:37:47Z]     has_attachment: False
+[2026-04-11T11:37:47Z]     => label (promotional subject)
+[2026-04-11T11:37:47Z]   [19cf63e300b117bb] no-reply@marketing.lyftmail.com | Get 10% off scheduled airport rides
+[2026-04-11T11:37:47Z]     has_attachment: False
+[2026-04-11T11:37:47Z]     => label (promotional subject)
+[2026-04-11T11:37:47Z]   [19cf38aaa639e510] no-reply@lyftmail.com | Your ride with wilson ferley on March 15
+[2026-04-11T11:37:48Z]     has_attachment: False
+[2026-04-11T11:37:48Z]     => keep (ride receipt)
+[2026-04-11T11:37:48Z]   [19cf3872b8edbe4f] info@mail.levi.com | Brand new fits
+[2026-04-11T11:37:48Z]     has_attachment: False
+[2026-04-11T11:37:48Z]     => pending, fetching full body...
+[2026-04-11T11:37:48Z]     => pending (Larry evaluates)
+[2026-04-11T11:37:48Z] Wrote 10 emails to /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json
+[2026-04-11 11:37:48Z] === fetch.sh complete ===
+[2026-04-11 11:37:48Z] Output: /home/thesa/.openclaw/workspace/larry-the-email-janitor/pending_review.json

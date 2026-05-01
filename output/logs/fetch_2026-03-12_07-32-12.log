@@ -1,0 +1,77 @@
+[2026-03-12 11:32:12Z] Auth OK: bikefoolery@gmail.com	default	gmail	2026-03-08T15:30:52Z	oauth
+[2026-03-12 11:32:12Z] Using last_processed_email: 2025/02/26
+[2026-03-12 11:32:12Z] Cutoff date (normalised): 2025/02/26
+[2026-03-12 11:32:12Z] Searching Gmail: before:2025/02/26 --max 20
+[2026-03-12 11:32:13Z] Parsed 20 new emails to evaluate
+[2026-03-12 11:32:13Z] Processing emails (metadata fetch + pre-filter + body fetch if needed)...
+[2026-03-12T11:32:13Z]   [1953ea2713092aed] info@announcements.soundcloud.com | Weekly Download: Soundtracking Hopecore, Plus Fortnite Rapper Drops So
+[2026-03-12T11:32:13Z]     has_attachment: False
+[2026-03-12T11:32:13Z]     => label (soundcloud sender domain)
+[2026-03-12T11:32:13Z]   [1953d3a952401ed9] competitivecyclist@b.competitivecyclist.com | Our 2025 Footwear Spotlight is here!
+[2026-03-12T11:32:14Z]     has_attachment: False
+[2026-03-12T11:32:14Z]     => pending, fetching full body...
+[2026-03-12T11:32:14Z]     => pending (Larry evaluates)
+[2026-03-12T11:32:14Z]   [19539240032702ee] info@yakimavalleyhops.com | Just In: Czech Saaz and More Germans
+[2026-03-12T11:32:14Z]     has_attachment: False
+[2026-03-12T11:32:15Z]     => pending, fetching full body...
+[2026-03-12T11:32:15Z]     => pending (Larry evaluates)
+[2026-03-12T11:32:15Z]   [19538df832354447] no-reply@marketing.lyftmail.com | Earn rewards on every ride
+[2026-03-12T11:32:15Z]     has_attachment: False
+[2026-03-12T11:32:15Z]     => pending, fetching full body...
+[2026-03-12T11:32:16Z]     => pending (Larry evaluates)
+[2026-03-12T11:32:16Z]   [19538a09569bf3b8] info@mail.levi.com | IT’S IN HER JEANS
+[2026-03-12T11:32:16Z]     has_attachment: False
+[2026-03-12T11:32:16Z]     => pending, fetching full body...
+[2026-03-12T11:32:16Z]     => pending (Larry evaluates)
+[2026-03-12T11:32:16Z]   [195381515047ea96] competitivecyclist@b.competitivecyclist.com | Up to 50% off Winter Semi-Annual Sale ends today!
+[2026-03-12T11:32:17Z]     has_attachment: False
+[2026-03-12T11:32:17Z]     => label (promotional subject)
+[2026-03-12T11:32:17Z]   [195344c875a8b182] info@mail.levi.com | Selvedge, performance, stretch
+[2026-03-12T11:32:17Z]     has_attachment: False
+[2026-03-12T11:32:17Z]     => pending, fetching full body...
+[2026-03-12T11:32:17Z]     => pending (Larry evaluates)
+[2026-03-12T11:32:17Z]   [1953308cac25d218] competitivecyclist@b.competitivecyclist.com | The trail winds on, but...
+[2026-03-12T11:32:18Z]     has_attachment: False
+[2026-03-12T11:32:18Z]     => pending, fetching full body...
+[2026-03-12T11:32:18Z]     => pending (Larry evaluates)
+[2026-03-12T11:32:18Z]   [19532e61a3235f75] edwardw@roadid.com | NEW badges for cyclists—shop now!
+[2026-03-12T11:32:19Z]     has_attachment: False
+[2026-03-12T11:32:19Z]     => label (promotional subject)
+[2026-03-12T11:32:19Z]   [195302d26d08ad63] no-reply@twitch.tv | Your Twitch Account - Successful Log-in
+[2026-03-12T11:32:19Z]     has_attachment: False
+[2026-03-12T11:32:19Z]     => keep (personal category label)
+[2026-03-12T11:32:19Z]   [1952f273bd96636f] info@mail.levi.com | The golden era of denim: The ’90s
+[2026-03-12T11:32:19Z]     has_attachment: False
+[2026-03-12T11:32:19Z]     => pending, fetching full body...
+[2026-03-12T11:32:20Z]     => pending (Larry evaluates)
+[2026-03-12T11:32:20Z]   [1952e6a4952efb95] info@meetup.com | 👋 Time to connect with other attendees!
+[2026-03-12T11:32:20Z]     has_attachment: False
+[2026-03-12T11:32:20Z]     => label (meetup sender domain)
+[2026-03-12T11:32:20Z]   [1952e0562549fe2f] thesaltymaker@gmail.com | Plug for led sign class
+[2026-03-12T11:32:21Z]     has_attachment: False
+[2026-03-12T11:32:21Z]     => keep (personal category label)
+[2026-03-12T11:32:21Z]   [1952df6830420878] thesaltymaker@gmail.com | Project box
+[2026-03-12T11:32:21Z]     has_attachment: False
+[2026-03-12T11:32:21Z]     => keep (personal category label)
+[2026-03-12T11:32:21Z]   [1952dc8740adba33] competitivecyclist@b.competitivecyclist.com | Up to 35% off ends today!
+[2026-03-12T11:32:21Z]     has_attachment: False
+[2026-03-12T11:32:21Z]     => label (promotional subject)
+[2026-03-12T11:32:21Z]   [1952b9c9efe51489] sales@kaliprotectives.com | Don't Miss the Savings! 40% Off Our Open Face
+[2026-03-12T11:32:22Z]     has_attachment: False
+[2026-03-12T11:32:22Z]     => label (promotional subject)
+[2026-03-12T11:32:22Z]   [195295e2fdb855bb] info@meetup.com | 🗞️ Latest RSVPs for Make a LED Edge Lit Name Plaque (Members Only)
+[2026-03-12T11:32:22Z]     has_attachment: False
+[2026-03-12T11:32:22Z]     => label (meetup sender domain)
+[2026-03-12T11:32:22Z]   [19528bd430f59bfe] competitivecyclist@b.competitivecyclist.com | Drivetrains, tires, wheels, touchpoints & more marked down
+[2026-03-12T11:32:22Z]     has_attachment: False
+[2026-03-12T11:32:22Z]     => pending, fetching full body...
+[2026-03-12T11:32:23Z]     => pending (Larry evaluates)
+[2026-03-12T11:32:23Z]   [195269fc4f290ea3] info@email.meetup.com | 📅 Just scheduled: Woodshop Tool Sign Off-Jointer, Planer, & Bandsaw (M
+[2026-03-12T11:32:23Z]     has_attachment: False
+[2026-03-12T11:32:23Z]     => label (meetup sender domain)
+[2026-03-12T11:32:23Z]   [1952695f1b2ff9a5] info@email.meetup.com | 📅 Just scheduled: 3D Printer Orientation: Printing at Tampa Hackerspac
+[2026-03-12T11:32:24Z]     has_attachment: False
+[2026-03-12T11:32:24Z]     => label (meetup sender domain)
+[2026-03-12T11:32:24Z] Wrote 20 emails to /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json
+[2026-03-12 11:32:24Z] === fetch.sh complete ===
+[2026-03-12 11:32:24Z] Output: /home/thesa/.openclaw/workspace/larry-email-janitor/pending_review.json

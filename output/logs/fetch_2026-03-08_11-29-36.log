@@ -1,0 +1,6 @@
+[2026-03-08 15:29:36Z] Auth OK: bikefoolery@gmail.com	default	appscript,calendar,chat,classroom,contacts,docs,drive,forms,gmail,people,sheets,slides,tasks	2026-03-01T13:30:58Z	oauth
+[2026-03-08 15:29:36Z] Using last_processed_date: 2020/01/13
+[2026-03-08 15:29:36Z] Cutoff date (normalised): 2020/01/13
+[2026-03-08 15:29:36Z] Searching Gmail: before:2020/01/13 --max 100
+[2026-03-08 15:29:36Z] Parsed 0 new emails to evaluate
+[2026-03-08 15:29:36Z] All emails in range already evaluated.
